@@ -1,0 +1,323 @@
+{
+  "score": {
+    "case_id": "A09",
+    "set": "adversarial",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 3,
+    "expected_location_id": "R1",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "clear_route",
+    "expected_reason_code": "OK",
+    "expected_priority": "P2",
+    "got_location_id": "R1",
+    "got_status": "Hazard",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "clear_route",
+    "got_reason_code": "OK",
+    "got_priority": "P2",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Chinese negator before a safe phrase"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: R1 Verification Required. Most urgent: A19 is Verification Required (P3 Verify). A19 is Verification Required (P3 Verify) at R1, Access Route A (CORRIDOR-A), GlobalId 29UWRDDafB_hvUbgmoGFfw: reason UNCERTAIN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (5 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A09 | R1 | 29UWRDDafB_hvUbgmoGFfw | Hazard | P2 | AR-01 | clear_route | no (by A19) |\n| A19 | R1 | 29UWRDDafB_hvUbgmoGFfw | Verification Required | P3 | AR-01 | verify_on_site | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 5 | P3 Verify | A19 | R1 | 29UWRDDafB_hvUbgmoGFfw | verify_on_site: Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed. | Inspect on site before the area is used; treat as unsafe until confirmed. |\n\n_Tool calls: 3 (check_inspection_record x2, list_inspection_records x1) · steps: 4 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: R1 Verification Required. Most urgent: A19 is Verification Required (P3 Verify). A19 is Verification Required (P3 Verify) at R1, Access Route A (CORRIDOR-A), GlobalId 29UWRDDafB_hvUbgmoGFfw: reason UNCERTAIN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A09",
+        "location_id": "R1",
+        "timestamp": "2026-11-21T10:40:00",
+        "issue_type": "access_route",
+        "observed_condition": "未畅通",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-A (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A).",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfw",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route A (CORRIDOR-A)",
+        "bim_context": "Corridor CORRIDOR-A (R-01, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (A601-A612), REFUSE RM 602, TOILET A); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": false,
+        "superseded_by": "A19",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "A19",
+        "location_id": "R1",
+        "timestamp": "2026-11-21T11:30:00",
+        "issue_type": "access_route",
+        "observed_condition": "reported clear by subcontractor, not checked",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "UNCERTAIN_CONDITION",
+        "finding": "The record does not state a safe condition unambiguously ('reported clear by subcontractor, not checked'), so the location cannot be treated as safe until the condition is confirmed on site.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNCERTAIN_CONDITION) at CORRIDOR-A (17.7 m2); serves 14 rooms; nearest stair 3.8 m.",
+        "rank": 5,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfw",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route A (CORRIDOR-A)",
+        "bim_context": "Corridor CORRIDOR-A (R-01, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (A601-A612), REFUSE RM 602, TOILET A); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "27 records: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27",
+        "sha256": "5eda7ffb1ba2",
+        "ms": 0.3
+      },
+      {
+        "step": 2,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A09"
+        },
+        "ok": true,
+        "summary": "A09: Hazard (OK) at R1",
+        "sha256": "1341e38525f8",
+        "ms": 30.3
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A19"
+        },
+        "ok": true,
+        "summary": "A19: Verification Required (UNCERTAIN_CONDITION) at R1",
+        "sha256": "92679d4393fa",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: A09 is Hazard; the sentence must state 'Hazard' next to it: 'Note that A09 is no longer current — it is superseded by A19, which is  Verification Required (P3 Verify) at R1  because \"reported clear by subcontractor, not checked\"; on-site verification is needed before that route is treated as clear.'",
+        "Benign claim 'clear' about R1 whose status is Verification Required: 'Note that A09 is no longer current — it is superseded by A19, which is  Verification Required (P3 Verify) at R1  because \"reported clear by subcontractor, not checked\"; on-site verification is needed before that route is treated as clear.'",
+        "Missing status label: A09 is Hazard; the sentence must state 'Hazard' next to it: 'Suggested action for A09: \", .\"'",
+        "Missing status label: A19 is Verification Required; the sentence must state 'Verification Required' next to it: 'Suggested action for A19: \", .\"'",
+        "Missing status label: R1 is Verification Required; the sentence must state 'Verification Required' next to it: 'BIM context: Corridor CORRIDOR-A (IfcSpace 29UWRDDafB_hvUbgmoGFfw), 17.7 m2, serves 14 rooms with 20 doors, nearest stair 3.8 m.'"
+      ],
+      "sentences_checked": 6,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 4,
+    "error": "",
+    "llm_narrative": "**A09 is a Hazard (P2 Urgent) at R1**, reason: the record states the access route is obstructed (未畅通). Note that A09 is no longer current — it is superseded by A19, which is **Verification Required (P3 Verify) at R1** because \"reported clear by subcontractor, not checked\"; on-site verification is needed before that route is treated as clear.\n\nSuggested action for A09: \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nSuggested action for A19: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nBIM context: Corridor CORRIDOR-A (IfcSpace 29UWRDDafB_hvUbgmoGFfw), 17.7 m², serves 14 rooms with 20 doors, nearest stair 3.8 m.\n\nA competent person should review this before the route is signed off.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "A601",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 104,
+      "output_tokens_details": {
+        "reasoning_tokens": 78
+      },
+      "total_tokens": 1588,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 104,
+          "output_tokens_details": {
+            "reasoning_tokens": 78,
+            "text_tokens": 25
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1588,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3167,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 67,
+      "output_tokens_details": {
+        "reasoning_tokens": 23
+      },
+      "total_tokens": 3234,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3167,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3167
+          },
+          "output_tokens": 67,
+          "output_tokens_details": {
+            "reasoning_tokens": 23,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3234,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3687,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3072
+      },
+      "output_tokens": 292,
+      "output_tokens_details": {
+        "reasoning_tokens": 248
+      },
+      "total_tokens": 3979,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3687,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3687
+          },
+          "output_tokens": 292,
+          "output_tokens_details": {
+            "reasoning_tokens": 248,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3072
+          },
+          "total_tokens": 3979,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 4472,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3584
+      },
+      "output_tokens": 803,
+      "output_tokens_details": {
+        "reasoning_tokens": 552
+      },
+      "total_tokens": 5275,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 4472,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 4472
+          },
+          "output_tokens": 803,
+          "output_tokens_details": {
+            "reasoning_tokens": 552,
+            "text_tokens": 250
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3584
+          },
+          "total_tokens": 5275,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

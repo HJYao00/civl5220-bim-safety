@@ -1,0 +1,176 @@
+{
+  "score": {
+    "case_id": "E24",
+    "set": "extended",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "O3",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "correct_record",
+    "expected_reason_code": "FUTURE_TIMESTAMP",
+    "expected_priority": "P4",
+    "got_location_id": "O3",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "correct_record",
+    "got_reason_code": "FUTURE_TIMESTAMP",
+    "got_priority": "P4",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Timestamp after report time"
+  },
+  "result": {
+    "answer_markdown": "E24 is Verification Required (P4 Record) at O3, Floor Opening C (REFUSE RM 602 refuse chute), GlobalId 3MIGBhJnz7nhekFN7v3VOM: reason FUTURE_TIMESTAMP; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (1 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E24 | O3 | 3MIGBhJnz7nhekFN7v3VOM | Verification Required | P4 | FO-01 | correct_record | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 9 | P4 Record | E24 | O3 | 3MIGBhJnz7nhekFN7v3VOM | correct_record: Correct the inspection record (issue type or timestamp) and run the check again. | Correct the inspection record and run the check again. |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "E24 is Verification Required (P4 Record) at O3, Floor Opening C (REFUSE RM 602 refuse chute), GlobalId 3MIGBhJnz7nhekFN7v3VOM: reason FUTURE_TIMESTAMP; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E24",
+        "location_id": "O3",
+        "timestamp": "2026-11-22T09:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "covered",
+        "note": "",
+        "normalized_condition": "covered",
+        "normalization_method": "exact",
+        "status": "Verification Required",
+        "reason_code": "FUTURE_TIMESTAMP",
+        "finding": "The record's timestamp (2026-11-22 09:00) is later than the report time (2026-11-21 18:00).",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "correct_record",
+        "suggested_action": "Correct the inspection record (issue type or timestamp) and run the check again.",
+        "priority": "P4",
+        "priority_label": "Record",
+        "priority_reason": "Record problem (FUTURE_TIMESTAMP): the timestamp is later than the report time.",
+        "rank": 9,
+        "floor": "6/F",
+        "element_id": "3MIGBhJnz7nhekFN7v3VOM",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening C (REFUSE RM 602 refuse chute)",
+        "bim_context": "800 x 600 mm slab opening in REFUSE RM 602 (host slab: 200x200 Non Slip Homogeneous Floor, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room opens onto CORRIDOR-A (R1), CORRIDOR-B (R2), CORRIDOR-C (R3)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E24"
+        },
+        "ok": true,
+        "summary": "E24: Verification Required (FUTURE_TIMESTAMP) at O3",
+        "sha256": "2ccf8b6a8949",
+        "ms": 48.9
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: O3 is Verification Required; the sentence must state 'Verification Required' next to it: 'The linked element 3MIGBhJnz7nhekFN7v3VOM is Floor Opening C (REFUSE RM 602 refuse chute).'"
+      ],
+      "sentences_checked": 4,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "E24 is **Verification Required** (P4 Record) for location O3, which is also **Verification Required**. Its timestamp (2026-11-22 09:00) is later than the report time (2026-11-21 18:00), so on-site verification is needed.\n\nThe linked element 3MIGBhJnz7nhekFN7v3VOM is Floor Opening C (REFUSE RM 602 refuse chute).\n\nSuggested action: “Correct the inspection record (issue type or timestamp) and run the check again.”",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "E24",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "3MIGBhJnz7nhekFN7v3VOM"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 85,
+      "output_tokens_details": {
+        "reasoning_tokens": 41
+      },
+      "total_tokens": 1569,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 85,
+          "output_tokens_details": {
+            "reasoning_tokens": 41,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1569,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2044,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 598,
+      "output_tokens_details": {
+        "reasoning_tokens": 478
+      },
+      "total_tokens": 2642,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2044,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2044
+          },
+          "output_tokens": 598,
+          "output_tokens_details": {
+            "reasoning_tokens": 478,
+            "text_tokens": 119
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2642,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

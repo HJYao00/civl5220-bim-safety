@@ -1,0 +1,262 @@
+{
+  "score": {
+    "case_id": "E21",
+    "set": "extended",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "R1",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "",
+    "expected_action_code": "correct_record",
+    "expected_reason_code": "TYPE_MISMATCH",
+    "expected_priority": "P4",
+    "got_location_id": "R1",
+    "got_status": "Verification Required",
+    "got_checklist_id": "",
+    "got_action_code": "correct_record",
+    "got_reason_code": "TYPE_MISMATCH",
+    "got_priority": "P4",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Issue type contradicts registry"
+  },
+  "result": {
+    "answer_markdown": "E21 is Verification Required (P4 Record) at R1, Access Route A (CORRIDOR-A), GlobalId 29UWRDDafB_hvUbgmoGFfw: reason TYPE_MISMATCH; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (2 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E21 | R1 | 29UWRDDafB_hvUbgmoGFfw | Verification Required | P4 | - | correct_record | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 10 | P4 Record | E21 | R1 | 29UWRDDafB_hvUbgmoGFfw | correct_record: Correct the inspection record (issue type or timestamp) and run the check again. | Correct the inspection record and run the check again. |\n\n_Tool calls: 3 (check_inspection_record x1, list_inspection_records x1, lookup_location x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "E21 is Verification Required (P4 Record) at R1, Access Route A (CORRIDOR-A), GlobalId 29UWRDDafB_hvUbgmoGFfw: reason TYPE_MISMATCH; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E21",
+        "location_id": "R1",
+        "timestamp": "2026-11-21T10:30:00",
+        "issue_type": "access_route",
+        "observed_condition": "uncovered",
+        "note": "",
+        "normalized_condition": "",
+        "normalization_method": "none",
+        "status": "Verification Required",
+        "reason_code": "TYPE_MISMATCH",
+        "finding": "The record's issue type (floor_opening) does not match the registry type of R1 (access_route).",
+        "checklist_id": "",
+        "checklist_ref": "",
+        "action_code": "correct_record",
+        "suggested_action": "Correct the inspection record (issue type or timestamp) and run the check again.",
+        "priority": "P4",
+        "priority_label": "Record",
+        "priority_reason": "Record problem (TYPE_MISMATCH): the issue type contradicts the registry.",
+        "rank": 10,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfw",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route A (CORRIDOR-A)",
+        "bim_context": "Corridor CORRIDOR-A (R-01, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (A601-A612), REFUSE RM 602, TOILET A); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "30 records: E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30",
+        "sha256": "4129c86417aa",
+        "ms": 0.3
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "E21"
+        },
+        "ok": false,
+        "summary": "error: location 'E21' is not in the 6/F BIM location registry",
+        "sha256": "64428853f5a7",
+        "ms": 0.0
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E21"
+        },
+        "ok": true,
+        "summary": "E21: Verification Required (TYPE_MISMATCH) at R1",
+        "sha256": "3bb238684aca",
+        "ms": 31.6
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Benign claim 'closed' about E21 whose status is Verification Required: 'a competent person should review this before it is closed.'",
+        "Benign claim 'closed' about R1 whose status is Verification Required: 'a competent person should review this before it is closed.'"
+      ],
+      "sentences_checked": 4,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "E21 is a **Verification Required** (P4 Record) record at R1.\n\n- E21 is **Verification Required** at R1 (Access Route A, CORRIDOR-A, IfcSpace 29UWRDDafB_hvUbgmoGFfw): its issue type (floor_opening) contradicts the registry type of R1 (access_route), so on-site verification is needed.\n- Priority P4 (Record); suggested action: \"Correct the inspection record (issue type or timestamp) and run the check again.\"\n\nA competent person should review this before it is closed.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A601",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "O9",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 119,
+      "output_tokens_details": {
+        "reasoning_tokens": 62
+      },
+      "total_tokens": 1603,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 119,
+          "output_tokens_details": {
+            "reasoning_tokens": 62,
+            "text_tokens": 56
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1603,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3417,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 54,
+      "output_tokens_details": {
+        "reasoning_tokens": 10
+      },
+      "total_tokens": 3471,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3417,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3417
+          },
+          "output_tokens": 54,
+          "output_tokens_details": {
+            "reasoning_tokens": 10,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3471,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3869,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 127,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 3996,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3869,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3869
+          },
+          "output_tokens": 127,
+          "output_tokens_details": {
+            "text_tokens": 126
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3996,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

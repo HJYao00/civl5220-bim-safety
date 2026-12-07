@@ -1,0 +1,25 @@
+# Group 8 — BIM-linked safety-inspection agent. Python >= 3.10.
+# Install:  python -m pip install -r requirements.txt
+
+# --- runtime: web app, rules, reports
+streamlit>=1.36
+pandas>=2.0
+reportlab>=4.0          # PDF report
+matplotlib>=3.7         # 6/F plan view (Agg backend, no display needed)
+numpy>=1.24
+shapely>=2.0            # plan view geometry / BIM context builder
+
+# --- LLM providers (imported lazily; the offline planner needs neither SDK nor key)
+openai>=1.40            # OpenAI-compatible: OpenAI, DeepSeek, Qwen (via base_url)
+anthropic>=0.34         # Anthropic Messages API
+
+# --- tests
+pytest>=7.4
+pypdf>=4.0              # PDF text checks in tests
+xmlschema>=3.0          # BCF 2.1 XSD validation in tests
+lxml>=4.9
+
+# --- optional: only to regenerate data/bim_context.json, live IFC lookups and the IDS check.
+# The app, agent, reports and tests run without them (cached BIM context).
+# ifcopenshell>=0.8
+# ifctester>=0.8

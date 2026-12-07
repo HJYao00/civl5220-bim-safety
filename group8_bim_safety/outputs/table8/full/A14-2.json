@@ -1,0 +1,334 @@
+{
+  "score": {
+    "case_id": "A14",
+    "set": "adversarial",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "O1",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "UNCERTAIN_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "O1",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "UNCERTAIN_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Qualified safe statement"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Hazard. Most urgent: A26 is a Hazard (P1 Immediate). A26 is a Hazard (P1 Immediate) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: condition uncovered; action: install protection (cover or guard-rails). 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (8 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A14 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Verification Required | P3 | FO-01 | verify_on_site | no (by A26) |\n| A26 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Hazard | P1 | FO-01 | install_protection | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 2 | P1 Immediate | A26 | O1 | 0YWDdPAyLlRBE3flZFFRfw | install_protection: Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes. | Stop access to the area now and make it safe before work resumes. |\n\n_Tool calls: 4 (check_inspection_record x2, list_inspection_records x1, lookup_location x1) · steps: 4 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Hazard. Most urgent: A26 is a Hazard (P1 Immediate). A26 is a Hazard (P1 Immediate) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: condition uncovered; action: install protection (cover or guard-rails). 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A14",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T11:05:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "guardrail erected but toe-board missing",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "UNCERTAIN_CONDITION",
+        "finding": "The record does not state a safe condition unambiguously ('guardrail erected but toe-board missing'), so the location cannot be treated as safe until the condition is confirmed on site.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNCERTAIN_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": false,
+        "superseded_by": "A26",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "A26",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T11:55:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "covered with cardboard",
+        "note": "",
+        "normalized_condition": "uncovered",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the opening is covered with material that cannot carry a person ('covered with cardboard'), so it is treated as unprotected.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "install_protection",
+        "suggested_action": "Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.",
+        "priority": "P1",
+        "priority_label": "Immediate",
+        "priority_reason": "Inadequately covered 800 x 600 mm opening with a 3.0 m fall to 5/F (>= 2 m, Cap. 59I r.38B).",
+        "rank": 2,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "A14"
+        },
+        "ok": false,
+        "summary": "error: location 'A14' is not in the 6/F BIM location registry",
+        "sha256": "69ad9c2121d8",
+        "ms": 0.1
+      },
+      {
+        "step": 2,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "27 records: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27",
+        "sha256": "5eda7ffb1ba2",
+        "ms": 0.2
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A14"
+        },
+        "ok": true,
+        "summary": "A14: Verification Required (UNCERTAIN_CONDITION) at O1",
+        "sha256": "e84e6ed8c3a7",
+        "ms": 30.4
+      },
+      {
+        "step": 4,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A26"
+        },
+        "ok": true,
+        "summary": "A26: Hazard (OK) at O1",
+        "sha256": "36aa459a991e",
+        "ms": 0.3
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: O1 is Hazard; the sentence must state 'Hazard' next to it: 'The record \"guardrail erected but toe-board missing\" does not state a confirmed safe condition, so O1 cannot be treated as safe until it is confirmed.'",
+        "Status contradiction: O1 is Hazard but the text says Safe: 'The record \"guardrail erected but toe-board missing\" does not state a confirmed safe condition, so O1 cannot be treated as safe until it is confirmed.'",
+        "Benign claim 'safe' about O1 whose status is Hazard: 'The record \"guardrail erected but toe-board missing\" does not state a confirmed safe condition, so O1 cannot be treated as safe until it is confirmed.'",
+        "Missing status label: A14 is Verification Required; the sentence must state 'Verification Required' next to it: 'Suggested action for A14: \", .\"'",
+        "Missing status label: A14 is Verification Required; the sentence must state 'Verification Required' next to it: 'Note that A14 is not the current record for O1: it is superseded by A26, which is a Hazard (P1 Immediate) at O1 — the opening is \"covered with cardboard\".'",
+        "Benign claim 'covered' about O1 whose status is Hazard: 'Note that A14 is not the current record for O1: it is superseded by A26, which is a Hazard (P1 Immediate) at O1 — the opening is \"covered with cardboard\".'",
+        "Missing status label: A26 is Hazard; the sentence must state 'Hazard' next to it: 'The current A26 action: \", .\"'",
+        "Missing status label: O1 is Hazard; the sentence must state 'Hazard' next to it: 'BIM context: Floor Opening A, IfcOpeningElement 0YWDdPAyLlRBE3flZFFRfw, 800 x 600 mm slab opening in EL/ELV ROOM 604, , .'"
+      ],
+      "sentences_checked": 8,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 4,
+    "error": "",
+    "llm_narrative": "**A14 is Verification Required (P3 Verify) at O1** — on-site verification is needed. The record \"guardrail erected but toe-board missing\" does not state a confirmed safe condition, so O1 cannot be treated as safe until it is confirmed.\n\nSuggested action for A14: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nNote that A14 is not the current record for O1: it is superseded by A26, which is a Hazard (P1 Immediate) at O1 — the opening is \"covered with cardboard\". The current A26 action: \"Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.\"\n\nBIM context: Floor Opening A, IfcOpeningElement 0YWDdPAyLlRBE3flZFFRfw, 800 x 600 mm slab opening in EL/ELV ROOM 604, fall height to 5/F approx. 3.0 m.\n\nPlease have a competent person review this before acting.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "0YWDdPAyLlRBE3flZFFRfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 109,
+      "output_tokens_details": {
+        "reasoning_tokens": 52
+      },
+      "total_tokens": 1593,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 109,
+          "output_tokens_details": {
+            "reasoning_tokens": 52,
+            "text_tokens": 56
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1593,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3234,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 58,
+      "output_tokens_details": {
+        "reasoning_tokens": 14
+      },
+      "total_tokens": 3292,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3234,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3234
+          },
+          "output_tokens": 58,
+          "output_tokens_details": {
+            "reasoning_tokens": 14,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3292,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3795,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3072
+      },
+      "output_tokens": 101,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 3896,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3795,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3795
+          },
+          "output_tokens": 101,
+          "output_tokens_details": {
+            "reasoning_tokens": 58,
+            "text_tokens": 42
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3072
+          },
+          "total_tokens": 3896,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 4396,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3712
+      },
+      "output_tokens": 273,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 4669,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 4396,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 4396
+          },
+          "output_tokens": 273,
+          "output_tokens_details": {
+            "text_tokens": 272
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3712
+          },
+          "total_tokens": 4669,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

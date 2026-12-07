@@ -1,0 +1,15 @@
+{
+  "cases": 63,
+  "runs": 189,
+  "row_match": 189,
+  "check": 189,
+  "preserved": 51,
+  "kept": 18,
+  "completed": 189,
+  "structured_agreement": 63,
+  "raw_exact_agreement": 0,
+  "mean_steps": 3.052910052910053,
+  "mean_tokens": 13385.693121693123,
+  "total_tokens": 2529896,
+  "mean_tokens_per_call": 4384.568457538995
+}

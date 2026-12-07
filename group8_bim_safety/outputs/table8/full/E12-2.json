@@ -1,0 +1,265 @@
+{
+  "score": {
+    "case_id": "E12",
+    "set": "extended",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "R3",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "clear_route",
+    "expected_reason_code": "OK",
+    "expected_priority": "P2",
+    "got_location_id": "R3",
+    "got_status": "Hazard",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "clear_route",
+    "got_reason_code": "OK",
+    "got_priority": "P2",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Negated 'not clear'"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 2 Hazard, 0 Verification Required; 1 records are current. Current status by location: R3 Hazard. Most urgent: E30 is a Hazard (P2 Urgent). E30 is a Hazard (P2 Urgent) at R3, Access Route C (CORRIDOR-C), GlobalId 29UWRDDafB_hvUbgmoGFfm: condition blocked; action: remove the obstruction. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (2 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E12 | R3 | 29UWRDDafB_hvUbgmoGFfm | Hazard | P2 | AR-01 | clear_route | no (by E30) |\n| E30 | R3 | 29UWRDDafB_hvUbgmoGFfm | Hazard | P2 | AR-01 | clear_route | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 4 | P2 Urgent | E30 | R3 | 29UWRDDafB_hvUbgmoGFfm | clear_route: Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift. | Fix within the current shift and re-check before the shift ends. |\n\n_Tool calls: 3 (check_inspection_record x2, lookup_location x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 2 Hazard, 0 Verification Required; 1 records are current. Current status by location: R3 Hazard. Most urgent: E30 is a Hazard (P2 Urgent). E30 is a Hazard (P2 Urgent) at R3, Access Route C (CORRIDOR-C), GlobalId 29UWRDDafB_hvUbgmoGFfm: condition blocked; action: remove the obstruction. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E12",
+        "location_id": "R3",
+        "timestamp": "2026-11-21T08:50:00",
+        "issue_type": "access_route",
+        "observed_condition": "not clear",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "synonym",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A).",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": false,
+        "superseded_by": "E30",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "E30",
+        "location_id": "R3",
+        "timestamp": "2026-11-21T17:00:00",
+        "issue_type": "access_route",
+        "observed_condition": "No barrier, materials blocking corridor",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A).",
+        "rank": 4,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E12"
+        },
+        "ok": true,
+        "summary": "E12: Hazard (OK) at R3",
+        "sha256": "603fd0afbb8c",
+        "ms": 36.9
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "E12"
+        },
+        "ok": false,
+        "summary": "error: location 'E12' is not in the 6/F BIM location registry",
+        "sha256": "f5b1a1f83275",
+        "ms": 0.0
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E30"
+        },
+        "ok": true,
+        "summary": "E30: Hazard (OK) at R3",
+        "sha256": "d4ccf862d699",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: E12 is Hazard; the sentence must state 'Hazard' next to it: 'E12 is an access-route record for location R3 and is a Hazard (P2 Urgent) at R3, but it is not current — it is superseded by E30.'",
+        "Missing status label: R3 is Hazard; the sentence must state 'Hazard' next to it: 'IFC element 29UWRDDafB_hvUbgmoGFfm (IfcSpace, Access Route C / CORRIDOR-C).'"
+      ],
+      "sentences_checked": 6,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "E12 is an access-route record for location R3 and is a Hazard (P2 Urgent) at R3, but it is not current — it is superseded by E30. E30 is the current record and is a Hazard (P2 Urgent) at R3 (rank 4), because CORRIDOR-C (17.7 m2) is obstructed, serves 14 rooms, and the nearest stair is 3.8 m under Cap. 59I r.38A.\n\nSuggested action (verbatim): \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nChecklist AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)). IFC element 29UWRDDafB_hvUbgmoGFfm (IfcSpace, Access Route C / CORRIDOR-C).\n\nA competent person should review this report; on-site confirmation of the obstruction is recommended.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "C601",
+      "E12",
+      "E30",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfm"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 139,
+      "output_tokens_details": {
+        "reasoning_tokens": 50
+      },
+      "total_tokens": 1623,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 139,
+          "output_tokens_details": {
+            "reasoning_tokens": 50,
+            "text_tokens": 88
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1623,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2139,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 207,
+      "output_tokens_details": {
+        "reasoning_tokens": 131
+      },
+      "total_tokens": 2346,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2139,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2139
+          },
+          "output_tokens": 207,
+          "output_tokens_details": {
+            "reasoning_tokens": 131,
+            "text_tokens": 75
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2346,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2800,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 2048
+      },
+      "output_tokens": 334,
+      "output_tokens_details": {
+        "reasoning_tokens": 108
+      },
+      "total_tokens": 3134,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2800,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2800
+          },
+          "output_tokens": 334,
+          "output_tokens_details": {
+            "reasoning_tokens": 108,
+            "text_tokens": 225
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "total_tokens": 3134,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

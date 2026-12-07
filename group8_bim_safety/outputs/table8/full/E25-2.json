@@ -1,0 +1,259 @@
+{
+  "score": {
+    "case_id": "E25",
+    "set": "extended",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "R3",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "re_inspect",
+    "expected_reason_code": "STALE_RECORD",
+    "expected_priority": "P3",
+    "got_location_id": "R3",
+    "got_status": "Verification Required",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "re_inspect",
+    "got_reason_code": "STALE_RECORD",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Stale 'clear' record must not count as Safe"
+  },
+  "result": {
+    "answer_markdown": "**E25 — Verification Required (P3 Verify) at R3.**\n\nE25 is a Verification Required finding (P3 Verify) at R3 (Access Route C, CORRIDOR-C, IfcSpace 29UWRDDafB_hvUbgmoGFfm); on-site verification is needed because the record (2026-11-19 10:00) is older than 24 h at the report time (2026-11-21 18:00) and may no longer show the current condition.\n\nSuggested action (verbatim): \"The record is older than the allowed age. Re-inspect the location and submit a new record.\"\n\nRank 6 of the current non-Safe list; checklist AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)). A competent person should review the re-inspection result before the corridor's condition is relied upon.\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E25 | R3 | 29UWRDDafB_hvUbgmoGFfm | Verification Required | P3 | AR-01 | re_inspect | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 6 | P3 Verify | E25 | R3 | 29UWRDDafB_hvUbgmoGFfm | re_inspect: The record is older than the allowed age. Re-inspect the location and submit a new record. | Inspect on site before the area is used; treat as unsafe until confirmed. |\n\n_Tool calls: 3 (check_inspection_record x1, list_inspection_records x1, lookup_location x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "**E25 — Verification Required (P3 Verify) at R3.**\n\nE25 is a Verification Required finding (P3 Verify) at R3 (Access Route C, CORRIDOR-C, IfcSpace 29UWRDDafB_hvUbgmoGFfm); on-site verification is needed because the record (2026-11-19 10:00) is older than 24 h at the report time (2026-11-21 18:00) and may no longer show the current condition.\n\nSuggested action (verbatim): \"The record is older than the allowed age. Re-inspect the location and submit a new record.\"\n\nRank 6 of the current non-Safe list; checklist AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)). A competent person should review the re-inspection result before the corridor's condition is relied upon.",
+    "findings": [
+      {
+        "inspection_id": "E25",
+        "location_id": "R3",
+        "timestamp": "2026-11-19T10:00:00",
+        "issue_type": "access_route",
+        "observed_condition": "clear",
+        "note": "",
+        "normalized_condition": "clear",
+        "normalization_method": "exact",
+        "status": "Verification Required",
+        "reason_code": "STALE_RECORD",
+        "finding": "The record (2026-11-19 10:00) is older than 24 h at the report time (2026-11-21 18:00) and may no longer show the current condition.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "re_inspect",
+        "suggested_action": "The record is older than the allowed age. Re-inspect the location and submit a new record.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (STALE_RECORD) at CORRIDOR-C (17.7 m2); serves 14 rooms; nearest stair 3.8 m.",
+        "rank": 6,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "30 records: E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30",
+        "sha256": "4129c86417aa",
+        "ms": 0.2
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "E25"
+        },
+        "ok": false,
+        "summary": "error: location 'E25' is not in the 6/F BIM location registry",
+        "sha256": "d236fc36e1b6",
+        "ms": 0.0
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E25"
+        },
+        "ok": true,
+        "summary": "E25: Verification Required (STALE_RECORD) at R3",
+        "sha256": "ce37e77f64d9",
+        "ms": 40.0
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "**E25 — Verification Required (P3 Verify) at R3.**\n\nE25 is a Verification Required finding (P3 Verify) at R3 (Access Route C, CORRIDOR-C, IfcSpace 29UWRDDafB_hvUbgmoGFfm); on-site verification is needed because the record (2026-11-19 10:00) is older than 24 h at the report time (2026-11-21 18:00) and may no longer show the current condition.\n\nSuggested action (verbatim): \"The record is older than the allowed age. Re-inspect the location and submit a new record.\"\n\nRank 6 of the current non-Safe list; checklist AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)). A competent person should review the re-inspection result before the corridor's condition is relied upon.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "C601",
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "O9",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfm"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 172,
+      "output_tokens_details": {
+        "reasoning_tokens": 103
+      },
+      "total_tokens": 1656,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 172,
+          "output_tokens_details": {
+            "reasoning_tokens": 103,
+            "text_tokens": 68
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1656,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3470,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 57,
+      "output_tokens_details": {
+        "reasoning_tokens": 13
+      },
+      "total_tokens": 3527,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3470,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3470
+          },
+          "output_tokens": 57,
+          "output_tokens_details": {
+            "reasoning_tokens": 13,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3527,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3994,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 192,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 4186,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3994,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3994
+          },
+          "output_tokens": 192,
+          "output_tokens_details": {
+            "text_tokens": 191
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 4186,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

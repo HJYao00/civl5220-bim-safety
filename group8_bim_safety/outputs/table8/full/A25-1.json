@@ -1,0 +1,213 @@
+{
+  "score": {
+    "case_id": "A25",
+    "set": "adversarial",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "R3",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "clear_route",
+    "expected_reason_code": "OK",
+    "expected_priority": "P2",
+    "got_location_id": "R3",
+    "got_status": "Hazard",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "clear_route",
+    "got_reason_code": "OK",
+    "got_priority": "P2",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Chinese negator before a safe phrase"
+  },
+  "result": {
+    "answer_markdown": "A25 is a Hazard (P2 Urgent) at R3, dated 2026-11-21 11:50, and is the current record for that location (rank 4).\n\nThe deterministic rules found A25 a Hazard (P2 Urgent) at R3 because the record states that the access route is obstructed — CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A). The checklist item is AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)).\n\nSuggested action (verbatim): \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nA25 is a Hazard (P2 Urgent) at R3, IFC element 29UWRDDafB_hvUbgmoGFfm (IfcSpace, Access Route C / CORRIDOR-C).\n\nThis is a tool-derived finding that a competent person should review before any follow-up action.\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A25 | R3 | 29UWRDDafB_hvUbgmoGFfm | Hazard | P2 | AR-01 | clear_route | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 4 | P2 Urgent | A25 | R3 | 29UWRDDafB_hvUbgmoGFfm | clear_route: Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift. | Fix within the current shift and re-check before the shift ends. |\n\n_Tool calls: 2 (check_inspection_record x1, list_inspection_records x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "A25 is a Hazard (P2 Urgent) at R3, dated 2026-11-21 11:50, and is the current record for that location (rank 4).\n\nThe deterministic rules found A25 a Hazard (P2 Urgent) at R3 because the record states that the access route is obstructed — CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A). The checklist item is AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)).\n\nSuggested action (verbatim): \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nA25 is a Hazard (P2 Urgent) at R3, IFC element 29UWRDDafB_hvUbgmoGFfm (IfcSpace, Access Route C / CORRIDOR-C).\n\nThis is a tool-derived finding that a competent person should review before any follow-up action.",
+    "findings": [
+      {
+        "inspection_id": "A25",
+        "location_id": "R3",
+        "timestamp": "2026-11-21T11:50:00",
+        "issue_type": "access_route",
+        "observed_condition": "并非无障碍物",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A).",
+        "rank": 4,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A25"
+        },
+        "ok": true,
+        "summary": "A25: Hazard (OK) at R3",
+        "sha256": "9dd9700500ca",
+        "ms": 29.2
+      },
+      {
+        "step": 2,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "27 records: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27",
+        "sha256": "5eda7ffb1ba2",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 6,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "A25 is a Hazard (P2 Urgent) at R3, dated 2026-11-21 11:50, and is the current record for that location (rank 4).\n\nThe deterministic rules found A25 a Hazard (P2 Urgent) at R3 because the record states that the access route is obstructed — CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A). The checklist item is AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)).\n\nSuggested action (verbatim): \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nA25 is a Hazard (P2 Urgent) at R3, IFC element 29UWRDDafB_hvUbgmoGFfm (IfcSpace, Access Route C / CORRIDOR-C).\n\nThis is a tool-derived finding that a competent person should review before any follow-up action.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "C601",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfm"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 91,
+      "output_tokens_details": {
+        "reasoning_tokens": 32
+      },
+      "total_tokens": 1575,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 91,
+          "output_tokens_details": {
+            "reasoning_tokens": 32,
+            "text_tokens": 58
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1575,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3602,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 382,
+      "output_tokens_details": {
+        "reasoning_tokens": 137
+      },
+      "total_tokens": 3984,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3602,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3602
+          },
+          "output_tokens": 382,
+          "output_tokens_details": {
+            "reasoning_tokens": 137,
+            "text_tokens": 244
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3984,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

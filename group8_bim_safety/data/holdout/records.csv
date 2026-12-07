@@ -1,0 +1,9 @@
+inspection_id,location_id,timestamp,issue_type,observed_condition,note
+H01,O1,2026-12-07 09:01,floor_opening,Steel lid bolted flush over the entire penetration,
+H02,O2,2026-12-07 09:02,floor_opening,The hatch was lifted away and the void is exposed,
+H03,O3,2026-12-07 09:03,floor_opening,未能进入房间查看洞口,
+H04,R1,2026-12-07 09:04,access_route,Walked the full corridor. Nothing in the way.,
+H05,R2,2026-12-07 09:05,access_route,一排手推车横在过道上，人过不去,
+H06,R3,2026-12-07 09:06,access_route,Delivery due later; passage condition not inspected today,
+H07,O2,2026-12-07 09:07,floor_opening,uncovered,Evening handover
+H08,R1,2026-12-07 09:08,access_route,clear,

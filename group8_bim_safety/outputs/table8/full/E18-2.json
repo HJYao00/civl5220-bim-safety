@@ -1,0 +1,189 @@
+{
+  "score": {
+    "case_id": "E18",
+    "set": "extended",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "",
+    "expected_action_code": "confirm_location",
+    "expected_reason_code": "UNMATCHED_LOCATION",
+    "expected_priority": "P4",
+    "got_location_id": "",
+    "got_status": "Verification Required",
+    "got_checklist_id": "",
+    "got_action_code": "confirm_location",
+    "got_reason_code": "UNMATCHED_LOCATION",
+    "got_priority": "P4",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Unknown location ID"
+  },
+  "result": {
+    "answer_markdown": "E18 is Verification Required (P4 Record) at O9: reason UNMATCHED_LOCATION; action: confirm the location. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (2 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E18 | O9 | - | Verification Required | P4 | - | confirm_location | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 8 | P4 Record | E18 | O9 | - | confirm_location: Confirm the location against the 6/F BIM location registry, correct the location ID in the record, and run the check again. | Correct the inspection record and run the check again. |\n\n_Tool calls: 2 (check_inspection_record x1, lookup_location x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "E18 is Verification Required (P4 Record) at O9: reason UNMATCHED_LOCATION; action: confirm the location. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E18",
+        "location_id": "O9",
+        "timestamp": "2026-11-21T09:30:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "uncovered",
+        "note": "",
+        "normalized_condition": "uncovered",
+        "normalization_method": "exact",
+        "status": "Verification Required",
+        "reason_code": "UNMATCHED_LOCATION",
+        "finding": "Location 'O9' is not in the 6/F BIM location registry.",
+        "checklist_id": "",
+        "checklist_ref": "",
+        "action_code": "confirm_location",
+        "suggested_action": "Confirm the location against the 6/F BIM location registry, correct the location ID in the record, and run the check again.",
+        "priority": "P4",
+        "priority_label": "Record",
+        "priority_reason": "Record problem (UNMATCHED_LOCATION): the location ID is not in the 6/F registry.",
+        "rank": 8,
+        "floor": "",
+        "element_id": "",
+        "element_type": "",
+        "location_name": "",
+        "bim_context": "",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": false
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E18"
+        },
+        "ok": true,
+        "summary": "E18: Verification Required (UNMATCHED_LOCATION) at O9",
+        "sha256": "ac56ef573b53",
+        "ms": 41.8
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "E18"
+        },
+        "ok": false,
+        "summary": "error: location 'E18' is not in the 6/F BIM location registry",
+        "sha256": "cf79ce8e673b",
+        "ms": 0.0
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Benign claim 'not hazard' about E18 whose status is Verification Required: 'this is a record-quality issue rather than a confirmed physical hazard, so i have not assigned any hazard priority beyond the p4 record rank returned by the tool.'",
+        "Status contradiction: E18 is Verification Required but the text says Hazard: 'this is a record-quality issue rather than a confirmed physical hazard, so i have not assigned any hazard priority beyond the p4 record rank returned by the tool.'"
+      ],
+      "sentences_checked": 7,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "**E18 is Verification Required (P4 Record).**\n\nThe record's location ID does not exist in the 6/F BIM location registry, so the deterministic rules cannot match the finding to a BIM element (reason code UNMATCHED_LOCATION). Verification Required — the condition cannot be confirmed from the record as submitted, and on-site verification/reconciliation is needed.\n\nSuggested action (verbatim): \"Confirm the location against the 6/F BIM location registry, correct the location ID in the record, and run the check again.\"\n\nThis is a record-quality issue rather than a confirmed physical hazard, so I have not assigned any hazard priority beyond the P4 Record rank returned by the tool. Once the location ID is corrected by the inspector, re-run the check to obtain the real status.\n\nA competent person should review this before it is filed.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "E18",
+      "O1",
+      "O2",
+      "O3",
+      "O9",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": []
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 156,
+      "output_tokens_details": {
+        "reasoning_tokens": 81
+      },
+      "total_tokens": 1640,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 156,
+          "output_tokens_details": {
+            "reasoning_tokens": 81,
+            "text_tokens": 74
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1640,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2010,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 761,
+      "output_tokens_details": {
+        "reasoning_tokens": 589
+      },
+      "total_tokens": 2771,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2010,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2010
+          },
+          "output_tokens": 761,
+          "output_tokens_details": {
+            "reasoning_tokens": 589,
+            "text_tokens": 171
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2771,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

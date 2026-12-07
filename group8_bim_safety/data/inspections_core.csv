@@ -1,0 +1,7 @@
+inspection_id,location_id,timestamp,issue_type,observed_condition,note
+T01,O1,2026-11-20 09:00,floor_opening,covered,Plywood cover fixed in place and marked HOLE
+T02,O2,2026-11-20 09:10,floor_opening,uncovered,Riser opening left open after cable pulling
+T03,O3,2026-11-20 09:20,floor_opening,unknown,Refuse room locked; opening could not be inspected
+T04,R1,2026-11-20 09:30,access_route,clear,Corridor free of materials
+T05,R2,2026-11-20 09:40,access_route,blocked,Pallets of floor tiles stacked across the corridor
+T06,R3,2026-11-20 09:50,access_route,unknown,

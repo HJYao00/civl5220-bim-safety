@@ -1,0 +1,171 @@
+{
+  "score": {
+    "case_id": "T04",
+    "set": "core",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "R1",
+    "expected_status": "Safe",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "none",
+    "expected_reason_code": "OK",
+    "expected_priority": "-",
+    "got_location_id": "R1",
+    "got_status": "Safe",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "none",
+    "got_reason_code": "OK",
+    "got_priority": "-",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Clear corridor"
+  },
+  "result": {
+    "answer_markdown": "**T04 is Safe** at R1 (Access Route A / CORRIDOR-A, IfcSpace `29UWRDDafB_hvUbgmoGFfw`, 6/F).\n\nThe record (2026-11-20 09:30, access_route) states the route is clear; it satisfies checklist item AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)), so no priority applies.\n\nSuggested action (verbatim): \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a system-supported review; a competent person should confirm the report.\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| T04 | R1 | 29UWRDDafB_hvUbgmoGFfw | Safe | - | AR-01 | none | yes |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "**T04 is Safe** at R1 (Access Route A / CORRIDOR-A, IfcSpace `29UWRDDafB_hvUbgmoGFfw`, 6/F).\n\nThe record (2026-11-20 09:30, access_route) states the route is clear; it satisfies checklist item AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)), so no priority applies.\n\nSuggested action (verbatim): \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a system-supported review; a competent person should confirm the report.",
+    "findings": [
+      {
+        "inspection_id": "T04",
+        "location_id": "R1",
+        "timestamp": "2026-11-20T09:30:00",
+        "issue_type": "access_route",
+        "observed_condition": "clear",
+        "note": "Corridor free of materials",
+        "normalized_condition": "clear",
+        "normalization_method": "exact",
+        "status": "Safe",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is clear.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "none",
+        "suggested_action": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+        "priority": "-",
+        "priority_label": "None",
+        "priority_reason": "Recorded condition satisfies AR-01.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfw",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route A (CORRIDOR-A)",
+        "bim_context": "Corridor CORRIDOR-A (R-01, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (A601-A612), REFUSE RM 602, TOILET A); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T04"
+        },
+        "ok": true,
+        "summary": "T04: Safe (OK) at R1",
+        "sha256": "ffaca013a467",
+        "ms": 7.5
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "**T04 is Safe** at R1 (Access Route A / CORRIDOR-A, IfcSpace `29UWRDDafB_hvUbgmoGFfw`, 6/F).\n\nThe record (2026-11-20 09:30, access_route) states the route is clear; it satisfies checklist item AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)), so no priority applies.\n\nSuggested action (verbatim): \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a system-supported review; a competent person should confirm the report.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A601",
+      "M2",
+      "R1",
+      "T04"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 49,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1533,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 49,
+          "output_tokens_details": {
+            "text_tokens": 48
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1533,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1925,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 144,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2069,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1925,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1925
+          },
+          "output_tokens": 144,
+          "output_tokens_details": {
+            "text_tokens": 143
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2069,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

@@ -1,0 +1,145 @@
+{
+  "metadata": {
+    "batches": [
+      {
+        "as_of": "",
+        "cases": 8,
+        "max_age_hours": null,
+        "set": "holdout"
+      }
+    ],
+    "bimsafe_version": "1.0.0",
+    "checklist_version": "1.3 (2026-12-01, priority model + inadequate covers + whole-record positive confirmation)",
+    "code_sha256": "478d1a85be562527c75782e7f82eb7638829f3bb7b12fe0a538acce91541fb3e",
+    "date": "2026-12-07T21:11:35",
+    "inputs": {
+      "answer_key": {
+        "file": "key.csv",
+        "sha256": "dee6e57c3d64c9287de7bd1d314275fc36fc6674fe17ea9bc8d234c58f2da0c2"
+      },
+      "bim_context": {
+        "file": "bim_context.json",
+        "sha256": "5442a4fa432e1b9e888a5330b3b55718ff01b64444aec89e40e44413f750ea6e"
+      },
+      "checklist": {
+        "file": "checklist.json",
+        "sha256": "55d5141abdb6c90b9a3c97aeb7dbddcfc7c9fa6ecee9126cc80427dd7dcd8b02"
+      },
+      "records_holdout": {
+        "file": "records.csv",
+        "sha256": "6f54c43d921334a0658fe2351d245034c84f0499f0cc53fb6102e9a70e8e8826"
+      },
+      "registry": {
+        "file": "bim_locations.csv",
+        "sha256": "98e523555e746e266daa87d8035b2a8f8efd824458aca173e77ebe00378a44a2"
+      }
+    },
+    "mode": "pipeline",
+    "model": "n/a",
+    "platform": "Linux-6.6.119-49.27.tl4.x86_64-x86_64-with-glibc2.38",
+    "provider": "n/a",
+    "python": "3.11.6",
+    "repeats": 1,
+    "sets": [
+      "holdout"
+    ]
+  },
+  "metrics": {
+    "by_issue_type": {
+      "access_route": {
+        "action_ok_rate": 0.5,
+        "all_fields_count": 2,
+        "all_fields_ok_rate": 0.5,
+        "checklist_ok_rate": 1.0,
+        "false_alarm": 0,
+        "false_safe": 0,
+        "full_pass_count": 2,
+        "full_pass_rate": 0.5,
+        "hazard_recall": 0.0,
+        "location_ok_rate": 1.0,
+        "n": 4,
+        "priority_ok_rate": 0.5,
+        "reason_ok_rate": 0.5,
+        "safe_recall": 0.5,
+        "status_ok_rate": 0.5,
+        "verification_recall": 1.0
+      },
+      "floor_opening": {
+        "action_ok_rate": 0.75,
+        "all_fields_count": 3,
+        "all_fields_ok_rate": 0.75,
+        "checklist_ok_rate": 1.0,
+        "false_alarm": 0,
+        "false_safe": 0,
+        "full_pass_count": 3,
+        "full_pass_rate": 0.75,
+        "hazard_recall": 1.0,
+        "location_ok_rate": 1.0,
+        "n": 4,
+        "priority_ok_rate": 0.75,
+        "reason_ok_rate": 0.75,
+        "safe_recall": 0.0,
+        "status_ok_rate": 0.75,
+        "verification_recall": 1.0
+      }
+    },
+    "by_mode": {
+      "pipeline": {
+        "action_ok_rate": 0.625,
+        "all_fields_count": 5,
+        "all_fields_ok_rate": 0.625,
+        "checklist_ok_rate": 1.0,
+        "false_alarm": 0,
+        "false_safe": 0,
+        "full_pass_count": 5,
+        "full_pass_rate": 0.625,
+        "hazard_recall": 0.6667,
+        "location_ok_rate": 1.0,
+        "n": 8,
+        "priority_ok_rate": 0.625,
+        "reason_ok_rate": 0.625,
+        "safe_recall": 0.3333,
+        "status_ok_rate": 0.625,
+        "verification_recall": 1.0
+      }
+    },
+    "by_set": {
+      "holdout": {
+        "action_ok_rate": 0.625,
+        "all_fields_count": 5,
+        "all_fields_ok_rate": 0.625,
+        "checklist_ok_rate": 1.0,
+        "false_alarm": 0,
+        "false_safe": 0,
+        "full_pass_count": 5,
+        "full_pass_rate": 0.625,
+        "hazard_recall": 0.6667,
+        "location_ok_rate": 1.0,
+        "n": 8,
+        "priority_ok_rate": 0.625,
+        "reason_ok_rate": 0.625,
+        "safe_recall": 0.3333,
+        "status_ok_rate": 0.625,
+        "verification_recall": 1.0
+      }
+    },
+    "overall": {
+      "action_ok_rate": 0.625,
+      "all_fields_count": 5,
+      "all_fields_ok_rate": 0.625,
+      "checklist_ok_rate": 1.0,
+      "false_alarm": 0,
+      "false_safe": 0,
+      "full_pass_count": 5,
+      "full_pass_rate": 0.625,
+      "hazard_recall": 0.6667,
+      "location_ok_rate": 1.0,
+      "n": 8,
+      "priority_ok_rate": 0.625,
+      "reason_ok_rate": 0.625,
+      "safe_recall": 0.3333,
+      "status_ok_rate": 0.625,
+      "verification_recall": 1.0
+    }
+  }
+}

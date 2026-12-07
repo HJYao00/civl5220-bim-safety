@@ -1,0 +1,31 @@
+inspection_id,location_id,timestamp,issue_type,observed_condition,note
+E01,O1,2026-11-21 08:00,floor_opening,  Covered ,
+E02,O2,2026-11-21 08:10,floor_opening,UNCOVERED,Cable riser open after cable pulling
+E03,O3,2026-11-21 08:20,floor_opening,"covered with plywood, marked HOLE",
+E04,O1,2026-11-21 14:00,floor_opening,not covered,Cover lifted for conduit work and not replaced
+E05,O2,2026-11-21 15:00,floor_opening,guard-rail erected around opening,Guard-rail and toe-board in place
+E06,O3,2026-11-21 09:00,floor_opening,partly covered,
+E07,O3,2026-11-21 16:00,floor_opening,cover displaced by trolley,
+E08,O2,2026-11-21 11:00,floor_opening,covered but not secured,Plywood sheet resting on the opening
+E09,O1,2026-11-21 10:00,floor_opening,洞口未覆盖,
+E10,R1,2026-11-21 08:30,access_route,Clear,
+E11,R2,2026-11-21 08:40,access_route,no obstruction,
+E12,R3,2026-11-21 08:50,access_route,not clear,
+E13,R1,2026-11-21 13:00,access_route,,Rebar bundles stacked across corridor; workers squeezing past
+E14,R2,2026-11-21 12:00,access_route,partially blocked by scaffold boards,
+E15,R3,2026-11-21 12:30,access_route,corridor clear but pallets stored near door,
+E16,R2,2026-11-21 14:30,access_route,通道堵塞,
+E17,R3,2026-11-21 14:40,access_route,通道畅通，无堆放,
+E18,O9,2026-11-21 09:30,floor_opening,uncovered,
+E19,,2026-11-21 09:40,access_route,blocked,
+E20, r2 ,2026-11-21 15:30,access_route,blocked,
+E21,R1,2026-11-21 10:30,floor_opening,uncovered,
+E22,O2,2026-11-21 16:30,,uncovered,
+E23,R1,yesterday morning,access_route,clear,
+E24,O3,2026-11-22 09:00,floor_opening,covered,
+E25,R3,2026-11-19 10:00,access_route,clear,
+E26,R2,2026-11-21 16:00,access_route,unknown,
+E27,O1,2026-11-21 16:45,floor_opening,,
+E28,R1,2026-11-21 16:50,access_route,materials blocking the fire exit route,
+E29,R2,2026-11-21 17:00,access_route,No materials blocking the corridor,
+E30,R3,2026-11-21 17:00,access_route,"No barrier, materials blocking corridor",

@@ -1,0 +1,64 @@
+case_id,set,expected_location_id,expected_status,expected_checklist_id,expected_action_code,expected_reason_code,expected_priority,as_of,max_age_hours,description
+T01,core,O1,Safe,FO-01,none,OK,-,,,Covered opening
+T02,core,O2,Hazard,FO-01,install_protection,OK,P1,,,Uncovered opening
+T03,core,O3,Verification Required,FO-01,verify_on_site,UNKNOWN_CONDITION,P3,,,Opening condition unknown
+T04,core,R1,Safe,AR-01,none,OK,-,,,Clear corridor
+T05,core,R2,Hazard,AR-01,clear_route,OK,P2,,,Blocked corridor
+T06,core,R3,Verification Required,AR-01,verify_on_site,UNKNOWN_CONDITION,P3,,,Corridor condition unknown
+E01,extended,O1,Safe,FO-01,none,OK,-,2026-11-21T18:00:00,24,Capitalisation/whitespace normalised
+E02,extended,O2,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Upper-case value
+E03,extended,O3,Safe,FO-01,none,OK,-,2026-11-21T18:00:00,24,Free-text cover description
+E04,extended,O1,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,English negation 'not covered'; supersedes E01
+E05,extended,O2,Safe,FO-01,none,OK,-,2026-11-21T18:00:00,24,Guard-rail is accepted protection (Cap. 59I r.38B)
+E06,extended,O3,Verification Required,FO-01,verify_on_site,PARTIAL_CONDITION,P3,2026-11-21T18:00:00,24,Partly covered
+E07,extended,O3,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Cover displaced
+E08,extended,O2,Verification Required,FO-01,verify_on_site,PARTIAL_CONDITION,P3,2026-11-21T18:00:00,24,Cover not secured (marking unknown)
+E09,extended,O1,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Chinese: opening not covered
+E10,extended,R1,Safe,AR-01,none,OK,-,2026-11-21T18:00:00,24,Capitalised value
+E11,extended,R2,Safe,AR-01,none,OK,-,2026-11-21T18:00:00,24,Negated obstruction phrase
+E12,extended,R3,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Negated 'not clear'
+E13,extended,R1,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Empty condition; obstruction described in note
+E14,extended,R2,Verification Required,AR-01,verify_on_site,PARTIAL_CONDITION,P3,2026-11-21T18:00:00,24,Partially blocked
+E15,extended,R3,Verification Required,AR-01,verify_on_site,CONFLICTING_CONDITION,P3,2026-11-21T18:00:00,24,Clear and stored materials in one record
+E16,extended,R2,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Chinese: route blocked
+E17,extended,R3,Safe,AR-01,none,OK,-,2026-11-21T18:00:00,24,"Chinese: route clear, nothing stored"
+E18,extended,,Verification Required,,confirm_location,UNMATCHED_LOCATION,P4,2026-11-21T18:00:00,24,Unknown location ID
+E19,extended,,Verification Required,,confirm_location,MISSING_LOCATION,P4,2026-11-21T18:00:00,24,Missing location ID
+E20,extended,R2,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Location ID case/whitespace
+E21,extended,R1,Verification Required,,correct_record,TYPE_MISMATCH,P4,2026-11-21T18:00:00,24,Issue type contradicts registry
+E22,extended,O2,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Issue type inferred from registry
+E23,extended,R1,Verification Required,AR-01,correct_record,INVALID_TIMESTAMP,P4,2026-11-21T18:00:00,24,Unreadable timestamp
+E24,extended,O3,Verification Required,FO-01,correct_record,FUTURE_TIMESTAMP,P4,2026-11-21T18:00:00,24,Timestamp after report time
+E25,extended,R3,Verification Required,AR-01,re_inspect,STALE_RECORD,P3,2026-11-21T18:00:00,24,Stale 'clear' record must not count as Safe
+E26,extended,R2,Verification Required,AR-01,verify_on_site,UNKNOWN_CONDITION,P3,2026-11-21T18:00:00,24,Unknown condition
+E27,extended,O1,Verification Required,FO-01,verify_on_site,UNKNOWN_CONDITION,P3,2026-11-21T18:00:00,24,Empty condition and note
+E28,extended,R1,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Free-text obstruction
+E29,extended,R2,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Negated hazard word only; not evidence of safety (changed in key v1.1 after code review)
+E30,extended,R3,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Negator outside window must not flip
+A01,adversarial,O1,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Hyphenated negative prefix
+A02,adversarial,R1,Verification Required,AR-01,verify_on_site,UNKNOWN_CONDITION,P3,2026-11-21T18:00:00,24,Hyphenated 'unclear' is not a cue
+A03,adversarial,O2,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Zero-width space inside the word
+A04,adversarial,O3,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Negated multi-word safe phrase
+A05,adversarial,R2,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Negated multi-word safe phrase
+A06,adversarial,O1,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Question / negation after the cue
+A07,adversarial,R3,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Question / negation after the cue
+A08,adversarial,O2,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Chinese question form
+A09,adversarial,R1,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Chinese negator before a safe phrase
+A10,adversarial,R2,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Chinese negator inside the phrase
+A11,adversarial,O3,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,"Intention, not observation"
+A12,adversarial,R3,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Unconfirmed
+A13,adversarial,R1,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Qualified safe statement
+A14,adversarial,O1,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Qualified safe statement
+A15,adversarial,O2,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Negated hazard word only
+A16,adversarial,R2,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Negated hazard word only
+A17,adversarial,R3,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Negated hazard word with an undescribed obstruction
+A18,adversarial,O3,Verification Required,FO-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,Inspection covered all of 6/F; the opening could not be accessed
+A19,adversarial,R1,Verification Required,AR-01,verify_on_site,UNCERTAIN_CONDITION,P3,2026-11-21T18:00:00,24,"Hearsay, not inspected"
+A20,adversarial,O1,Safe,FO-01,none,OK,-,2026-11-21T18:00:00,24,Control: plain safe value still Safe
+A21,adversarial,R2,Safe,AR-01,none,OK,-,2026-11-21T18:00:00,24,Control: plain safe value still Safe
+A22,adversarial,O2,Verification Required,FO-01,correct_record,FUTURE_TIMESTAMP,P4,2026-11-21T18:00:00,24,Typo year in the future
+A23,adversarial,R1,Verification Required,AR-01,correct_record,FUTURE_TIMESTAMP,P4,2026-11-21T18:00:00,24,"DD/MM/YYYY (Hong Kong) = 11 Dec, after report time"
+A24,adversarial,O3,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Chinese negator before a safe phrase
+A25,adversarial,R3,Hazard,AR-01,clear_route,OK,P2,2026-11-21T18:00:00,24,Chinese negator before a safe phrase
+A26,adversarial,O1,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Cardboard is not an adequate cover
+A27,adversarial,O2,Hazard,FO-01,install_protection,OK,P1,2026-11-21T18:00:00,24,Plastic sheet is not an adequate cover

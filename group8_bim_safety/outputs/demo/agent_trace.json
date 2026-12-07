@@ -1,0 +1,254 @@
+[
+  {
+    "request": "Check all records and summarise the hazards",
+    "steps": 2,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 6,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_all_records",
+        "args": {},
+        "ok": true,
+        "summary": "6 findings: 2 Safe, 2 Hazard, 2 Verification Required",
+        "sha256": "5445337c00d1",
+        "ms": 7.7
+      }
+    ]
+  },
+  {
+    "request": "Check T02",
+    "steps": 3,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 3,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T02"
+        },
+        "ok": true,
+        "summary": "T02: Hazard (OK) at O2",
+        "sha256": "52450659c2d8",
+        "ms": 6.7
+      },
+      {
+        "step": 2,
+        "name": "get_checklist_item",
+        "args": {
+          "checklist_id": "FO-01"
+        },
+        "ok": true,
+        "summary": "FO-01: Floor openings protected against falls",
+        "sha256": "4d5ee3e02aca",
+        "ms": 0.1
+      }
+    ]
+  },
+  {
+    "request": "What is at location R2?",
+    "steps": 4,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "R2"
+        },
+        "ok": true,
+        "summary": "R2 -> IfcSpace 29UWRDDafB_hvUbgmoGFfz",
+        "sha256": "faf70d78716d",
+        "ms": 0.1
+      },
+      {
+        "step": 2,
+        "name": "get_bim_context",
+        "args": {
+          "location_id": "R2"
+        },
+        "ok": true,
+        "summary": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open o",
+        "sha256": "382fd675c0bb",
+        "ms": 0.2
+      },
+      {
+        "step": 3,
+        "name": "list_inspection_records",
+        "args": {
+          "location_id": "R2"
+        },
+        "ok": true,
+        "summary": "1 records: T05",
+        "sha256": "f8d16eb7845a",
+        "ms": 0.0
+      },
+      {
+        "step": 4,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T05"
+        },
+        "ok": true,
+        "summary": "T05: Hazard (OK) at R2",
+        "sha256": "9d7413640fc7",
+        "ms": 6.5
+      }
+    ]
+  },
+  {
+    "request": "Which corridors are blocked?",
+    "steps": 2,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_all_records",
+        "args": {
+          "issue_type": "access_route"
+        },
+        "ok": true,
+        "summary": "3 findings: 1 Safe, 1 Hazard, 1 Verification Required",
+        "sha256": "854515d35d0c",
+        "ms": 6.5
+      }
+    ]
+  },
+  {
+    "request": "Show the BIM context of O1",
+    "steps": 4,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "O1"
+        },
+        "ok": true,
+        "summary": "O1 -> IfcOpeningElement 0YWDdPAyLlRBE3flZFFRfw",
+        "sha256": "ee22f34837c7",
+        "ms": 0.1
+      },
+      {
+        "step": 2,
+        "name": "get_bim_context",
+        "args": {
+          "location_id": "O1"
+        },
+        "ok": true,
+        "summary": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0",
+        "sha256": "8efd00a99392",
+        "ms": 0.1
+      },
+      {
+        "step": 3,
+        "name": "list_inspection_records",
+        "args": {
+          "location_id": "O1"
+        },
+        "ok": true,
+        "summary": "1 records: T01",
+        "sha256": "68f6ea647b59",
+        "ms": 0.0
+      },
+      {
+        "step": 4,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T01"
+        },
+        "ok": true,
+        "summary": "T01: Safe (OK) at O1",
+        "sha256": "aa9cd81358e6",
+        "ms": 6.5
+      }
+    ]
+  },
+  {
+    "request": "检查所有记录",
+    "steps": 2,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 10,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_all_records",
+        "args": {},
+        "ok": true,
+        "summary": "6 findings: 2 Safe, 2 Hazard, 2 Verification Required",
+        "sha256": "5445337c00d1",
+        "ms": 6.8
+      }
+    ]
+  },
+  {
+    "request": "T05 怎么处理",
+    "steps": 3,
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 4,
+      "fallback_used": false,
+      "notes": []
+    },
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T05"
+        },
+        "ok": true,
+        "summary": "T05: Hazard (OK) at R2",
+        "sha256": "9d7413640fc7",
+        "ms": 6.5
+      },
+      {
+        "step": 2,
+        "name": "get_checklist_item",
+        "args": {
+          "checklist_id": "AR-01"
+        },
+        "ok": true,
+        "summary": "AR-01: Access routes kept free of obstruction",
+        "sha256": "e225352c6ee3",
+        "ms": 0.0
+      }
+    ]
+  }
+]

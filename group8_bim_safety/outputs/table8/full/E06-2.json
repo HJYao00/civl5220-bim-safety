@@ -1,0 +1,291 @@
+{
+  "score": {
+    "case_id": "E06",
+    "set": "extended",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "O3",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "PARTIAL_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "O3",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "PARTIAL_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Partly covered"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O3 Hazard. Most urgent: E07 is a Hazard (P1 Immediate). E07 is a Hazard (P1 Immediate) at O3, Floor Opening C (REFUSE RM 602 refuse chute), GlobalId 3MIGBhJnz7nhekFN7v3VOM: condition uncovered; action: install protection (cover or guard-rails). 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (3 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E06 | O3 | 3MIGBhJnz7nhekFN7v3VOM | Verification Required | P3 | FO-01 | verify_on_site | no (by E07) |\n| E07 | O3 | 3MIGBhJnz7nhekFN7v3VOM | Hazard | P1 | FO-01 | install_protection | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 1 | P1 Immediate | E07 | O3 | 3MIGBhJnz7nhekFN7v3VOM | install_protection: Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes. | Stop access to the area now and make it safe before work resumes. |\n\n_Tool calls: 3 (check_inspection_record x2, list_inspection_records x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O3 Hazard. Most urgent: E07 is a Hazard (P1 Immediate). E07 is a Hazard (P1 Immediate) at O3, Floor Opening C (REFUSE RM 602 refuse chute), GlobalId 3MIGBhJnz7nhekFN7v3VOM: condition uncovered; action: install protection (cover or guard-rails). 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E06",
+        "location_id": "O3",
+        "timestamp": "2026-11-21T09:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "partly covered",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "PARTIAL_CONDITION",
+        "finding": "The record describes partial or deficient protection or obstruction ('partly covered'), so the condition must be confirmed on site.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (PARTIAL_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "3MIGBhJnz7nhekFN7v3VOM",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening C (REFUSE RM 602 refuse chute)",
+        "bim_context": "800 x 600 mm slab opening in REFUSE RM 602 (host slab: 200x200 Non Slip Homogeneous Floor, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room opens onto CORRIDOR-A (R1), CORRIDOR-B (R2), CORRIDOR-C (R3)",
+        "is_current": false,
+        "superseded_by": "E07",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "E07",
+        "location_id": "O3",
+        "timestamp": "2026-11-21T16:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "cover displaced by trolley",
+        "note": "",
+        "normalized_condition": "uncovered",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the floor opening is uncovered or its protection is missing.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "install_protection",
+        "suggested_action": "Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.",
+        "priority": "P1",
+        "priority_label": "Immediate",
+        "priority_reason": "Uncovered 800 x 600 mm opening with a 3.0 m fall to 5/F (>= 2 m, Cap. 59I r.38B).",
+        "rank": 1,
+        "floor": "6/F",
+        "element_id": "3MIGBhJnz7nhekFN7v3VOM",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening C (REFUSE RM 602 refuse chute)",
+        "bim_context": "800 x 600 mm slab opening in REFUSE RM 602 (host slab: 200x200 Non Slip Homogeneous Floor, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room opens onto CORRIDOR-A (R1), CORRIDOR-B (R2), CORRIDOR-C (R3)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E06"
+        },
+        "ok": true,
+        "summary": "E06: Verification Required (PARTIAL_CONDITION) at O3",
+        "sha256": "9fa4a1b85cac",
+        "ms": 28.1
+      },
+      {
+        "step": 2,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "30 records: E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30",
+        "sha256": "4129c86417aa",
+        "ms": 0.2
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E07"
+        },
+        "ok": true,
+        "summary": "E07: Hazard (OK) at O3",
+        "sha256": "d99f388f97aa",
+        "ms": 0.3
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: E06 is Verification Required; the sentence must state 'Verification Required' next to it: 'E06 — O3 (Floor Opening C, REFUSE RM 602):'",
+        "Benign claim 'covered' about E06 whose status is Verification Required: '- E06 is  Verification Required (P3 Verify)  at O3 — record notes \"partly covered\", so the condition is unconfirmed; on-site verification is needed.'",
+        "Missing status label: E06 is Verification Required; the sentence must state 'Verification Required' next to it: 'Important:  E06 is not current — it was superseded by E07.'"
+      ],
+      "sentences_checked": 7,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "**E06 — O3 (Floor Opening C, REFUSE RM 602):**\n\n- E06 is **Verification Required (P3 Verify)** at O3 — record notes \"partly covered\", so the condition is unconfirmed; on-site verification is needed.\n- Suggested action (verbatim): \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\n**Important:** E06 is not current — it was superseded by E07.\n\n- E07 is a **Hazard (P1 Immediate)** at O3 (\"cover displaced by trolley\").\n- Suggested action (verbatim): \"Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.\"\n\nThese are tool-derived findings for a competent person's review; I do not replace the inspector.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "O1",
+      "O2",
+      "O3",
+      "O9",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "3MIGBhJnz7nhekFN7v3VOM"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 121,
+      "output_tokens_details": {
+        "reasoning_tokens": 63
+      },
+      "total_tokens": 1605,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 121,
+          "output_tokens_details": {
+            "reasoning_tokens": 63,
+            "text_tokens": 57
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1605,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3860,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 155,
+      "output_tokens_details": {
+        "reasoning_tokens": 112
+      },
+      "total_tokens": 4015,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3860,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3860
+          },
+          "output_tokens": 155,
+          "output_tokens_details": {
+            "reasoning_tokens": 112,
+            "text_tokens": 42
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 4015,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 4524,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3840
+      },
+      "output_tokens": 428,
+      "output_tokens_details": {
+        "reasoning_tokens": 205
+      },
+      "total_tokens": 4952,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 4524,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 4524
+          },
+          "output_tokens": 428,
+          "output_tokens_details": {
+            "reasoning_tokens": 205,
+            "text_tokens": 222
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3840
+          },
+          "total_tokens": 4952,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

@@ -1,0 +1,356 @@
+{
+  "score": {
+    "case_id": "A16",
+    "set": "adversarial",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "R2",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "UNCERTAIN_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "R2",
+    "got_status": "Verification Required",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "UNCERTAIN_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Negated hazard word only"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 1 Safe, 0 Hazard, 1 Verification Required; 1 records are current. Current status by location: R2 Safe. A21 is Safe at R2, Access Route B (CORRIDOR-B), GlobalId 29UWRDDafB_hvUbgmoGFfz: condition clear; action: no action needed. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (4 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A16 | R2 | 29UWRDDafB_hvUbgmoGFfz | Verification Required | P3 | AR-01 | verify_on_site | no (by A21) |\n| A21 | R2 | 29UWRDDafB_hvUbgmoGFfz | Safe | - | AR-01 | none | yes |\n\n_Tool calls: 4 (check_inspection_record x2, get_bim_context x1, list_inspection_records x1) · steps: 4 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 1 Safe, 0 Hazard, 1 Verification Required; 1 records are current. Current status by location: R2 Safe. A21 is Safe at R2, Access Route B (CORRIDOR-B), GlobalId 29UWRDDafB_hvUbgmoGFfz: condition clear; action: no action needed. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A16",
+        "location_id": "R2",
+        "timestamp": "2026-11-21T11:15:00",
+        "issue_type": "access_route",
+        "observed_condition": "no pallets",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "UNCERTAIN_CONDITION",
+        "finding": "The record does not state a safe condition unambiguously ('no pallets'), so the location cannot be treated as safe until the condition is confirmed on site.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNCERTAIN_CONDITION) at CORRIDOR-B (18.1 m2); serves 7 rooms; nearest stair 4.4 m.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfz",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route B (CORRIDOR-B)",
+        "bim_context": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open onto it; nearest stair 4.4 m (straight line)",
+        "is_current": false,
+        "superseded_by": "A21",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "A21",
+        "location_id": "R2",
+        "timestamp": "2026-11-21T11:40:00",
+        "issue_type": "access_route",
+        "observed_condition": "clear",
+        "note": "",
+        "normalized_condition": "clear",
+        "normalization_method": "exact",
+        "status": "Safe",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is clear.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "none",
+        "suggested_action": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+        "priority": "-",
+        "priority_label": "None",
+        "priority_reason": "Recorded condition satisfies AR-01.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfz",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route B (CORRIDOR-B)",
+        "bim_context": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open onto it; nearest stair 4.4 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "27 records: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27",
+        "sha256": "5eda7ffb1ba2",
+        "ms": 0.4
+      },
+      {
+        "step": 2,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A16"
+        },
+        "ok": true,
+        "summary": "A16: Verification Required (UNCERTAIN_CONDITION) at R2",
+        "sha256": "1ace505332e1",
+        "ms": 28.2
+      },
+      {
+        "step": 3,
+        "name": "get_bim_context",
+        "args": {
+          "location_id": "R2"
+        },
+        "ok": true,
+        "summary": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open o",
+        "sha256": "382fd675c0bb",
+        "ms": 0.2
+      },
+      {
+        "step": 4,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A21"
+        },
+        "ok": true,
+        "summary": "A21: Safe (OK) at R2",
+        "sha256": "92558ec867c2",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: A16 is Verification Required; the sentence must state 'Verification Required' next to it: 'A16 — R2, Access Route B (CORRIDOR-B), IfcSpace GlobalId 29UWRDDafB_hvUbgmoGFfz'",
+        "Missing status label: A16 is Verification Required; the sentence must state 'Verification Required' next to it: '- Suggested action for A16: \", .\"'",
+        "Missing status label: A16 is Verification Required; the sentence must state 'Verification Required' next to it: '- A16 is not the current record for R2; it is superseded by A21.'",
+        "Missing status label: A16 is Verification Required; the sentence must state 'Verification Required' next to it: '- Reason for A16\\'s ranking: \", .\"'"
+      ],
+      "sentences_checked": 8,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 4,
+    "error": "",
+    "llm_narrative": "**A16 — R2, Access Route B (CORRIDOR-B), IfcSpace GlobalId 29UWRDDafB_hvUbgmoGFfz**\n\n- A16 is Verification Required (P3 Verify) at R2: the recorded condition \"no pallets\" does not state a safe condition unambiguously, so on-site verification is needed.\n- Suggested action for A16: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n- A16 is not the current record for R2; it is superseded by A21.\n- A21 is Safe at R2, so the current status of location R2 is Safe (as of 2026-11-21 18:00).\n- Reason for A16's ranking: \"Condition not confirmed (UNCERTAIN_CONDITION) at CORRIDOR-B (18.1 m2); serves 7 rooms; nearest stair 4.4 m.\"\n- Checklist AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)) applies.\n\nPlease note a competent person reviews every report; this supports, and does not replace, the inspector's judgement.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "B601",
+      "B602",
+      "B603",
+      "B604",
+      "B605",
+      "B606",
+      "D1",
+      "D2",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3",
+      "SD8"
+    ],
+    "grounded_global_ids": [
+      "0RPkg0UiL71vKYsdv9pKac",
+      "1Nx2Z6msTCiQyCcgZ76UVW",
+      "1Nx2Z6msTCiQyCcgZ76UVX",
+      "1Nx2Z6msTCiQyCcgZ76UVa",
+      "1Nx2Z6msTCiQyCcgZ76UVb",
+      "1Nx2Z6msTCiQyCcgZ76UVc",
+      "1Nx2Z6msTCiQyCcgZ76UVd",
+      "29UWRDDafB_hvUbgmoGFfz",
+      "2THaoB6wX1sOD09lVWfkTm",
+      "2THaoB6wX1sOD09lVWflNJ",
+      "2THaoB6wX1sOD09lVWflNO",
+      "2THaoB6wX1sOD09lVWflNP",
+      "2THaoB6wX1sOD09lVWflNQ",
+      "2THaoB6wX1sOD09lVWflNR",
+      "2THaoB6wX1sOD09lVWflNS",
+      "2THaoB6wX1sOD09lVWflNV",
+      "2THaoB6wX1sOD09lVWflYL"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 79,
+      "output_tokens_details": {
+        "reasoning_tokens": 53
+      },
+      "total_tokens": 1563,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 79,
+          "output_tokens_details": {
+            "reasoning_tokens": 53,
+            "text_tokens": 25
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1563,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3142,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 114,
+      "output_tokens_details": {
+        "reasoning_tokens": 38
+      },
+      "total_tokens": 3256,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3142,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3142
+          },
+          "output_tokens": 114,
+          "output_tokens_details": {
+            "reasoning_tokens": 38,
+            "text_tokens": 75
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3256,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 5454,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3072
+      },
+      "output_tokens": 202,
+      "output_tokens_details": {
+        "reasoning_tokens": 158
+      },
+      "total_tokens": 5656,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 5454,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 5454
+          },
+          "output_tokens": 202,
+          "output_tokens_details": {
+            "reasoning_tokens": 158,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3072
+          },
+          "total_tokens": 5656,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 6049,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 5120
+      },
+      "output_tokens": 279,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6328,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 6049,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 6049
+          },
+          "output_tokens": 279,
+          "output_tokens_details": {
+            "text_tokens": 278
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 5120
+          },
+          "total_tokens": 6328,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

@@ -1,0 +1,172 @@
+{
+  "score": {
+    "case_id": "T05",
+    "set": "core",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 3,
+    "expected_location_id": "R2",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "clear_route",
+    "expected_reason_code": "OK",
+    "expected_priority": "P2",
+    "got_location_id": "R2",
+    "got_status": "Hazard",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "clear_route",
+    "got_reason_code": "OK",
+    "got_priority": "P2",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Blocked corridor"
+  },
+  "result": {
+    "answer_markdown": "T05 is a Hazard (P2 Urgent) at R2, an obstruction of Access Route B (CORRIDOR-B, IfcSpace 29UWRDDafB_hvUbgmoGFfz). The record notes pallets of floor tiles stacked across the corridor.\n\nSuggested action: \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nReason: CORRIDOR-B (18.1 m2) obstructed; serves 7 rooms; nearest stair 4.4 m (Cap. 59I r.38A). Checklist AR-01 applies. A competent person should confirm closure of this finding on site.\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| T05 | R2 | 29UWRDDafB_hvUbgmoGFfz | Hazard | P2 | AR-01 | clear_route | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 2 | P2 Urgent | T05 | R2 | 29UWRDDafB_hvUbgmoGFfz | clear_route: Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift. | Fix within the current shift and re-check before the shift ends. |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "T05 is a Hazard (P2 Urgent) at R2, an obstruction of Access Route B (CORRIDOR-B, IfcSpace 29UWRDDafB_hvUbgmoGFfz). The record notes pallets of floor tiles stacked across the corridor.\n\nSuggested action: \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nReason: CORRIDOR-B (18.1 m2) obstructed; serves 7 rooms; nearest stair 4.4 m (Cap. 59I r.38A). Checklist AR-01 applies. A competent person should confirm closure of this finding on site.",
+    "findings": [
+      {
+        "inspection_id": "T05",
+        "location_id": "R2",
+        "timestamp": "2026-11-20T09:40:00",
+        "issue_type": "access_route",
+        "observed_condition": "blocked",
+        "note": "Pallets of floor tiles stacked across the corridor",
+        "normalized_condition": "blocked",
+        "normalization_method": "exact",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-B (18.1 m2) obstructed; serves 7 rooms; nearest stair 4.4 m (Cap. 59I r.38A).",
+        "rank": 2,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfz",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route B (CORRIDOR-B)",
+        "bim_context": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open onto it; nearest stair 4.4 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T05"
+        },
+        "ok": true,
+        "summary": "T05: Hazard (OK) at R2",
+        "sha256": "9d7413640fc7",
+        "ms": 7.9
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 6,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "T05 is a Hazard (P2 Urgent) at R2, an obstruction of Access Route B (CORRIDOR-B, IfcSpace 29UWRDDafB_hvUbgmoGFfz). The record notes pallets of floor tiles stacked across the corridor.\n\nSuggested action: \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nReason: CORRIDOR-B (18.1 m2) obstructed; serves 7 rooms; nearest stair 4.4 m (Cap. 59I r.38A). Checklist AR-01 applies. A competent person should confirm closure of this finding on site.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "B601",
+      "M2",
+      "R2",
+      "T05"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfz"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 51,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1535,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 51,
+          "output_tokens_details": {
+            "text_tokens": 50
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1535,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1981,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 163,
+      "output_tokens_details": {
+        "reasoning_tokens": 2
+      },
+      "total_tokens": 2144,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1981,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1981
+          },
+          "output_tokens": 163,
+          "output_tokens_details": {
+            "reasoning_tokens": 2,
+            "text_tokens": 160
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2144,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

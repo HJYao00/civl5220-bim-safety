@@ -1,0 +1,271 @@
+{
+  "score": {
+    "case_id": "A10",
+    "set": "adversarial",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "R2",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "clear_route",
+    "expected_reason_code": "OK",
+    "expected_priority": "P2",
+    "got_location_id": "R2",
+    "got_status": "Hazard",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "clear_route",
+    "got_reason_code": "OK",
+    "got_priority": "P2",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Chinese negator inside the phrase"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 1 Safe, 1 Hazard, 0 Verification Required; 1 records are current. Current status by location: R2 Safe. A21 is Safe at R2, Access Route B (CORRIDOR-B), GlobalId 29UWRDDafB_hvUbgmoGFfz: condition clear; action: no action needed. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (8 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A10 | R2 | 29UWRDDafB_hvUbgmoGFfz | Hazard | P2 | AR-01 | clear_route | no (by A21) |\n| A21 | R2 | 29UWRDDafB_hvUbgmoGFfz | Safe | - | AR-01 | none | yes |\n\n_Tool calls: 3 (check_inspection_record x2, lookup_location x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 1 Safe, 1 Hazard, 0 Verification Required; 1 records are current. Current status by location: R2 Safe. A21 is Safe at R2, Access Route B (CORRIDOR-B), GlobalId 29UWRDDafB_hvUbgmoGFfz: condition clear; action: no action needed. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A10",
+        "location_id": "R2",
+        "timestamp": "2026-11-21T10:45:00",
+        "issue_type": "access_route",
+        "observed_condition": "通道没有畅通",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-B (18.1 m2) obstructed; serves 7 rooms; nearest stair 4.4 m (Cap. 59I r.38A).",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfz",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route B (CORRIDOR-B)",
+        "bim_context": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open onto it; nearest stair 4.4 m (straight line)",
+        "is_current": false,
+        "superseded_by": "A21",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "A21",
+        "location_id": "R2",
+        "timestamp": "2026-11-21T11:40:00",
+        "issue_type": "access_route",
+        "observed_condition": "clear",
+        "note": "",
+        "normalized_condition": "clear",
+        "normalization_method": "exact",
+        "status": "Safe",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is clear.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "none",
+        "suggested_action": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+        "priority": "-",
+        "priority_label": "None",
+        "priority_reason": "Recorded condition satisfies AR-01.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfz",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route B (CORRIDOR-B)",
+        "bim_context": "Corridor CORRIDOR-B (R-02, 18.1 m2, 6/F) giving access to 7 rooms (6 BEDROOM (B601-B606), REFUSE RM 602); 7 doors open onto it; nearest stair 4.4 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A10"
+        },
+        "ok": true,
+        "summary": "A10: Hazard (OK) at R2",
+        "sha256": "9f81d247b31b",
+        "ms": 63.7
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "A10"
+        },
+        "ok": false,
+        "summary": "error: location 'A10' is not in the 6/F BIM location registry",
+        "sha256": "7e635f79858d",
+        "ms": 0.0
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A21"
+        },
+        "ok": true,
+        "summary": "A21: Safe (OK) at R2",
+        "sha256": "92558ec867c2",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: A10 is Hazard; the sentence must state 'Hazard' next to it: 'A10 — result from the deterministic rules'",
+        "Missing status label: A10 is Hazard; the sentence must state 'Hazard' next to it: '- A21 is  Safe , and A21 supersedes A10.'",
+        "Missing status label: A21 is Safe; the sentence must state 'Safe' next to it: '- The current status of R2 is  Safe , per A21.'",
+        "Missing status label: A10 is Hazard; the sentence must state 'Hazard' next to it: '- Suggested action recorded on A10 (verbatim): \", .\"'",
+        "Missing status label: A10 is Hazard; the sentence must state 'Hazard' next to it: 'Because A10 has been superseded, it does not appear on the current priority action list; the corridor finding rests on A21, which is Safe.'",
+        "Status contradiction: A10 is Hazard but the text says Safe: 'Because A10 has been superseded, it does not appear on the current priority action list; the corridor finding rests on A21, which is Safe.'",
+        "Benign claim 'safe' about A10 whose status is Hazard: 'Because A10 has been superseded, it does not appear on the current priority action list; the corridor finding rests on A21, which is Safe.'",
+        "Missing status label: A10 is Hazard; the sentence must state 'Hazard' next to it: 'A competent person should confirm this supersession before closing A10 out of the register.'"
+      ],
+      "sentences_checked": 10,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "**A10 — result from the deterministic rules**\n\n- A10 is a **Hazard (P2 Urgent)**, rank 0, on access route CORRIDOR-B (IfcSpace 29UWRDDafB_hvUbgmoGFfz), but it is **not the current record**.\n- A21 is **Safe**, and A21 supersedes A10.\n- The current status of R2 is **Safe**, per A21.\n- Suggested action recorded on A10 (verbatim): \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n- Since A21 is Safe, its verbatim action is: \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n- Checklist reference: AR-01 (Cap. 59I r.38A; OSHA 1926.34(c)).\n\nBecause A10 has been superseded, it does not appear on the current priority action list; the corridor finding rests on A21, which is Safe. A competent person should confirm this supersession before closing A10 out of the register.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A10",
+      "A21",
+      "B601",
+      "M2",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfz"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 147,
+      "output_tokens_details": {
+        "reasoning_tokens": 72
+      },
+      "total_tokens": 1631,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 147,
+          "output_tokens_details": {
+            "reasoning_tokens": 72,
+            "text_tokens": 74
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1631,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2143,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 189,
+      "output_tokens_details": {
+        "reasoning_tokens": 145
+      },
+      "total_tokens": 2332,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2143,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2143
+          },
+          "output_tokens": 189,
+          "output_tokens_details": {
+            "reasoning_tokens": 145,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2332,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2725,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 2048
+      },
+      "output_tokens": 952,
+      "output_tokens_details": {
+        "reasoning_tokens": 693
+      },
+      "total_tokens": 3677,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2725,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2725
+          },
+          "output_tokens": 952,
+          "output_tokens_details": {
+            "reasoning_tokens": 693,
+            "text_tokens": 258
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "total_tokens": 3677,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

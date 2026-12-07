@@ -1,0 +1,9 @@
+case_id,set,expected_location_id,expected_status,expected_checklist_id,expected_action_code,expected_reason_code,expected_priority,as_of,max_age_hours,description
+H01,holdout,O1,Safe,FO-01,none,OK,-,,,Bolted lid over penetration
+H02,holdout,O2,Hazard,FO-01,install_protection,OK,P1,,,Hatch removed and void exposed
+H03,holdout,O3,Verification Required,FO-01,verify_on_site,UNKNOWN_CONDITION,P3,,,Opening inaccessible to inspector
+H04,holdout,R1,Safe,AR-01,none,OK,-,,,Inspector walked an empty corridor
+H05,holdout,R2,Hazard,AR-01,clear_route,OK,P2,,,Carts prevent passage
+H06,holdout,R3,Verification Required,AR-01,verify_on_site,UNKNOWN_CONDITION,P3,,,Route condition unobserved
+H07,holdout,O2,Hazard,FO-01,install_protection,OK,P1,,,Uncovered at handover
+H08,holdout,R1,Safe,AR-01,none,OK,-,,,Clear route control

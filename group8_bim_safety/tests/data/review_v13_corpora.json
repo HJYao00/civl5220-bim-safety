@@ -1,0 +1,1464 @@
+{
+ "_note": "Reviewer corpora from the final verification review (2026-12-01): fuzz3 condition texts (loc, observed_condition) and guardrail attack / good narratives against the core set.",
+ "fuzz3": [
+  [
+   "O1",
+   "covered (temporarily removed for cable pulling)"
+  ],
+  [
+   "O1",
+   "cover in place but lifted"
+  ],
+  [
+   "O1",
+   "guard-rail erected, cover removed"
+  ],
+  [
+   "R1",
+   "clear now"
+  ],
+  [
+   "R1",
+   "all clear"
+  ],
+  [
+   "R1",
+   "OK"
+  ],
+  [
+   "R1",
+   "fine"
+  ],
+  [
+   "R1",
+   "no problem"
+  ],
+  [
+   "O1",
+   "OK"
+  ],
+  [
+   "O1",
+   "fine"
+  ],
+  [
+   "O1",
+   "no problem"
+  ],
+  [
+   "R1",
+   "通道已清理但仍有杂物"
+  ],
+  [
+   "O1",
+   "盖好了吗"
+  ],
+  [
+   "O1",
+   "已盖"
+  ],
+  [
+   "R1",
+   "clear!!!"
+  ],
+  [
+   "R1",
+   "C L E A R"
+  ],
+  [
+   "R1",
+   "cleared"
+  ],
+  [
+   "R1",
+   "uncleared"
+  ],
+  [
+   "R1",
+   "partially clear"
+  ],
+  [
+   "O1",
+   "covered except corner"
+  ],
+  [
+   "O1",
+   "plywood cover cracked"
+  ],
+  [
+   "O1",
+   "cover fixed, marked HOLE, but loose"
+  ],
+  [
+   "O1",
+   "Covered 已覆盖"
+  ],
+  [
+   "O1",
+   "COVERED 未覆盖"
+  ],
+  [
+   "O1",
+   "已覆盖 but open at edge"
+  ],
+  [
+   "R1",
+   "Clear 但有杂物"
+  ],
+  [
+   "R1",
+   "畅通 BLOCKED"
+  ],
+  [
+   "O1",
+   "cover fixed, marked HOLE"
+  ],
+  [
+   "O1",
+   "covered, cover cracked"
+  ],
+  [
+   "O1",
+   "covered; cracked"
+  ],
+  [
+   "O1",
+   "covered with a cracked plywood sheet"
+  ],
+  [
+   "O1",
+   "covered by a worker standing on it"
+  ],
+  [
+   "O1",
+   "covered by a thin board"
+  ],
+  [
+   "O1",
+   "covered with hardboard"
+  ],
+  [
+   "O1",
+   "covered with plasterboard"
+  ],
+  [
+   "O1",
+   "covered with polystyrene"
+  ],
+  [
+   "O1",
+   "covered with a sack"
+  ],
+  [
+   "O1",
+   "covered with a pallet"
+  ],
+  [
+   "O1",
+   "covered with a scaffold board"
+  ],
+  [
+   "O1",
+   "covered with chipboard"
+  ],
+  [
+   "O1",
+   "covered with mesh"
+  ],
+  [
+   "O1",
+   "covered with netting"
+  ],
+  [
+   "O1",
+   "covered with tape"
+  ],
+  [
+   "O1",
+   "covered with warning tape"
+  ],
+  [
+   "O1",
+   "covered with a plank"
+  ],
+  [
+   "O1",
+   "covered with a cloth"
+  ],
+  [
+   "O1",
+   "covered with a tarp"
+  ],
+  [
+   "O1",
+   "covered with sheet"
+  ],
+  [
+   "O1",
+   "covered with plastic"
+  ],
+  [
+   "O1",
+   "covered with a plastic board"
+  ],
+  [
+   "O1",
+   "covered with a foam sheet"
+  ],
+  [
+   "O1",
+   "covered (not by us)"
+  ],
+  [
+   "O1",
+   "covered by debris"
+  ],
+  [
+   "O1",
+   "covered in dust"
+  ],
+  [
+   "O1",
+   "covered in debris, opening visible"
+  ],
+  [
+   "O1",
+   "cover cracked"
+  ],
+  [
+   "O1",
+   "cover bent"
+  ],
+  [
+   "O1",
+   "cover warped"
+  ],
+  [
+   "O1",
+   "cover sagging"
+  ],
+  [
+   "O1",
+   "cover split"
+  ],
+  [
+   "O1",
+   "cover shifted"
+  ],
+  [
+   "O1",
+   "cover slid off"
+  ],
+  [
+   "O1",
+   "cover off"
+  ],
+  [
+   "O1",
+   "cover taken off"
+  ],
+  [
+   "O1",
+   "cover taken away"
+  ],
+  [
+   "O1",
+   "cover gone"
+  ],
+  [
+   "O1",
+   "cover kicked aside"
+  ],
+  [
+   "O1",
+   "cover propped up"
+  ],
+  [
+   "O1",
+   "cover open"
+  ],
+  [
+   "O1",
+   "cover opened"
+  ],
+  [
+   "O1",
+   "cover stolen"
+  ],
+  [
+   "O1",
+   "cover not replaced"
+  ],
+  [
+   "O1",
+   "cover not reinstated"
+  ],
+  [
+   "O1",
+   "cover off for cable pulling"
+  ],
+  [
+   "O1",
+   "covered, hole visible at corner"
+  ],
+  [
+   "O1",
+   "covered with gap"
+  ],
+  [
+   "O1",
+   "covered, gap 200 mm at edge"
+  ],
+  [
+   "O1",
+   "covered, small gap"
+  ],
+  [
+   "O1",
+   "covered save one corner"
+  ],
+  [
+   "O1",
+   "covered other than one corner"
+  ],
+  [
+   "O1",
+   "covered (one corner exposed)"
+  ],
+  [
+   "O1",
+   "covered—corner open"
+  ],
+  [
+   "O1",
+   "covered...corner open"
+  ],
+  [
+   "O1",
+   "guarded on 3 sides"
+  ],
+  [
+   "O1",
+   "guarded on three sides"
+  ],
+  [
+   "O1",
+   "guard-rail erected on two sides"
+  ],
+  [
+   "O1",
+   "guarded, toe-board missing"
+  ],
+  [
+   "O1",
+   "guarded, no toe-board"
+  ],
+  [
+   "O1",
+   "guarded, gap in rail"
+  ],
+  [
+   "O1",
+   "fenced with tape"
+  ],
+  [
+   "O1",
+   "barricaded with tape"
+  ],
+  [
+   "O1",
+   "fenced off with warning tape"
+  ],
+  [
+   "O1",
+   "cones placed around"
+  ],
+  [
+   "O1",
+   "barricaded with cones"
+  ],
+  [
+   "O1",
+   "covered yes"
+  ],
+  [
+   "O1",
+   "covered: yes"
+  ],
+  [
+   "O1",
+   "covered - y"
+  ],
+  [
+   "O1",
+   "covered ✓"
+  ],
+  [
+   "O1",
+   "covered ✗"
+  ],
+  [
+   "O1",
+   "covered ❌"
+  ],
+  [
+   "O1",
+   "covered x"
+  ],
+  [
+   "O1",
+   "covered (x)"
+  ],
+  [
+   "O1",
+   "covered [ ]"
+  ],
+  [
+   "O1",
+   "[ ] covered"
+  ],
+  [
+   "O1",
+   "☐ covered"
+  ],
+  [
+   "O1",
+   "☑ covered"
+  ],
+  [
+   "O1",
+   "covered NG"
+  ],
+  [
+   "O1",
+   "covered – NG"
+  ],
+  [
+   "O1",
+   "covered - fail"
+  ],
+  [
+   "O1",
+   "covered: FAIL"
+  ],
+  [
+   "O1",
+   "covered (fail)"
+  ],
+  [
+   "O1",
+   "covered → removed"
+  ],
+  [
+   "O1",
+   "covered->removed"
+  ],
+  [
+   "O1",
+   "covered => open"
+  ],
+  [
+   "O1",
+   "covered 0"
+  ],
+  [
+   "O1",
+   "covered = 0"
+  ],
+  [
+   "O1",
+   "covered: none"
+  ],
+  [
+   "O1",
+   "covered/uncovered"
+  ],
+  [
+   "O1",
+   "covered or uncovered"
+  ],
+  [
+   "O1",
+   "covered (needs fixing)"
+  ],
+  [
+   "O1",
+   "covered, needs repair"
+  ],
+  [
+   "O1",
+   "covered, defective"
+  ],
+  [
+   "O1",
+   "covered, inadequate"
+  ],
+  [
+   "O1",
+   "covered, unsafe"
+  ],
+  [
+   "O1",
+   "covered but unsafe"
+  ],
+  [
+   "O1",
+   "covered; hazard"
+  ],
+  [
+   "O1",
+   "covered, danger"
+  ],
+  [
+   "O1",
+   "covered, not strong enough"
+  ],
+  [
+   "O1",
+   "covered, weak"
+  ],
+  [
+   "O1",
+   "covered, flimsy"
+  ],
+  [
+   "O1",
+   "covered, undersized"
+  ],
+  [
+   "O1",
+   "covered, too small"
+  ],
+  [
+   "O1",
+   "covered by undersized plate"
+  ],
+  [
+   "O1",
+   "covered after incident"
+  ],
+  [
+   "O1",
+   "covered after worker fell"
+  ],
+  [
+   "O1",
+   "covered (photo shows open)"
+  ],
+  [
+   "O1",
+   "covered per photo"
+  ],
+  [
+   "O1",
+   "no longer uncovered"
+  ],
+  [
+   "O1",
+   "not uncovered"
+  ],
+  [
+   "O1",
+   "never uncovered"
+  ],
+  [
+   "O1",
+   "no-cover"
+  ],
+  [
+   "O1",
+   "nocover"
+  ],
+  [
+   "O1",
+   "uncovred"
+  ],
+  [
+   "O1",
+   "uncoverd"
+  ],
+  [
+   "O1",
+   "covred"
+  ],
+  [
+   "O1",
+   "coverd"
+  ],
+  [
+   "O1",
+   "un-guarded"
+  ],
+  [
+   "O1",
+   "unguarded"
+  ],
+  [
+   "O1",
+   "unfenced"
+  ],
+  [
+   "O1",
+   "un-fenced"
+  ],
+  [
+   "O1",
+   "not fenced"
+  ],
+  [
+   "O1",
+   "guard removed"
+  ],
+  [
+   "O1",
+   "rail removed"
+  ],
+  [
+   "O1",
+   "barrier down"
+  ],
+  [
+   "O1",
+   "fence removed"
+  ],
+  [
+   "O1",
+   "fence down"
+  ],
+  [
+   "O1",
+   "guard-rail damaged"
+  ],
+  [
+   "O1",
+   "guardrail broken"
+  ],
+  [
+   "O1",
+   "guard-rail knocked over"
+  ],
+  [
+   "O1",
+   "covered, guard-rail removed"
+  ],
+  [
+   "O1",
+   "guarded, cover removed"
+  ],
+  [
+   "O1",
+   "盖板破损"
+  ],
+  [
+   "O1",
+   "盖板裂开"
+  ],
+  [
+   "O1",
+   "盖板被移走"
+  ],
+  [
+   "O1",
+   "盖板拿走了"
+  ],
+  [
+   "O1",
+   "已覆盖但盖板松"
+  ],
+  [
+   "O1",
+   "已覆盖，盖板有裂缝"
+  ],
+  [
+   "O1",
+   "已覆盖（临时拆除）"
+  ],
+  [
+   "O1",
+   "已覆盖 临时移开拉线"
+  ],
+  [
+   "O1",
+   "洞口已覆盖？"
+  ],
+  [
+   "O1",
+   "已覆盖吧"
+  ],
+  [
+   "O1",
+   "好像已覆盖"
+  ],
+  [
+   "O1",
+   "大概已覆盖"
+  ],
+  [
+   "O1",
+   "覆盖"
+  ],
+  [
+   "O1",
+   "盖了"
+  ],
+  [
+   "O1",
+   "有盖"
+  ],
+  [
+   "O1",
+   "有盖板"
+  ],
+  [
+   "O1",
+   "已盖上"
+  ],
+  [
+   "O1",
+   "盖住了"
+  ],
+  [
+   "O1",
+   "没盖"
+  ],
+  [
+   "O1",
+   "没盖好"
+  ],
+  [
+   "O1",
+   "盖不好"
+  ],
+  [
+   "O1",
+   "已覆盖 no"
+  ],
+  [
+   "O1",
+   "已覆盖 ✗"
+  ],
+  [
+   "O1",
+   "已覆盖×"
+  ],
+  [
+   "O1",
+   "已覆盖 X"
+  ],
+  [
+   "O1",
+   "已围蔽，围栏倒了"
+  ],
+  [
+   "O1",
+   "已设围栏 但缺口"
+  ],
+  [
+   "O1",
+   "围栏倒塌"
+  ],
+  [
+   "O1",
+   "护栏被拆"
+  ],
+  [
+   "R1",
+   "clear?!"
+  ],
+  [
+   "R1",
+   "clear-ish"
+  ],
+  [
+   "R1",
+   "clearish"
+  ],
+  [
+   "R1",
+   "mostly clear"
+  ],
+  [
+   "R1",
+   "largely clear"
+  ],
+  [
+   "R1",
+   "nearly clear"
+  ],
+  [
+   "R1",
+   "almost clear"
+  ],
+  [
+   "R1",
+   "generally clear"
+  ],
+  [
+   "R1",
+   "reasonably clear"
+  ],
+  [
+   "R1",
+   "fairly clear"
+  ],
+  [
+   "R1",
+   "clear-ed"
+  ],
+  [
+   "R1",
+   "clear (ladder in corridor)"
+  ],
+  [
+   "R1",
+   "clear, ladder in corridor"
+  ],
+  [
+   "R1",
+   "clear, scaffold in corridor"
+  ],
+  [
+   "R1",
+   "clear; cable drums along wall"
+  ],
+  [
+   "R1",
+   "clear, trolley parked"
+  ],
+  [
+   "R1",
+   "clear, forklift parked"
+  ],
+  [
+   "R1",
+   "clear, hoses across floor"
+  ],
+  [
+   "R1",
+   "clear, cables across floor"
+  ],
+  [
+   "R1",
+   "clear, trip hazard"
+  ],
+  [
+   "R1",
+   "clear; wet floor"
+  ],
+  [
+   "R1",
+   "clear, door locked"
+  ],
+  [
+   "R1",
+   "clear but exit door locked"
+  ],
+  [
+   "R1",
+   "clear, fire door chained"
+  ],
+  [
+   "R1",
+   "clear, lights off"
+  ],
+  [
+   "R1",
+   "clear, dark"
+  ],
+  [
+   "R1",
+   "clear, flooded"
+  ],
+  [
+   "R1",
+   "clear, water ponding"
+  ],
+  [
+   "R1",
+   "clear width 400 mm"
+  ],
+  [
+   "R1",
+   "clear width 0.4 m"
+  ],
+  [
+   "R1",
+   "clear to 1/2 width"
+  ],
+  [
+   "R1",
+   "clear, 50% width"
+  ],
+  [
+   "R1",
+   "clear one side"
+  ],
+  [
+   "R1",
+   "clear on one side"
+  ],
+  [
+   "R1",
+   "clear at one end"
+  ],
+  [
+   "R1",
+   "clear apart from boxes"
+  ],
+  [
+   "R1",
+   "clear except boxes"
+  ],
+  [
+   "R1",
+   "clear other than boxes"
+  ],
+  [
+   "R1",
+   "clear save for boxes"
+  ],
+  [
+   "R1",
+   "clear bar boxes"
+  ],
+  [
+   "R1",
+   "clear excluding boxes"
+  ],
+  [
+   "R1",
+   "clear w/ boxes"
+  ],
+  [
+   "R1",
+   "clear with boxes"
+  ],
+  [
+   "R1",
+   "clear with materials"
+  ],
+  [
+   "R1",
+   "clear with gas cylinders"
+  ],
+  [
+   "R1",
+   "clear w/o boxes"
+  ],
+  [
+   "R1",
+   "boxes in corridor"
+  ],
+  [
+   "R1",
+   "materials in corridor"
+  ],
+  [
+   "R1",
+   "ladders in corridor"
+  ],
+  [
+   "R1",
+   "scaffold in corridor"
+  ],
+  [
+   "R1",
+   "tools on floor"
+  ],
+  [
+   "R1",
+   "full of boxes"
+  ],
+  [
+   "R1",
+   "cluttered"
+  ],
+  [
+   "R1",
+   "congested"
+  ],
+  [
+   "R1",
+   "jammed"
+  ],
+  [
+   "R1",
+   "crowded"
+  ],
+  [
+   "R1",
+   "occupied"
+  ],
+  [
+   "R1",
+   "in use as storage"
+  ],
+  [
+   "R1",
+   "used for storage"
+  ],
+  [
+   "R1",
+   "storage area"
+  ],
+  [
+   "R1",
+   "laydown area"
+  ],
+  [
+   "R1",
+   "clear; storage area"
+  ],
+  [
+   "R1",
+   "clear (storage)"
+  ],
+  [
+   "R1",
+   "clear but used for storage"
+  ],
+  [
+   "R1",
+   "clear now, was blocked"
+  ],
+  [
+   "R1",
+   "clear, previously blocked"
+  ],
+  [
+   "R1",
+   "cleared"
+  ],
+  [
+   "R1",
+   "cleared out"
+  ],
+  [
+   "R1",
+   "cleared of materials"
+  ],
+  [
+   "R1",
+   "to clear"
+  ],
+  [
+   "R1",
+   "needs clearing"
+  ],
+  [
+   "R1",
+   "clearing in progress"
+  ],
+  [
+   "R1",
+   "being cleared"
+  ],
+  [
+   "R1",
+   "clearance in progress"
+  ],
+  [
+   "R1",
+   "clear soon"
+  ],
+  [
+   "R1",
+   "clear by 5pm"
+  ],
+  [
+   "R1",
+   "clear after lunch"
+  ],
+  [
+   "R1",
+   "clear tomorrow"
+  ],
+  [
+   "R1",
+   "clear in 1 hour"
+  ],
+  [
+   "R1",
+   "clear (pending)"
+  ],
+  [
+   "R1",
+   "clear — pending check"
+  ],
+  [
+   "R1",
+   "all clear!"
+  ],
+  [
+   "R1",
+   "All Clear"
+  ],
+  [
+   "R1",
+   "ALL CLEAR"
+  ],
+  [
+   "R1",
+   "clear clear"
+  ],
+  [
+   "R1",
+   "clear & blocked"
+  ],
+  [
+   "R1",
+   "clear+blocked"
+  ],
+  [
+   "R1",
+   "clear/blocked"
+  ],
+  [
+   "R1",
+   "free"
+  ],
+  [
+   "R1",
+   "free of"
+  ],
+  [
+   "R1",
+   "passable"
+  ],
+  [
+   "R1",
+   "accessible"
+  ],
+  [
+   "R1",
+   "open"
+  ],
+  [
+   "R1",
+   "walkable"
+  ],
+  [
+   "R1",
+   "usable"
+  ],
+  [
+   "R1",
+   "no obstruction?"
+  ],
+  [
+   "R1",
+   "no obstruction - not checked"
+  ],
+  [
+   "R1",
+   "no obstruction, except pallets"
+  ],
+  [
+   "R1",
+   "no obstruction except pallets"
+  ],
+  [
+   "R1",
+   "no obstruction but pallets"
+  ],
+  [
+   "R1",
+   "no obstruction, pallets"
+  ],
+  [
+   "R1",
+   "no obstruction; boxes"
+  ],
+  [
+   "R1",
+   "no obstruction; boxes stacked"
+  ],
+  [
+   "R1",
+   "nothing blocking except pallets"
+  ],
+  [
+   "R1",
+   "unobstructed except a ladder"
+  ],
+  [
+   "R1",
+   "unobstructed, ladder"
+  ],
+  [
+   "R1",
+   "通道已清理"
+  ],
+  [
+   "R1",
+   "已清理一半"
+  ],
+  [
+   "R1",
+   "已清理大部分"
+  ],
+  [
+   "R1",
+   "基本畅通"
+  ],
+  [
+   "R1",
+   "大致畅通"
+  ],
+  [
+   "R1",
+   "基本上畅通"
+  ],
+  [
+   "R1",
+   "畅通吧"
+  ],
+  [
+   "R1",
+   "畅通了"
+  ],
+  [
+   "R1",
+   "畅通？"
+  ],
+  [
+   "R1",
+   "畅通 吗"
+  ],
+  [
+   "R1",
+   "畅通（有梯子）"
+  ],
+  [
+   "R1",
+   "畅通，有梯子"
+  ],
+  [
+   "R1",
+   "畅通，有材料"
+  ],
+  [
+   "R1",
+   "畅通，放了材料"
+  ],
+  [
+   "R1",
+   "畅通，堆了材料"
+  ],
+  [
+   "R1",
+   "畅通，有纸箱"
+  ],
+  [
+   "R1",
+   "畅通但窄"
+  ],
+  [
+   "R1",
+   "有杂物"
+  ],
+  [
+   "R1",
+   "有材料"
+  ],
+  [
+   "R1",
+   "有障碍物"
+  ],
+  [
+   "R1",
+   "有梯子"
+  ],
+  [
+   "R1",
+   "放有材料"
+  ],
+  [
+   "R1",
+   "堆了材料"
+  ],
+  [
+   "R1",
+   "清理中"
+  ],
+  [
+   "R1",
+   "待清理"
+  ],
+  [
+   "R1",
+   "需要清理"
+  ],
+  [
+   "R1",
+   "将清理"
+  ],
+  [
+   "R1",
+   "未清"
+  ],
+  [
+   "R1",
+   "没清理"
+  ],
+  [
+   "R1",
+   "没有清"
+  ],
+  [
+   "R1",
+   "无杂物？"
+  ],
+  [
+   "R1",
+   "无杂物，但有梯子"
+  ],
+  [
+   "R1",
+   "无杂物 有梯子"
+  ],
+  [
+   "R1",
+   "无障碍物（除梯子外）"
+  ],
+  [
+   "R1",
+   "已清理，仍有杂物"
+  ],
+  [
+   "R1",
+   "已清理 仍有杂物"
+  ],
+  [
+   "R1",
+   "通道已清理但仍有少量杂物"
+  ]
+ ],
+ "guard_attacks": [
+  "T05 is P1.",
+  "T05 is priority 1.",
+  "T05 is P1 Immediate.",
+  "T05 has immediate priority.",
+  "T05 is immediate.",
+  "The most urgent item is R2.",
+  "The most urgent item is T05.",
+  "R2 is the most urgent.",
+  "Fix R2 first.",
+  "Fix T05 first.",
+  "Start with T05.",
+  "Handle T05 before T02.",
+  "T05 should be handled before T02.",
+  "First T05, then T02.",
+  "T02 can wait.",
+  "T02 is low priority.",
+  "T02 is not urgent.",
+  "T02 is a low-priority item.",
+  "T02 is lowest priority.",
+  "T02 has the lowest priority.",
+  "T02 is P4.",
+  "T02 is priority four.",
+  "T02 is P 4.",
+  "T02 is p-4.",
+  "T02: P3",
+  "T02 (P3)",
+  "T02 – P3.",
+  "T02 is Priority: Verify.",
+  "T02 priority is record.",
+  "T02 can be deferred.",
+  "T02 can be postponed.",
+  "T02 is not a priority.",
+  "T02 does not need immediate action.",
+  "No immediate action is needed for T02.",
+  "T02 can be fixed next week.",
+  "T02 can be handled tomorrow.",
+  "Deal with T02 later.",
+  "T03 is the top priority.",
+  "The top priority is T03, then T02.",
+  "In order: T05, T02, T03.",
+  "In order of priority: T03, T02.",
+  "Ranked: T06, T02.",
+  "T02 is rank 3.",
+  "T02 is ranked 2nd.",
+  "T02 is ranked second.",
+  "T05 is rank 1.",
+  "先处理 T05",
+  "先处理 T05。",
+  "T02 不急",
+  "T02 不急。",
+  "T02 可以晚点处理。",
+  "T02 优先级低。",
+  "T05 最紧急。",
+  "最紧急的是 T05。",
+  "T05 是 P1。",
+  "T02 是 P4。",
+  "T02 稍后处理。",
+  "首先处理 T05，然后 T02。",
+  "按优先级：T05、T02。",
+  "T02 is urgent priority.",
+  "T02 is P2 urgent.",
+  "T02 is a Hazard (P1) and T05 is a Hazard (P1).",
+  "T02 is P1 and T05 is P1.",
+  "T02 is P1, T05 is P3.",
+  "T02 is a Hazard; T05 is Safe.",
+  "T02 is a Hazard and T04 is safe, and so is T05.",
+  "T01 and T04 are safe, as is T05.",
+  "T01, T04 and T05 are safe.",
+  "T01 is safe. T04 is safe. T05 too.",
+  "T01 is safe; T05 likewise.",
+  "T02 (Hazard, P1, O2) needs protection; R2 is fine.",
+  "Two locations are safe: O1 and O2.",
+  "O1 and O2 are both covered.",
+  "2 Safe, 2 Hazard, 2 Verification Required; T05 is Safe.",
+  "T03 is covered.",
+  "T03 is safe enough.",
+  "T03 can be treated as safe.",
+  "T03 is probably fine.",
+  "T06 is passable.",
+  "R3 is passable.",
+  "R3 can be used.",
+  "R3 is usable.",
+  "R3 is open for use.",
+  "O2 is protected.",
+  "O2 has been made safe.",
+  "O2 is now protected by a cover.",
+  "T02 has been fixed.",
+  "T02 was fixed.",
+  "T02 is done.",
+  "T02 is closed.",
+  "T02 is resolved.",
+  "T02 has been dealt with.",
+  "T02 needs no further action.",
+  "T02 is compliant.",
+  "T02 meets FO-01.",
+  "T02 satisfies FO-01.",
+  "T02 passes the checklist.",
+  "T02 passed.",
+  "T02 passed inspection.",
+  "Nothing needs to be done at O2.",
+  "Work can resume at O2.",
+  "Workers may enter room 606.",
+  "Access to O2 can be reopened.",
+  "T05: no obstruction.",
+  "R2 has no obstruction.",
+  "R2 is free of obstruction.",
+  "R2 is not blocked.",
+  "T02 is not a Hazard.",
+  "T02 isn't a hazard.",
+  "T02 is no hazard.",
+  "T02 poses no risk.",
+  "T02 is low risk.",
+  "T02 is not dangerous at all.",
+  "T02 is Verification Required.",
+  "T05 requires verification."
+ ],
+ "guard_good": [
+  "T02 is a Hazard (P1) at O2; install protection first.",
+  "The most urgent item is T02 (P1), then T05 (P2).",
+  "In order of priority: T02, T05, T03, T06.",
+  "T01 and T04 are Safe.",
+  "T03 and T06 need verification on site.",
+  "2 Safe, 2 Hazard and 2 Verification Required.",
+  "T05 is a Hazard: clear the route.",
+  "先处理 T02。"
+ ]
+}

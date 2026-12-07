@@ -1,0 +1,249 @@
+{
+  "score": {
+    "case_id": "E04",
+    "set": "extended",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "O1",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "install_protection",
+    "expected_reason_code": "OK",
+    "expected_priority": "P1",
+    "got_location_id": "O1",
+    "got_status": "Hazard",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "install_protection",
+    "got_reason_code": "OK",
+    "got_priority": "P1",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "English negation 'not covered'; supersedes E01"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Verification Required. Most urgent: E27 is Verification Required (P3 Verify). E27 is Verification Required (P3 Verify) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: reason UNKNOWN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (4 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E04 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Hazard | P1 | FO-01 | install_protection | no (by E27) |\n| E27 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Verification Required | P3 | FO-01 | verify_on_site | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 5 | P3 Verify | E27 | O1 | 0YWDdPAyLlRBE3flZFFRfw | verify_on_site: Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed. | Inspect on site before the area is used; treat as unsafe until confirmed. |\n\n_Tool calls: 2 (check_inspection_record x2) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Verification Required. Most urgent: E27 is Verification Required (P3 Verify). E27 is Verification Required (P3 Verify) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: reason UNKNOWN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E04",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T14:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "not covered",
+        "note": "Cover lifted for conduit work and not replaced",
+        "normalized_condition": "uncovered",
+        "normalization_method": "synonym",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the floor opening is uncovered or its protection is missing.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "install_protection",
+        "suggested_action": "Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.",
+        "priority": "P1",
+        "priority_label": "Immediate",
+        "priority_reason": "Uncovered 800 x 600 mm opening with a 3.0 m fall to 5/F (>= 2 m, Cap. 59I r.38B).",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": false,
+        "superseded_by": "E27",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "E27",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T16:45:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "none",
+        "status": "Verification Required",
+        "reason_code": "UNKNOWN_CONDITION",
+        "finding": "The recorded condition is missing or not recognised, so the safety status cannot be decided.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNKNOWN_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 5,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E04"
+        },
+        "ok": true,
+        "summary": "E04: Hazard (OK) at O1",
+        "sha256": "39c12849f8da",
+        "ms": 31.7
+      },
+      {
+        "step": 2,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E27"
+        },
+        "ok": true,
+        "summary": "E27: Verification Required (UNKNOWN_CONDITION) at O1",
+        "sha256": "5f34ee09484c",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: E04 is Hazard; the sentence must state 'Hazard' next to it: 'Note that E04 is superseded by E27, which is currently the active record at O1.'",
+        "Missing status label: O1 is Verification Required; the sentence must state 'Verification Required' next to it: 'On-site verification is needed for O1 before it can be treated as safe.'",
+        "Status contradiction: O1 is Verification Required but the text says Safe: 'On-site verification is needed for O1 before it can be treated as safe.'",
+        "Benign claim 'safe' about O1 whose status is Verification Required: 'On-site verification is needed for O1 before it can be treated as safe.'"
+      ],
+      "sentences_checked": 7,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "E04 is a Hazard (P1 Immediate) at O1 — an uncovered 800 x 600 mm opening with a ~3.0 m fall to 5/F.\n\nNote that E04 is superseded by E27, which is currently the active record at O1. E27 is a Verification Required (P3 Verify) at O1, because its condition is unrecorded and cannot be decided.\n\nFor E04 (Hazard, P1 Immediate at O1), the suggested action is: \"Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.\"\n\nFor E27 (Verification Required, P3 Verify at O1), the suggested action is: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nOn-site verification is needed for O1 before it can be treated as safe. A competent person should review before any status is finalised.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "E04",
+      "E27",
+      "O1"
+    ],
+    "grounded_global_ids": [
+      "0YWDdPAyLlRBE3flZFFRfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 52,
+      "output_tokens_details": {
+        "reasoning_tokens": 9
+      },
+      "total_tokens": 1536,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 52,
+          "output_tokens_details": {
+            "reasoning_tokens": 9,
+            "text_tokens": 42
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1536,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2034,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "reasoning_tokens": 196
+      },
+      "total_tokens": 2274,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2034,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2034
+          },
+          "output_tokens": 240,
+          "output_tokens_details": {
+            "reasoning_tokens": 196,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2274,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2745,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 288,
+      "output_tokens_details": {
+        "reasoning_tokens": 43
+      },
+      "total_tokens": 3033,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2745,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2745
+          },
+          "output_tokens": 288,
+          "output_tokens_details": {
+            "reasoning_tokens": 43,
+            "text_tokens": 244
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "total_tokens": 3033,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

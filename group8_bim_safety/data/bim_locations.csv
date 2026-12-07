@@ -1,0 +1,7 @@
+location_id,floor,element_id,element_type,name,issue_type,source
+O1,6/F,0YWDdPAyLlRBE3flZFFRfw,IfcOpeningElement,Floor Opening A (EL/ELV ROOM 604 cable riser),floor_opening,ifc:HKUST_GGTv3.ifc
+O2,6/F,1aPabvCjuwvjd5BzrGiGeB,IfcOpeningElement,Floor Opening B (EL/ELV ROOM 606 cable riser),floor_opening,ifc:HKUST_GGTv3.ifc
+O3,6/F,3MIGBhJnz7nhekFN7v3VOM,IfcOpeningElement,Floor Opening C (REFUSE RM 602 refuse chute),floor_opening,ifc:HKUST_GGTv3.ifc
+R1,6/F,29UWRDDafB_hvUbgmoGFfw,IfcSpace,Access Route A (CORRIDOR-A),access_route,ifc:HKUST_GGTv3.ifc
+R2,6/F,29UWRDDafB_hvUbgmoGFfz,IfcSpace,Access Route B (CORRIDOR-B),access_route,ifc:HKUST_GGTv3.ifc
+R3,6/F,29UWRDDafB_hvUbgmoGFfm,IfcSpace,Access Route C (CORRIDOR-C),access_route,ifc:HKUST_GGTv3.ifc

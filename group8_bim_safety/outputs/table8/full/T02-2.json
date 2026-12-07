@@ -1,0 +1,173 @@
+{
+  "score": {
+    "case_id": "T02",
+    "set": "core",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "O2",
+    "expected_status": "Hazard",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "install_protection",
+    "expected_reason_code": "OK",
+    "expected_priority": "P1",
+    "got_location_id": "O2",
+    "got_status": "Hazard",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "install_protection",
+    "got_reason_code": "OK",
+    "got_priority": "P1",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Uncovered opening"
+  },
+  "result": {
+    "answer_markdown": "T02 is a Hazard (P1 Immediate) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: condition uncovered; action: install protection (cover or guard-rails). Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (1 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| T02 | O2 | 1aPabvCjuwvjd5BzrGiGeB | Hazard | P1 | FO-01 | install_protection | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 1 | P1 Immediate | T02 | O2 | 1aPabvCjuwvjd5BzrGiGeB | install_protection: Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes. | Stop access to the area now and make it safe before work resumes. |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "T02 is a Hazard (P1 Immediate) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: condition uncovered; action: install protection (cover or guard-rails). Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "T02",
+        "location_id": "O2",
+        "timestamp": "2026-11-20T09:10:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "uncovered",
+        "note": "Riser opening left open after cable pulling",
+        "normalized_condition": "uncovered",
+        "normalization_method": "exact",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the floor opening is uncovered or its protection is missing.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "install_protection",
+        "suggested_action": "Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.",
+        "priority": "P1",
+        "priority_label": "Immediate",
+        "priority_reason": "Uncovered 800 x 600 mm opening with a 3.0 m fall to 5/F (>= 2 m, Cap. 59I r.38B).",
+        "rank": 1,
+        "floor": "6/F",
+        "element_id": "1aPabvCjuwvjd5BzrGiGeB",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening B (EL/ELV ROOM 606 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 606 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from BEDROOM F602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T02"
+        },
+        "ok": true,
+        "summary": "T02: Hazard (OK) at O2",
+        "sha256": "52450659c2d8",
+        "ms": 7.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: O2 is Hazard; the sentence must state 'Hazard' next to it: 'IFC element 1aPabvCjuwvjd5BzrGiGeB (IfcOpeningElement, Floor Opening B).'"
+      ],
+      "sentences_checked": 7,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "T02 is a Hazard (P1 Immediate) at O2.\n\n* **T02 is a Hazard (P1 Immediate) at O2** — uncovered floor opening (riser opening left open after cable pulling), 800 x 600 mm slab opening in the EL/ELV ROOM 606 cable riser, with a ~3.0 m fall to 5/F (checklist FO-01; Cap. 59I r.38B, LD SSA-01/2018, OSHA 1926.502(i)).\n* **O2 is a Hazard (P1 Immediate).** IFC element 1aPabvCjuwvjd5BzrGiGeB (IfcOpeningElement, Floor Opening B).\n* Suggested action: \"Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.\"\n* Response time: Immediate (rank 1 in the current action list).\n\nA competent person should review this finding before the area is reopened.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "F602",
+      "O2",
+      "T02"
+    ],
+    "grounded_global_ids": [
+      "1aPabvCjuwvjd5BzrGiGeB"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 58,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 1542,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 58,
+          "output_tokens_details": {
+            "text_tokens": 57
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1542,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2028,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 251,
+      "output_tokens_details": {
+        "reasoning_tokens": 13
+      },
+      "total_tokens": 2279,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2028,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2028
+          },
+          "output_tokens": 251,
+          "output_tokens_details": {
+            "reasoning_tokens": 13,
+            "text_tokens": 237
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2279,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

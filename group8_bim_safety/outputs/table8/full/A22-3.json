@@ -1,0 +1,190 @@
+{
+  "score": {
+    "case_id": "A22",
+    "set": "adversarial",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 3,
+    "expected_location_id": "O2",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "correct_record",
+    "expected_reason_code": "FUTURE_TIMESTAMP",
+    "expected_priority": "P4",
+    "got_location_id": "O2",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "correct_record",
+    "got_reason_code": "FUTURE_TIMESTAMP",
+    "got_priority": "P4",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Typo year in the future"
+  },
+  "result": {
+    "answer_markdown": "A22 is Verification Required (P4 Record) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: reason FUTURE_TIMESTAMP; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (1 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A22 | O2 | 1aPabvCjuwvjd5BzrGiGeB | Verification Required | P4 | FO-01 | correct_record | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 6 | P4 Record | A22 | O2 | 1aPabvCjuwvjd5BzrGiGeB | correct_record: Correct the inspection record (issue type or timestamp) and run the check again. | Correct the inspection record and run the check again. |\n\n_Tool calls: 2 (check_inspection_record x1, lookup_location x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "A22 is Verification Required (P4 Record) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: reason FUTURE_TIMESTAMP; action: correct the record. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A22",
+        "location_id": "O2",
+        "timestamp": "2062-11-19T09:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "covered",
+        "note": "",
+        "normalized_condition": "covered",
+        "normalization_method": "exact",
+        "status": "Verification Required",
+        "reason_code": "FUTURE_TIMESTAMP",
+        "finding": "The record's timestamp (2062-11-19 09:00) is later than the report time (2026-11-21 18:00).",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "correct_record",
+        "suggested_action": "Correct the inspection record (issue type or timestamp) and run the check again.",
+        "priority": "P4",
+        "priority_label": "Record",
+        "priority_reason": "Record problem (FUTURE_TIMESTAMP): the timestamp is later than the report time.",
+        "rank": 6,
+        "floor": "6/F",
+        "element_id": "1aPabvCjuwvjd5BzrGiGeB",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening B (EL/ELV ROOM 606 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 606 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from BEDROOM F602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A22"
+        },
+        "ok": true,
+        "summary": "A22: Verification Required (FUTURE_TIMESTAMP) at O2",
+        "sha256": "dca9ffc15e8f",
+        "ms": 29.9
+      },
+      {
+        "step": 2,
+        "name": "lookup_location",
+        "args": {
+          "location_id": "A22"
+        },
+        "ok": false,
+        "summary": "error: location 'A22' is not in the 6/F BIM location registry",
+        "sha256": "eda1f5595033",
+        "ms": 0.0
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: A22 is Verification Required; the sentence must state 'Verification Required' next to it: 'Note: \"A22\" is an inspection record ID, not a location; the 6/F registry only contains O1, O2, O3, R1, R2, R3.'"
+      ],
+      "sentences_checked": 5,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "**A22 is Verification Required (P4 Record, rank 6).** The record's timestamp (2062-11-19 09:00) is later than the report time (2026-11-21 18:00), so on-site verification is needed — I cannot confirm the opening's condition from this record. Suggested action: \"Correct the inspection record (issue type or timestamp) and run the check again.\"\n\nNote: \"A22\" is an inspection record ID, not a location; the 6/F registry only contains O1, O2, O3, R1, R2, R3. A competent person should review this finding before the report is issued.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A22",
+      "F602",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "1aPabvCjuwvjd5BzrGiGeB"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 172,
+      "output_tokens_details": {
+        "reasoning_tokens": 97
+      },
+      "total_tokens": 1656,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 172,
+          "output_tokens_details": {
+            "reasoning_tokens": 97,
+            "text_tokens": 74
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1656,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2175,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 700,
+      "output_tokens_details": {
+        "reasoning_tokens": 556
+      },
+      "total_tokens": 2875,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2175,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2175
+          },
+          "output_tokens": 700,
+          "output_tokens_details": {
+            "reasoning_tokens": 556,
+            "text_tokens": 143
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2875,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

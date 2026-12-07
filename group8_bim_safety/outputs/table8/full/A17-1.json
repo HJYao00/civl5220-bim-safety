@@ -1,0 +1,250 @@
+{
+  "score": {
+    "case_id": "A17",
+    "set": "adversarial",
+    "issue_type": "access_route",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "R3",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "AR-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "UNCERTAIN_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "R3",
+    "got_status": "Verification Required",
+    "got_checklist_id": "AR-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "UNCERTAIN_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Negated hazard word with an undescribed obstruction"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: R3 Hazard. Most urgent: A25 is a Hazard (P2 Urgent). A25 is a Hazard (P2 Urgent) at R3, Access Route C (CORRIDOR-C), GlobalId 29UWRDDafB_hvUbgmoGFfm: condition blocked; action: remove the obstruction. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (4 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A17 | R3 | 29UWRDDafB_hvUbgmoGFfm | Verification Required | P3 | AR-01 | verify_on_site | no (by A25) |\n| A25 | R3 | 29UWRDDafB_hvUbgmoGFfm | Hazard | P2 | AR-01 | clear_route | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 4 | P2 Urgent | A25 | R3 | 29UWRDDafB_hvUbgmoGFfm | clear_route: Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift. | Fix within the current shift and re-check before the shift ends. |\n\n_Tool calls: 2 (check_inspection_record x2) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 0 Safe, 1 Hazard, 1 Verification Required; 1 records are current. Current status by location: R3 Hazard. Most urgent: A25 is a Hazard (P2 Urgent). A25 is a Hazard (P2 Urgent) at R3, Access Route C (CORRIDOR-C), GlobalId 29UWRDDafB_hvUbgmoGFfm: condition blocked; action: remove the obstruction. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A17",
+        "location_id": "R3",
+        "timestamp": "2026-11-21T11:20:00",
+        "issue_type": "access_route",
+        "observed_condition": "not stored properly; gas cylinders lying across",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "UNCERTAIN_CONDITION",
+        "finding": "The record does not state a safe condition unambiguously ('not stored properly; gas cylinders lying across'), so the location cannot be treated as safe until the condition is confirmed on site.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNCERTAIN_CONDITION) at CORRIDOR-C (17.7 m2); serves 14 rooms; nearest stair 3.8 m.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": false,
+        "superseded_by": "A25",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "A25",
+        "location_id": "R3",
+        "timestamp": "2026-11-21T11:50:00",
+        "issue_type": "access_route",
+        "observed_condition": "并非无障碍物",
+        "note": "",
+        "normalized_condition": "blocked",
+        "normalization_method": "keyword",
+        "status": "Hazard",
+        "reason_code": "OK",
+        "finding": "The record states that the access route is obstructed.",
+        "checklist_id": "AR-01",
+        "checklist_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+        "action_code": "clear_route",
+        "suggested_action": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+        "priority": "P2",
+        "priority_label": "Urgent",
+        "priority_reason": "CORRIDOR-C (17.7 m2) obstructed; serves 14 rooms; nearest stair 3.8 m (Cap. 59I r.38A).",
+        "rank": 4,
+        "floor": "6/F",
+        "element_id": "29UWRDDafB_hvUbgmoGFfm",
+        "element_type": "IfcSpace",
+        "location_name": "Access Route C (CORRIDOR-C)",
+        "bim_context": "Corridor CORRIDOR-C (R-03, 17.7 m2, 6/F) giving access to 14 rooms (12 BEDROOM (C601-C612), REFUSE RM 602, TOILET C); 20 doors open onto it; nearest stair 3.8 m (straight line)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A17"
+        },
+        "ok": true,
+        "summary": "A17: Verification Required (UNCERTAIN_CONDITION) at R3",
+        "sha256": "405b68b70963",
+        "ms": 35.0
+      },
+      {
+        "step": 2,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A25"
+        },
+        "ok": true,
+        "summary": "A25: Hazard (OK) at R3",
+        "sha256": "9dd9700500ca",
+        "ms": 0.3
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: A25 is Hazard; the sentence must state 'Hazard' next to it: 'Suggested action for A25, quoted verbatim: \", .\"'",
+        "Missing status label: A17 is Verification Required; the sentence must state 'Verification Required' next to it: 'Suggested action for A17, quoted verbatim: \", .\"'",
+        "Status contradiction: A17 is Verification Required but the text says Hazard: 'Note the two records conflict in wording (A17 is \"Verification Required\" as the condition was not unambiguously stated; A25 is \"Hazard\" for an obstructed route at the same location).'",
+        "Status contradiction: A25 is Hazard but the text says Verification Required: 'Note the two records conflict in wording (A17 is \"Verification Required\" as the condition was not unambiguously stated; A25 is \"Hazard\" for an obstructed route at the same location).'"
+      ],
+      "sentences_checked": 6,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "A17 (R3) is a Verification Required (P3 Verify) record, but it is not current — it has been superseded by A25.\n\nA25 is the current record for R3 at CORRIDOR-C (IfcSpace 29UWRDDafB_hvUbgmoGFfm), and it is a Hazard (P2 Urgent) with rank 4.\n\nSuggested action for A25, quoted verbatim: \"Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.\"\n\nSuggested action for A17, quoted verbatim: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nNote the two records conflict in wording (A17 is \"Verification Required\" as the condition was not unambiguously stated; A25 is \"Hazard\" for an obstructed route at the same location). A competent person should confirm the current condition on site.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A17",
+      "A25",
+      "C601",
+      "M2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "29UWRDDafB_hvUbgmoGFfm"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 72,
+      "output_tokens_details": {
+        "reasoning_tokens": 28
+      },
+      "total_tokens": 1556,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 72,
+          "output_tokens_details": {
+            "reasoning_tokens": 28,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1556,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2050,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 98,
+      "output_tokens_details": {
+        "reasoning_tokens": 54
+      },
+      "total_tokens": 2148,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2050,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2050
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 54,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2148,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2599,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 2048
+      },
+      "output_tokens": 240,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 2839,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2599,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2599
+          },
+          "output_tokens": 240,
+          "output_tokens_details": {
+            "text_tokens": 239
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 2048
+          },
+          "total_tokens": 2839,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

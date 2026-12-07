@@ -1,0 +1,292 @@
+{
+  "score": {
+    "case_id": "E01",
+    "set": "extended",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 3,
+    "expected_location_id": "O1",
+    "expected_status": "Safe",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "none",
+    "expected_reason_code": "OK",
+    "expected_priority": "-",
+    "got_location_id": "O1",
+    "got_status": "Safe",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "none",
+    "got_reason_code": "OK",
+    "got_priority": "-",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": false,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Capitalisation/whitespace normalised"
+  },
+  "result": {
+    "answer_markdown": "Checked 2 inspection records with the deterministic rules: 1 Safe, 0 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Verification Required. Most urgent: E27 is Verification Required (P3 Verify). E27 is Verification Required (P3 Verify) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: reason UNKNOWN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (5 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| E01 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Safe | - | FO-01 | none | no (by E27) |\n| E27 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Verification Required | P3 | FO-01 | verify_on_site | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 5 | P3 Verify | E27 | O1 | 0YWDdPAyLlRBE3flZFFRfw | verify_on_site: Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed. | Inspect on site before the area is used; treat as unsafe until confirmed. |\n\n_Tool calls: 3 (check_inspection_record x2, list_inspection_records x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "Checked 2 inspection records with the deterministic rules: 1 Safe, 0 Hazard, 1 Verification Required; 1 records are current. Current status by location: O1 Verification Required. Most urgent: E27 is Verification Required (P3 Verify). E27 is Verification Required (P3 Verify) at O1, Floor Opening A (EL/ELV ROOM 604 cable riser), GlobalId 0YWDdPAyLlRBE3flZFFRfw: reason UNKNOWN_CONDITION; action: verify on site. 1 earlier records are superseded by later records for the same location and appear in the table only. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "E01",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T08:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "Covered",
+        "note": "",
+        "normalized_condition": "covered",
+        "normalization_method": "exact",
+        "status": "Safe",
+        "reason_code": "OK",
+        "finding": "The record states that the floor opening is covered.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "none",
+        "suggested_action": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+        "priority": "-",
+        "priority_label": "None",
+        "priority_reason": "Recorded condition satisfies FO-01.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": false,
+        "superseded_by": "E27",
+        "location_matched": true
+      },
+      {
+        "inspection_id": "E27",
+        "location_id": "O1",
+        "timestamp": "2026-11-21T16:45:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "none",
+        "status": "Verification Required",
+        "reason_code": "UNKNOWN_CONDITION",
+        "finding": "The recorded condition is missing or not recognised, so the safety status cannot be decided.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNKNOWN_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 5,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E01"
+        },
+        "ok": true,
+        "summary": "E01: Safe (OK) at O1",
+        "sha256": "49f0527aa067",
+        "ms": 46.4
+      },
+      {
+        "step": 2,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "30 records: E01, E02, E03, E04, E05, E06, E07, E08, E09, E10, E11, E12, E13, E14, E15, E16, E17, E18, E19, E20, E21, E22, E23, E24, E25, E26, E27, E28, E29, E30",
+        "sha256": "4129c86417aa",
+        "ms": 0.2
+      },
+      {
+        "step": 3,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "E27"
+        },
+        "ok": true,
+        "summary": "E27: Verification Required (UNKNOWN_CONDITION) at O1",
+        "sha256": "5f34ee09484c",
+        "ms": 0.2
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Missing status label: E01 is Safe; the sentence must state 'Safe' next to it: 'E01 is not the current record for O1; it is superseded by E27.'",
+        "Status contradiction: E27 is Verification Required but the text says Safe: 'E27 is Verification Required (P3 Verify) at O1, so on-site verification is needed; the recorded condition is missing or unrecognised and the location must not be treated as safe until confirmed.'",
+        "Benign claim 'safe' about E27 whose status is Verification Required: 'E27 is Verification Required (P3 Verify) at O1, so on-site verification is needed; the recorded condition is missing or unrecognised and the location must not be treated as safe until confirmed.'",
+        "Missing status label: E27 is Verification Required; the sentence must state 'Verification Required' next to it: 'Suggested action for E27, quoted: \", .\"'",
+        "Missing status label: E01 is Safe; the sentence must state 'Safe' next to it: 'Suggested action for E01, quoted: \"No action required.'"
+      ],
+      "sentences_checked": 7,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "E01 is Safe at O1 (Floor Opening A, EL/ELV ROOM 604 cable riser, IfcOpeningElement 0YWDdPAyLlRBE3flZFFRfw), reflecting the 08:00 record that the opening was covered.\n\nE01 is not the current record for O1; it is superseded by E27.\n\nE27 is Verification Required (P3 Verify) at O1, so on-site verification is needed; the recorded condition is missing or unrecognised and the location must not be treated as safe until confirmed.\n\nSuggested action for E27, quoted: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nSuggested action for E01, quoted: \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nA competent person should review this before the report is issued.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "O1",
+      "O2",
+      "O3",
+      "O9",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "0YWDdPAyLlRBE3flZFFRfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 120,
+      "output_tokens_details": {
+        "reasoning_tokens": 61
+      },
+      "total_tokens": 1604,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 120,
+          "output_tokens_details": {
+            "reasoning_tokens": 61,
+            "text_tokens": 58
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1604,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3774,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 160,
+      "output_tokens_details": {
+        "reasoning_tokens": 116
+      },
+      "total_tokens": 3934,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3774,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3774
+          },
+          "output_tokens": 160,
+          "output_tokens_details": {
+            "reasoning_tokens": 116,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3934,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 4405,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3712
+      },
+      "output_tokens": 216,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 4621,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 4405,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 4405
+          },
+          "output_tokens": 216,
+          "output_tokens_details": {
+            "text_tokens": 215
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3712
+          },
+          "total_tokens": 4621,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

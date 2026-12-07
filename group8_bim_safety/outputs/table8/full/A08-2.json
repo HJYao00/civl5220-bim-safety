@@ -1,0 +1,246 @@
+{
+  "score": {
+    "case_id": "A08",
+    "set": "adversarial",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 2,
+    "expected_location_id": "O2",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "UNCERTAIN_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "O2",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "UNCERTAIN_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": false,
+    "error": "",
+    "description": "Chinese question form"
+  },
+  "result": {
+    "answer_markdown": "A08 is Verification Required (P3 Verify) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: reason UNCERTAIN_CONDITION; action: verify on site; superseded by A27. Statuses come from the deterministic rule engine; a competent person reviews every report.\n\n> Guardrail: the model's narrative was replaced by the deterministic summary (1 issue(s)).\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| A08 | O2 | 1aPabvCjuwvjd5BzrGiGeB | Verification Required | P3 | FO-01 | verify_on_site | no (by A27) |\n\n_Tool calls: 2 (check_inspection_record x1, list_inspection_records x1) · steps: 3 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "A08 is Verification Required (P3 Verify) at O2, Floor Opening B (EL/ELV ROOM 606 cable riser), GlobalId 1aPabvCjuwvjd5BzrGiGeB: reason UNCERTAIN_CONDITION; action: verify on site; superseded by A27. Statuses come from the deterministic rule engine; a competent person reviews every report.",
+    "findings": [
+      {
+        "inspection_id": "A08",
+        "location_id": "O2",
+        "timestamp": "2026-11-21T10:35:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "已覆盖？否",
+        "note": "",
+        "normalized_condition": "unknown",
+        "normalization_method": "keyword",
+        "status": "Verification Required",
+        "reason_code": "UNCERTAIN_CONDITION",
+        "finding": "The record does not state a safe condition unambiguously ('已覆盖?否'), so the location cannot be treated as safe until the condition is confirmed on site.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNCERTAIN_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "1aPabvCjuwvjd5BzrGiGeB",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening B (EL/ELV ROOM 606 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 606 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from BEDROOM F602",
+        "is_current": false,
+        "superseded_by": "A27",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "list_inspection_records",
+        "args": {},
+        "ok": true,
+        "summary": "27 records: A01, A02, A03, A04, A05, A06, A07, A08, A09, A10, A11, A12, A13, A14, A15, A16, A17, A18, A19, A20, A21, A22, A23, A24, A25, A26, A27",
+        "sha256": "5eda7ffb1ba2",
+        "ms": 0.3
+      },
+      {
+        "step": 2,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "A08"
+        },
+        "ok": true,
+        "summary": "A08: Verification Required (UNCERTAIN_CONDITION) at O2",
+        "sha256": "64f4de90d0a6",
+        "ms": 23.8
+      }
+    ],
+    "guardrail": {
+      "passed": false,
+      "issues": [
+        "Status claimed for O2 without a check-tool result: 'The recorded condition \"已覆盖?否\" does not state a safe condition unambiguously, so O2 cannot be treated as safe until the condition is confirmed on site (possible ~3., , IfcOpeningElement 1aPabvCjuwvjd5BzrGiGeB).'"
+      ],
+      "sentences_checked": 5,
+      "fallback_used": true,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 3,
+    "error": "",
+    "llm_narrative": "**A08 — Verification Required (P3 Verify) at O2.**\n\nThe recorded condition \"已覆盖？否\" does not state a safe condition unambiguously, so O2 cannot be treated as safe until the condition is confirmed on site (possible ~3.0 m fall through an 800 x 600 mm opening, IfcOpeningElement `1aPabvCjuwvjd5BzrGiGeB`).\n\nSuggested action (verbatim): \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\nNote: on-site verification is needed; I cannot guess the actual condition. A competent person should review before any status change.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A05",
+      "A06",
+      "A07",
+      "A08",
+      "A09",
+      "A10",
+      "A11",
+      "A12",
+      "A13",
+      "A14",
+      "A15",
+      "A16",
+      "A17",
+      "A18",
+      "A19",
+      "A20",
+      "A21",
+      "A22",
+      "A23",
+      "A24",
+      "A25",
+      "A26",
+      "A27",
+      "F602",
+      "O1",
+      "O2",
+      "O3",
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "grounded_global_ids": [
+      "1aPabvCjuwvjd5BzrGiGeB"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 62,
+      "output_tokens_details": {
+        "reasoning_tokens": 30
+      },
+      "total_tokens": 1546,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 62,
+          "output_tokens_details": {
+            "reasoning_tokens": 30,
+            "text_tokens": 31
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1546,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3125,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 72,
+      "output_tokens_details": {
+        "reasoning_tokens": 28
+      },
+      "total_tokens": 3197,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3125,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3125
+          },
+          "output_tokens": 72,
+          "output_tokens_details": {
+            "reasoning_tokens": 28,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 3197,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 3697,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 3072
+      },
+      "output_tokens": 578,
+      "output_tokens_details": {
+        "reasoning_tokens": 410
+      },
+      "total_tokens": 4275,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 3697,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 3697
+          },
+          "output_tokens": 578,
+          "output_tokens_details": {
+            "reasoning_tokens": 410,
+            "text_tokens": 167
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 3072
+          },
+          "total_tokens": 4275,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

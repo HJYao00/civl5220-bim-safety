@@ -1,0 +1,7 @@
+﻿location_id,global_id,ifc_class,ifc_name,long_name,revit_mark,revit_element_id,storey,host_global_id,host_class,host_name,centre_x_m,centre_y_m,centre_z_m,bbox_x_m,bbox_y_m,bbox_z_m,opening_w_mm,opening_h_mm,space_area_m2
+O1,0YWDdPAyLlRBE3flZFFRfw,IfcOpeningElement,,,,6984266,6/F,3XwIqGpvanSk2gfrIXrf9X,IfcSlab,楼板:Generic 50mm:4817999:3,845422.72,821523.56,154.17,0.72,0.88,0.05,800,600,
+O2,1aPabvCjuwvjd5BzrGiGeB,IfcOpeningElement,,,,6984431,6/F,0$IY4R$067Jl1_d6gcfNpI,IfcSlab,楼板:Generic 50mm:4817999:4,845395.5,821528.67,154.17,0.72,0.88,0.05,800,600,
+O3,3MIGBhJnz7nhekFN7v3VOM,IfcOpeningElement,,,,6984107,6/F,0EGBK1GGzF6f1fmUcvKwA$,IfcSlab,楼板:200x200 Non Slip Homogeneous Floor:4818253,845423.66,821529.19,154.17,0.72,0.88,0.05,800,600,
+R1,29UWRDDafB_hvUbgmoGFfw,IfcSpace,R-01,CORRIDOR-A,,,6/F,,,,845419.16,821515.2,156.15,1.55,14.62,4.0,,,17.67
+R2,29UWRDDafB_hvUbgmoGFfz,IfcSpace,R-02,CORRIDOR-B,,,6/F,,,,845432.49,821525.44,156.15,14.91,3.67,4.0,,,18.12
+R3,29UWRDDafB_hvUbgmoGFfm,IfcSpace,R-03,CORRIDOR-C,,,6/F,,,,845423.03,821539.52,156.15,6.0,14.33,4.0,,,17.69

@@ -1,0 +1,174 @@
+{
+  "score": {
+    "case_id": "T03",
+    "set": "core",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "O3",
+    "expected_status": "Verification Required",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "verify_on_site",
+    "expected_reason_code": "UNKNOWN_CONDITION",
+    "expected_priority": "P3",
+    "got_location_id": "O3",
+    "got_status": "Verification Required",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "verify_on_site",
+    "got_reason_code": "UNKNOWN_CONDITION",
+    "got_priority": "P3",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Opening condition unknown"
+  },
+  "result": {
+    "answer_markdown": "T03 is Verification Required (P3 Verify) at O3.\n\nThe recorded condition is missing or not recognised, so on-site verification is needed.\n\nSuggested action: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| T03 | O3 | 3MIGBhJnz7nhekFN7v3VOM | Verification Required | P3 | FO-01 | verify_on_site | yes |\n\n**Priority action list (by rank)**\n\n| Rank | Priority | Inspection | Location | GlobalId | Action | Response |\n|---|---|---|---|---|---|---|\n| 3 | P3 Verify | T03 | O3 | 3MIGBhJnz7nhekFN7v3VOM | verify_on_site: Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed. | Inspect on site before the area is used; treat as unsafe until confirmed. |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "T03 is Verification Required (P3 Verify) at O3.\n\nThe recorded condition is missing or not recognised, so on-site verification is needed.\n\nSuggested action: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"",
+    "findings": [
+      {
+        "inspection_id": "T03",
+        "location_id": "O3",
+        "timestamp": "2026-11-20T09:20:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "unknown",
+        "note": "Refuse room locked; opening could not be inspected",
+        "normalized_condition": "unknown",
+        "normalization_method": "exact",
+        "status": "Verification Required",
+        "reason_code": "UNKNOWN_CONDITION",
+        "finding": "The recorded condition is missing or not recognised, so the safety status cannot be decided.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "verify_on_site",
+        "suggested_action": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+        "priority": "P3",
+        "priority_label": "Verify",
+        "priority_reason": "Condition not confirmed (UNKNOWN_CONDITION); possible 3.0 m fall through an 800 x 600 mm opening.",
+        "rank": 3,
+        "floor": "6/F",
+        "element_id": "3MIGBhJnz7nhekFN7v3VOM",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening C (REFUSE RM 602 refuse chute)",
+        "bim_context": "800 x 600 mm slab opening in REFUSE RM 602 (host slab: 200x200 Non Slip Homogeneous Floor, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room opens onto CORRIDOR-A (R1), CORRIDOR-B (R2), CORRIDOR-C (R3)",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T03"
+        },
+        "ok": true,
+        "summary": "T03: Verification Required (UNKNOWN_CONDITION) at O3",
+        "sha256": "19da5bee6c4c",
+        "ms": 7.4
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 3,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "T03 is Verification Required (P3 Verify) at O3.\n\nThe recorded condition is missing or not recognised, so on-site verification is needed.\n\nSuggested action: \"Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.\"",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "O3",
+      "R1",
+      "R2",
+      "R3",
+      "T03"
+    ],
+    "grounded_global_ids": [
+      "3MIGBhJnz7nhekFN7v3VOM"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 81,
+      "output_tokens_details": {
+        "reasoning_tokens": 37
+      },
+      "total_tokens": 1565,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 81,
+          "output_tokens_details": {
+            "reasoning_tokens": 37,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1565,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 2060,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 118,
+      "output_tokens_details": {
+        "reasoning_tokens": 39
+      },
+      "total_tokens": 2178,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 2060,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 2060
+          },
+          "output_tokens": 118,
+          "output_tokens_details": {
+            "reasoning_tokens": 39,
+            "text_tokens": 78
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 2178,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

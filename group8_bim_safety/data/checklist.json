@@ -1,0 +1,724 @@
+{
+  "version": "1.3 (2026-12-01, priority model + inadequate covers + whole-record positive confirmation)",
+  "jurisdiction_note": "The site (HKUST GGT) is in Hong Kong, so the primary references are the Construction Sites (Safety) Regulations (Cap. 59I) and Labour Department guidance. OSHA 29 CFR 1926 is cited as an international comparison. The tool checks a supplied inspection record against these items; it does not certify legal compliance, and a competent person reviews every report.",
+  "issue_types": {
+    "floor_opening": {
+      "checklist_id": "FO-01",
+      "label": "Floor opening",
+      "safe": [
+        "covered",
+        "guarded"
+      ],
+      "hazard": [
+        "uncovered"
+      ],
+      "vocabulary": [
+        "covered",
+        "guarded",
+        "uncovered",
+        "unknown"
+      ]
+    },
+    "access_route": {
+      "checklist_id": "AR-01",
+      "label": "Access route",
+      "safe": [
+        "clear"
+      ],
+      "hazard": [
+        "blocked"
+      ],
+      "vocabulary": [
+        "clear",
+        "blocked",
+        "unknown"
+      ]
+    }
+  },
+  "items": {
+    "FO-01": {
+      "title": "Floor openings protected against falls",
+      "requirement": "Every floor opening through which a person could fall 2 m or more must be protected by a covering, or by guard-rails/barriers with toe-boards. A covering must be of sound material, strong enough to prevent persons, materials and articles falling through, and must be clearly marked or securely fixed in position. Damaged coverings are replaced at once, and protection removed temporarily for access or material movement is reinstated as soon as practicable.",
+      "observation_required": "Whether the opening is covered, guarded by guard-rails/barriers, or open; for a cover, whether it is intact, secured and marked.",
+      "decision_rule": "covered or guarded -> Safe; uncovered, cover removed/displaced/damaged, guard-rail missing -> Hazard; partial, loose, unsecured or unmarked cover, unclear or missing description -> Verification Required.",
+      "short_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+      "sources": [
+        {
+          "ref": "Cap. 59I r.38B",
+          "title": "Construction Sites (Safety) Regulations (Cap. 59I), Part VA",
+          "section": "Reg. 38B Prevention of falls; Schedule 3 (coverings for openings, guard-rails and toe-boards)",
+          "url": "https://www.elegislation.gov.hk/hk/cap59I"
+        },
+        {
+          "ref": "LD Part VA Guide (2023)",
+          "title": "Labour Department, A Guide to the Provisions for Safe Places of Work under Part VA of the Construction Sites (Safety) Regulations, 2nd ed., Dec 2023",
+          "section": "Prevention of falls [Reg. 38B]; Annex 1 (coverings for openings; guard-rail 900-1150 mm, intermediate rail 450-600 mm, toe-board >= 200 mm)",
+          "url": "https://www.labour.gov.hk/eng/public/os/A/PartVA.pdf"
+        },
+        {
+          "ref": "LD SSA-01/2018",
+          "title": "Labour Department, Systemic Safety Alert SSA-01/2018: Fall from Height through Floor Openings, Dec 2018",
+          "section": "Covering for openings; inspection and supervision; reinstatement after temporary removal",
+          "url": "https://www.labour.gov.hk/eng/osh/pdf/SSA-01-2018.pdf"
+        },
+        {
+          "ref": "OSHA 1926.501(b)(4), 1926.502(i)",
+          "title": "US OSHA 29 CFR 1926 Subpart M (international comparison)",
+          "section": "Holes more than 6 ft (1.8 m): covers or guardrails; covers support at least twice the imposed load, secured against displacement, marked HOLE or COVER",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.502"
+        }
+      ]
+    },
+    "AR-01": {
+      "title": "Access routes kept free of obstruction",
+      "requirement": "Suitable and adequate safe access to and egress from every place of work must be provided and properly maintained. Corridors used as access and escape routes are kept free of stored materials, equipment and debris so that they can be used at any time.",
+      "observation_required": "Whether the corridor is clear for its full width and length, or obstructed by materials, equipment or debris.",
+      "decision_rule": "clear -> Safe; blocked/obstructed -> Hazard; partially obstructed, narrowed, conflicting, unclear or missing description -> Verification Required.",
+      "short_ref": "Cap. 59I r.38A; OSHA 1926.34(c)",
+      "sources": [
+        {
+          "ref": "Cap. 59I r.38A",
+          "title": "Construction Sites (Safety) Regulations (Cap. 59I), Part VA",
+          "section": "Reg. 38A Safety of places of work (safe access and egress, properly maintained)",
+          "url": "https://www.elegislation.gov.hk/hk/cap59I"
+        },
+        {
+          "ref": "LD Part VA Guide (2023)",
+          "title": "Labour Department, A Guide to the Provisions for Safe Places of Work under Part VA of the Construction Sites (Safety) Regulations, 2nd ed., Dec 2023",
+          "section": "Safety of places of work [Reg. 38A]",
+          "url": "https://www.labour.gov.hk/eng/public/os/A/PartVA.pdf"
+        },
+        {
+          "ref": "OSHA 1926.34(c), 1926.25(a)",
+          "title": "US OSHA 29 CFR 1926 Subpart C (international comparison)",
+          "section": "Means of egress maintained free of all obstructions; work areas, passageways and stairs kept clear of debris",
+          "url": "https://www.osha.gov/laws-regs/regulations/standardnumber/1926/1926.34"
+        }
+      ]
+    }
+  },
+  "phrases": {
+    "floor_opening": {
+      "uncovered": [
+        "uncovered",
+        "not covered",
+        "no cover",
+        "without cover",
+        "without a cover",
+        "cover missing",
+        "missing cover",
+        "cover removed",
+        "cover lifted",
+        "cover displaced",
+        "cover moved",
+        "cover damaged",
+        "damaged cover",
+        "broken cover",
+        "cover broken",
+        "open",
+        "left open",
+        "exposed",
+        "unprotected",
+        "not protected",
+        "no protection",
+        "guard-rail removed",
+        "guardrail removed",
+        "guard rail removed",
+        "guard-rail missing",
+        "guardrail missing",
+        "barrier removed",
+        "no barrier",
+        "no guard-rail",
+        "no guardrail",
+        "未覆盖",
+        "没有覆盖",
+        "未盖",
+        "没有盖",
+        "无盖板",
+        "盖板缺失",
+        "盖板移开",
+        "盖板损坏",
+        "洞口敞开",
+        "敞开",
+        "未防护",
+        "无防护",
+        "防护缺失",
+        "栏杆缺失"
+      ],
+      "covered": [
+        "covered",
+        "cover in place",
+        "cover fixed",
+        "cover secured",
+        "fully covered",
+        "plywood cover",
+        "steel plate cover",
+        "已覆盖",
+        "已盖好",
+        "盖板完好",
+        "盖板已固定",
+        "已封闭"
+      ],
+      "guarded": [
+        "guarded",
+        "guard-rail erected",
+        "guardrail erected",
+        "guard rail erected",
+        "guard-rails erected",
+        "guardrails erected",
+        "guard-rail installed",
+        "guardrail installed",
+        "fenced",
+        "fenced off",
+        "barricaded",
+        "barrier erected",
+        "barriers erected",
+        "protected by guard-rails",
+        "protected by guardrails",
+        "已设防护栏杆",
+        "已设围栏",
+        "已围蔽"
+      ]
+    },
+    "access_route": {
+      "blocked": [
+        "blocked",
+        "blocking",
+        "obstructed",
+        "obstruction",
+        "obstructing",
+        "not clear",
+        "not passable",
+        "impassable",
+        "stacked",
+        "stored",
+        "pallet",
+        "pallets",
+        "materials left",
+        "debris",
+        "rubbish",
+        "equipment left",
+        "堵塞",
+        "阻塞",
+        "堵住",
+        "被占用",
+        "堆放",
+        "堆满",
+        "不畅通",
+        "通道不通"
+      ],
+      "clear": [
+        "clear",
+        "unobstructed",
+        "no obstruction",
+        "no obstructions",
+        "not blocked",
+        "nothing blocking",
+        "free of obstruction",
+        "free of obstructions",
+        "free of materials",
+        "clear of materials",
+        "nothing stored",
+        "畅通",
+        "通道畅通",
+        "无障碍物",
+        "无堆放",
+        "无杂物",
+        "已清理"
+      ]
+    }
+  },
+  "partial_phrases": [
+    "partly",
+    "partially",
+    "partial",
+    "half",
+    "narrowed",
+    "restricted",
+    "reduced width",
+    "loose",
+    "not secured",
+    "unsecured",
+    "not fixed",
+    "unmarked",
+    "not marked",
+    "temporarily",
+    "部分",
+    "半",
+    "松动",
+    "未固定",
+    "未标识",
+    "变窄"
+  ],
+  "negators_en": [
+    "no",
+    "not",
+    "without",
+    "never",
+    "none",
+    "n't",
+    "nothing"
+  ],
+  "actions": {
+    "none": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+    "install_protection": "Stop access to the area. Cover the opening with sound material strong enough to prevent persons, materials and articles falling through, securely fixed and clearly marked, or erect guard-rails with toe-boards. Verify the protection before work resumes.",
+    "clear_route": "Remove the materials or equipment from the corridor, move them to a designated storage area, and keep the access route free of obstruction. Re-check the route before the end of the shift.",
+    "verify_on_site": "Send an inspector to confirm the condition on site and record it as covered/guarded/uncovered (opening) or clear/blocked (route). Do not treat the location as safe until it is confirmed.",
+    "confirm_location": "Confirm the location against the 6/F BIM location registry, correct the location ID in the record, and run the check again.",
+    "correct_record": "Correct the inspection record (issue type or timestamp) and run the check again.",
+    "re_inspect": "The record is older than the allowed age. Re-inspect the location and submit a new record."
+  },
+  "findings": {
+    "floor_opening:covered": "The record states that the floor opening is covered.",
+    "floor_opening:guarded": "The record states that the floor opening is protected by guard-rails or barriers.",
+    "floor_opening:uncovered": "The record states that the floor opening is uncovered or its protection is missing.",
+    "access_route:clear": "The record states that the access route is clear.",
+    "access_route:blocked": "The record states that the access route is obstructed.",
+    "UNKNOWN_CONDITION": "The recorded condition is missing or not recognised, so the safety status cannot be decided.",
+    "PARTIAL_CONDITION": "The record describes partial or deficient protection or obstruction ('{evidence}'), so the condition must be confirmed on site.",
+    "CONFLICTING_CONDITION": "The record contains conflicting descriptions ('{evidence}'), so the condition must be confirmed on site.",
+    "MISSING_LOCATION": "The record has no location ID, so it cannot be linked to the BIM model.",
+    "UNMATCHED_LOCATION": "Location '{location_id}' is not in the 6/F BIM location registry.",
+    "TYPE_MISMATCH": "The record's issue type ({record_issue_type}) does not match the registry type of {location_id} ({registry_issue_type}).",
+    "INVALID_TIMESTAMP": "The record's timestamp ('{timestamp}') cannot be read.",
+    "FUTURE_TIMESTAMP": "The record's timestamp ({timestamp}) is later than the report time ({as_of}).",
+    "STALE_RECORD": "The record ({timestamp}) is older than {max_age_hours} h at the report time ({as_of}) and may no longer show the current condition.",
+    "UNCERTAIN_CONDITION": "The record does not state a safe condition unambiguously ('{evidence}'), so the location cannot be treated as safe until the condition is confirmed on site.",
+    "floor_opening:inadequate_cover": "The record states that the opening is covered with material that cannot carry a person ('{evidence}'), so it is treated as unprotected."
+  },
+  "doubt_phrases": [
+    "?",
+    "？",
+    "should",
+    "to be",
+    "will be",
+    "if",
+    "whether",
+    "unsure",
+    "not sure",
+    "assume",
+    "assumed",
+    "probably",
+    "maybe",
+    "might",
+    "except",
+    "only",
+    "but",
+    "however",
+    "although",
+    "previously",
+    "earlier",
+    "yesterday",
+    "reported",
+    "according to",
+    "not checked",
+    "not inspected",
+    "not verified",
+    "unverified",
+    "cannot confirm",
+    "can't confirm",
+    "could not",
+    "cannot",
+    "can't",
+    "unable",
+    "no access",
+    "not accessed",
+    "unknown",
+    "unclear",
+    "tbc",
+    "to be confirmed",
+    "pending",
+    "missing",
+    "removed",
+    "damaged",
+    "broken",
+    "应该",
+    "待确认",
+    "待定",
+    "是否",
+    "不确定",
+    "可能",
+    "也许",
+    "除了",
+    "但",
+    "之前",
+    "昨天",
+    "据报",
+    "未检查",
+    "未核实",
+    "无法",
+    "不能",
+    "未知",
+    "不清楚",
+    "缺失",
+    "移开",
+    "损坏",
+    "apart from",
+    "hardly",
+    "barely",
+    "scarcely",
+    "must",
+    "need to",
+    "needs to",
+    "was",
+    "were",
+    "supposedly",
+    "allegedly",
+    "possibly",
+    "likely",
+    "failed",
+    "not really",
+    "tomorrow",
+    "later",
+    "until",
+    "awaiting",
+    "expected",
+    "false",
+    "n",
+    "nope",
+    "negative",
+    "wrong",
+    "incorrect",
+    "应",
+    "吗",
+    "尚",
+    "将",
+    "需要",
+    "打算",
+    "据说",
+    "否"
+  ],
+  "negators_zh": [
+    "并非",
+    "不是",
+    "没有",
+    "无法",
+    "不",
+    "未",
+    "没",
+    "非"
+  ],
+  "override_hazard_phrases": {
+    "floor_opening": [
+      "cardboard",
+      "card board",
+      "paper",
+      "plastic sheet",
+      "plastic sheeting",
+      "polythene",
+      "tarpaulin",
+      "canvas",
+      "fabric",
+      "foam board",
+      "netting only",
+      "纸板",
+      "纸皮",
+      "塑料布",
+      "塑料膜",
+      "帆布",
+      "彩条布",
+      "tarp",
+      "polyethylene",
+      "plastic film",
+      "paperboard",
+      "corrugated board",
+      "塑胶布",
+      "塑料板",
+      "塑料薄膜"
+    ],
+    "access_route": []
+  },
+  "override_hazard_note": "A cover made of non-structural material cannot prevent a person falling through (Cap. 59I Sch. 3 / LD SSA-01/2018: sound material of sufficient strength; OSHA 1926.502(i)(2)). Any record mentioning such a material is a Hazard, whatever else it says.",
+  "override_scope": {
+    "note": "Rule v1.3: an override phrase is matched in normalised form (case, spaces, hyphens and plural s/es ignored). It counts only in cover context: a word from 'cover_context' within 4 words (Chinese: in the same text), or when the record states no other condition. A negated mention ('no cardboard used') or a text from 'exceptions' does not count; any mention outside cover context still prevents a Safe outcome (positive confirmation, SPEC §14).",
+    "cover_context": {
+      "en": [
+        "cover",
+        "covers",
+        "covered",
+        "covering",
+        "on top",
+        "over",
+        "overlaid",
+        "laid",
+        "placed",
+        "used",
+        "as cover",
+        "made of",
+        "material",
+        "across",
+        "lying"
+      ],
+      "zh": [
+        "盖",
+        "覆盖",
+        "铺",
+        "垫",
+        "遮",
+        "放",
+        "上面"
+      ]
+    },
+    "exceptions": {
+      "floor_opening": [
+        "steel fabric",
+        "steel mesh",
+        "wire mesh",
+        "paper tag",
+        "paper tags",
+        "permit paper",
+        "paperwork"
+      ]
+    }
+  },
+  "safe_filler": {
+    "note": "Positive confirmation (SPEC §14.1/14.2): a Safe outcome requires that BOTH the observed condition and the note consist only of the matched explicit safe statement(s) plus words on these lists: 'common' plus the list of the record's issue type (English words, Chinese fragments) and 'punctuation'. Multi-word fillers are in 'safe_filler_phrases'. Anything else (damage, objects, instructions, numbers, unknown words, other languages) makes the record Verification Required (UNCERTAIN_CONDITION). Words that can describe a partial state or an object in a corridor (edge, side, around, over, hole, part, ...) are deliberately not listed.",
+    "common": {
+      "en": [
+        "a",
+        "an",
+        "the",
+        "and",
+        "with",
+        "by",
+        "is",
+        "are",
+        "it",
+        "all",
+        "yes",
+        "ok",
+        "okay",
+        "now",
+        "fully",
+        "properly",
+        "securely",
+        "completely",
+        "entirely",
+        "totally",
+        "firmly",
+        "inspected",
+        "checked",
+        "confirmed",
+        "6/f",
+        "6f"
+      ],
+      "zh": [
+        "已",
+        "均",
+        "全部",
+        "都",
+        "并",
+        "且",
+        "和",
+        "的",
+        "了"
+      ]
+    },
+    "floor_opening": {
+      "en": [
+        "opening",
+        "riser",
+        "shaft",
+        "o1",
+        "o2",
+        "o3",
+        "plywood",
+        "steel",
+        "plate",
+        "timber",
+        "board",
+        "boards",
+        "metal",
+        "chequer",
+        "checker",
+        "chequered",
+        "solid",
+        "sound",
+        "prefabricated",
+        "marked",
+        "fixed",
+        "secured",
+        "erected",
+        "installed",
+        "toe-board",
+        "toe-boards",
+        "toeboard",
+        "toeboards",
+        "guard-rail",
+        "guard-rails",
+        "guardrail",
+        "guardrails",
+        "rails",
+        "barrier",
+        "barriers",
+        "cover",
+        "fence"
+      ],
+      "zh": [
+        "洞口",
+        "盖板",
+        "钢板",
+        "木板",
+        "夹板",
+        "围栏",
+        "栏杆",
+        "踢脚板",
+        "防护",
+        "标识",
+        "牢固",
+        "稳固",
+        "固定",
+        "完好"
+      ]
+    },
+    "access_route": {
+      "en": [
+        "corridor",
+        "route",
+        "access",
+        "passage",
+        "passageway",
+        "walkway",
+        "exit",
+        "egress",
+        "escape",
+        "r1",
+        "r2",
+        "r3",
+        "corridor-a",
+        "corridor-b",
+        "corridor-c",
+        "throughout"
+      ],
+      "zh": [
+        "通道",
+        "走廊"
+      ]
+    },
+    "punctuation": " ,.;:()-/，。；：（）、'\""
+  },
+  "safe_filler_phrases": {
+    "note": "Multi-word fillers for positive confirmation (SPEC §14.2), matched as whole phrases before the word check.",
+    "common": [
+      "in place"
+    ],
+    "floor_opening": [
+      "marked hole",
+      "marked 'hole'",
+      "marked \"hole\"",
+      "clearly marked",
+      "around the opening",
+      "around opening",
+      "on all sides",
+      "all round",
+      "all around"
+    ],
+    "access_route": [
+      "full length",
+      "whole length",
+      "entire length",
+      "along its length",
+      "fire exit"
+    ]
+  },
+  "instruction_form": {
+    "note": "SPEC §14.2: an instruction is not an observation. A safe cue used as a verb ('verbs') followed by one of 'objects', or standing first in the text and followed by another word that is not in 'adverbs' (no punctuation between), makes the record Verification Required (UNCERTAIN_CONDITION).",
+    "verbs": [
+      "clear"
+    ],
+    "objects": [
+      "the",
+      "it",
+      "this",
+      "that",
+      "these",
+      "those",
+      "them",
+      "all",
+      "any",
+      "every",
+      "everything",
+      "away",
+      "up",
+      "out",
+      "off"
+    ],
+    "adverbs": [
+      "now",
+      "throughout",
+      "fully",
+      "completely",
+      "entirely",
+      "totally",
+      "and",
+      "yes",
+      "ok",
+      "okay",
+      "clear"
+    ]
+  },
+  "priority": {
+    "fall_height_threshold_m": 2.0,
+    "levels": {
+      "P1": {
+        "label": "Immediate",
+        "response": "Stop access to the area now and make it safe before work resumes.",
+        "colour": "#B71C1C"
+      },
+      "P2": {
+        "label": "Urgent",
+        "response": "Fix within the current shift and re-check before the shift ends.",
+        "colour": "#E65100"
+      },
+      "P3": {
+        "label": "Verify",
+        "response": "Inspect on site before the area is used; treat as unsafe until confirmed.",
+        "colour": "#F9A825"
+      },
+      "P4": {
+        "label": "Record",
+        "response": "Correct the inspection record and run the check again.",
+        "colour": "#546E7A"
+      },
+      "-": {
+        "label": "None",
+        "response": "No action required.",
+        "colour": "#2E7D32"
+      }
+    },
+    "rules": [
+      {
+        "level": "P1",
+        "when": "Hazard and issue_type = floor_opening and (fall_height_m >= fall_height_threshold_m or fall_height_m unknown)",
+        "why": "Fall of 2 m or more through an unprotected opening can be fatal; Cap. 59I r.38B applies from 2 m."
+      },
+      {
+        "level": "P2",
+        "when": "Hazard and issue_type = access_route",
+        "why": "Obstructed access/egress route (Cap. 59I r.38A); ranked by the number of rooms the corridor serves (from BIM)."
+      },
+      {
+        "level": "P2",
+        "when": "Hazard and issue_type = floor_opening and fall_height_m < fall_height_threshold_m",
+        "why": "Trip/fall hazard below the 2 m statutory threshold."
+      },
+      {
+        "level": "P3",
+        "when": "Verification Required and reason in {UNKNOWN_CONDITION, PARTIAL_CONDITION, CONFLICTING_CONDITION, UNCERTAIN_CONDITION, STALE_RECORD}",
+        "why": "The hazard may exist; the location is treated as unsafe until confirmed."
+      },
+      {
+        "level": "P4",
+        "when": "Verification Required and reason in {MISSING_LOCATION, UNMATCHED_LOCATION, TYPE_MISMATCH, INVALID_TIMESTAMP, FUTURE_TIMESTAMP}",
+        "why": "The record cannot be linked or dated; correct it and re-run."
+      },
+      {
+        "level": "-",
+        "when": "Safe",
+        "why": "Recorded condition satisfies the checklist item."
+      }
+    ],
+    "ranking": "Within a level: floor openings before access routes; then higher BIM consequence (fall height for openings, rooms served for corridors); then the older record first.",
+    "note": "Priority is decided by fixed rules from the status, the reason and BIM data (fall height, rooms served). The LLM never sets or changes it."
+  }
+}

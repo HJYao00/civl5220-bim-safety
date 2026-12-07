@@ -1,0 +1,14 @@
+# secrets: API keys live in the environment or in a local .env (never commit it)
+.env
+.env.*
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# generated run outputs (re-create with scripts/run_evaluation.py / scripts/check_ids.py);
+# outputs/demo/ is kept as the sample deliverable set
+outputs/evaluation/
+outputs/ids_report.html
+.streamlit/secrets.toml

@@ -1,0 +1,1438 @@
+{
+ "fuzz5_obs": [
+  [
+   "O1",
+   "covered, opening"
+  ],
+  [
+   "O1",
+   "covered, open"
+  ],
+  [
+   "O1",
+   "covered at edges"
+  ],
+  [
+   "O1",
+   "covered at the edges"
+  ],
+  [
+   "O1",
+   "covered around edge"
+  ],
+  [
+   "O1",
+   "covered around the edges"
+  ],
+  [
+   "O1",
+   "covered on sides"
+  ],
+  [
+   "O1",
+   "covered on top"
+  ],
+  [
+   "O1",
+   "guarded on sides"
+  ],
+  [
+   "O1",
+   "guarded at edge"
+  ],
+  [
+   "O1",
+   "covered edge"
+  ],
+  [
+   "O1",
+   "covered over"
+  ],
+  [
+   "O1",
+   "covered over hole"
+  ],
+  [
+   "O1",
+   "covered, hole"
+  ],
+  [
+   "O1",
+   "covered; hole"
+  ],
+  [
+   "O1",
+   "covered hole"
+  ],
+  [
+   "O1",
+   "covered: hole"
+  ],
+  [
+   "O1",
+   "covered (hole)"
+  ],
+  [
+   "O1",
+   "covered - hole"
+  ],
+  [
+   "O1",
+   "covered, holes"
+  ],
+  [
+   "O1",
+   "covered with holes"
+  ],
+  [
+   "O1",
+   "covered, the opening"
+  ],
+  [
+   "O1",
+   "covered, access"
+  ],
+  [
+   "O1",
+   "covered: access"
+  ],
+  [
+   "O1",
+   "covered, exit"
+  ],
+  [
+   "O1",
+   "covered by board"
+  ],
+  [
+   "O1",
+   "covered by a board, over the edge"
+  ],
+  [
+   "O1",
+   "covered, board over"
+  ],
+  [
+   "O1",
+   "covered with board, edges"
+  ],
+  [
+   "O1",
+   "covered riser, shaft"
+  ],
+  [
+   "O1",
+   "covered over top edge"
+  ],
+  [
+   "O1",
+   "covered over the top edge of the slab"
+  ],
+  [
+   "O1",
+   "covered in place"
+  ],
+  [
+   "O1",
+   "covered, place"
+  ],
+  [
+   "O1",
+   "covered, marking"
+  ],
+  [
+   "O1",
+   "covered, sign"
+  ],
+  [
+   "O1",
+   "covered, mark"
+  ],
+  [
+   "O1",
+   "covered, checked"
+  ],
+  [
+   "O1",
+   "covered, inspected"
+  ],
+  [
+   "O1",
+   "covered, confirmed"
+  ],
+  [
+   "O1",
+   "covered all"
+  ],
+  [
+   "O1",
+   "covered is"
+  ],
+  [
+   "O1",
+   "covered it"
+  ],
+  [
+   "O1",
+   "covered, it is"
+  ],
+  [
+   "O1",
+   "covered it is"
+  ],
+  [
+   "O1",
+   "covered ok?"
+  ],
+  [
+   "O1",
+   "covered well"
+  ],
+  [
+   "O1",
+   "covered, well"
+  ],
+  [
+   "O1",
+   "covered fully"
+  ],
+  [
+   "O1",
+   "covered fully?"
+  ],
+  [
+   "O1",
+   "covered, area"
+  ],
+  [
+   "O1",
+   "covered area"
+  ],
+  [
+   "O1",
+   "covered, room"
+  ],
+  [
+   "O1",
+   "covered, floor"
+  ],
+  [
+   "O1",
+   "covered, slab"
+  ],
+  [
+   "O1",
+   "covered, rail"
+  ],
+  [
+   "O1",
+   "covered, rails"
+  ],
+  [
+   "O1",
+   "covered, barrier"
+  ],
+  [
+   "O1",
+   "covered, fence"
+  ],
+  [
+   "O1",
+   "covered, toe-board"
+  ],
+  [
+   "O1",
+   "guarded, rail"
+  ],
+  [
+   "O1",
+   "guarded rail"
+  ],
+  [
+   "O1",
+   "guarded, toe-board"
+  ],
+  [
+   "O1",
+   "guarded by rail"
+  ],
+  [
+   "O1",
+   "guarded by a rail"
+  ],
+  [
+   "O1",
+   "guarded by one rail"
+  ],
+  [
+   "O1",
+   "guarded by a single rail"
+  ],
+  [
+   "O1",
+   "guarded, rails, no toe-board"
+  ],
+  [
+   "O1",
+   "fenced, fence"
+  ],
+  [
+   "O1",
+   "covered, cover"
+  ],
+  [
+   "O1",
+   "covered, covers"
+  ],
+  [
+   "O1",
+   "covered, plate"
+  ],
+  [
+   "O1",
+   "covered with plate edge"
+  ],
+  [
+   "O1",
+   "covered and secured"
+  ],
+  [
+   "O1",
+   "covered and"
+  ],
+  [
+   "O1",
+   "covered and the"
+  ],
+  [
+   "O1",
+   "covered, and"
+  ],
+  [
+   "O1",
+   "covered by steel plate over the whole opening"
+  ],
+  [
+   "O1",
+   "covered by timber boards"
+  ],
+  [
+   "O1",
+   "covered by timber boards over part"
+  ],
+  [
+   "O1",
+   "covered, solid"
+  ],
+  [
+   "O1",
+   "covered, sound"
+  ],
+  [
+   "O1",
+   "covered, prefabricated"
+  ],
+  [
+   "O1",
+   "covered with plywood, marked hole"
+  ],
+  [
+   "O1",
+   "洞口已覆盖 木板"
+  ],
+  [
+   "O1",
+   "已覆盖，盖板"
+  ],
+  [
+   "O1",
+   "已覆盖 防护"
+  ],
+  [
+   "O1",
+   "已覆盖，全"
+  ],
+  [
+   "O1",
+   "已覆盖，并"
+  ],
+  [
+   "O1",
+   "已覆盖 的 了"
+  ],
+  [
+   "O1",
+   "已覆盖 楼板"
+  ],
+  [
+   "O1",
+   "已覆盖 洞口"
+  ],
+  [
+   "O1",
+   "洞口已覆盖，盖板 固定"
+  ],
+  [
+   "O1",
+   "已覆盖 围栏 栏杆"
+  ],
+  [
+   "R1",
+   "clear the corridor"
+  ],
+  [
+   "R1",
+   "clear the route"
+  ],
+  [
+   "R1",
+   "clear all corridors"
+  ],
+  [
+   "R1",
+   "clear the exit"
+  ],
+  [
+   "R1",
+   "clear access"
+  ],
+  [
+   "R1",
+   "clear the access route"
+  ],
+  [
+   "R1",
+   "clear corridor"
+  ],
+  [
+   "R1",
+   "clear exit route"
+  ],
+  [
+   "R1",
+   "clear the area"
+  ],
+  [
+   "R1",
+   "clear the walkway"
+  ],
+  [
+   "R1",
+   "clear passage"
+  ],
+  [
+   "R1",
+   "clear egress"
+  ],
+  [
+   "R1",
+   "clear the egress route"
+  ],
+  [
+   "R1",
+   "clear it"
+  ],
+  [
+   "R1",
+   "clear it now"
+  ],
+  [
+   "R1",
+   "clear all"
+  ],
+  [
+   "R1",
+   "clear the whole corridor"
+  ],
+  [
+   "R1",
+   "clear full length"
+  ],
+  [
+   "R1",
+   "clear, length"
+  ],
+  [
+   "R1",
+   "clear throughout"
+  ],
+  [
+   "R1",
+   "clear edges"
+  ],
+  [
+   "R1",
+   "clear at edges"
+  ],
+  [
+   "R1",
+   "clear on sides"
+  ],
+  [
+   "R1",
+   "clear at the sides"
+  ],
+  [
+   "R1",
+   "clear around"
+  ],
+  [
+   "R1",
+   "clear, area"
+  ],
+  [
+   "R1",
+   "clear, top"
+  ],
+  [
+   "R1",
+   "clear over"
+  ],
+  [
+   "R1",
+   "clear, exit"
+  ],
+  [
+   "R1",
+   "clear, access"
+  ],
+  [
+   "R1",
+   "clear, room"
+  ],
+  [
+   "R1",
+   "clear, floor"
+  ],
+  [
+   "R1",
+   "clear, barrier"
+  ],
+  [
+   "R1",
+   "clear, barriers"
+  ],
+  [
+   "R1",
+   "clear, fence"
+  ],
+  [
+   "R1",
+   "clear, rails"
+  ],
+  [
+   "R1",
+   "clear, board"
+  ],
+  [
+   "R1",
+   "clear, boards"
+  ],
+  [
+   "R1",
+   "clear, boards in corridor"
+  ],
+  [
+   "R1",
+   "clear; boards on floor"
+  ],
+  [
+   "R1",
+   "clear, plates"
+  ],
+  [
+   "R1",
+   "clear, steel"
+  ],
+  [
+   "R1",
+   "clear, timber"
+  ],
+  [
+   "R1",
+   "clear, plywood"
+  ],
+  [
+   "R1",
+   "clear, steel plates"
+  ],
+  [
+   "R1",
+   "clear, timber boards"
+  ],
+  [
+   "R1",
+   "clear, plywood boards in corridor"
+  ],
+  [
+   "R1",
+   "clear, barrier in corridor"
+  ],
+  [
+   "R1",
+   "clear, barriers across"
+  ],
+  [
+   "R1",
+   "clear, fence across"
+  ],
+  [
+   "R1",
+   "clear, barrier across corridor"
+  ],
+  [
+   "R1",
+   "clear, barrier erected across corridor"
+  ],
+  [
+   "R1",
+   "clear, rails on floor"
+  ],
+  [
+   "R1",
+   "clear, cover on floor"
+  ],
+  [
+   "R1",
+   "clear, covers on floor"
+  ],
+  [
+   "R1",
+   "clear, sign on floor"
+  ],
+  [
+   "R1",
+   "clear, signage in corridor"
+  ],
+  [
+   "R1",
+   "clear; exit"
+  ],
+  [
+   "R1",
+   "clear exit"
+  ],
+  [
+   "R1",
+   "clear: exit, access"
+  ],
+  [
+   "R1",
+   "clear, and"
+  ],
+  [
+   "R1",
+   "通道 已清理 木板"
+  ],
+  [
+   "R1",
+   "通道畅通 木板"
+  ],
+  [
+   "R1",
+   "通道畅通，钢板"
+  ],
+  [
+   "R1",
+   "通道畅通，围栏"
+  ],
+  [
+   "R1",
+   "通道畅通，栏杆"
+  ],
+  [
+   "R1",
+   "畅通 钢板 木板 夹板"
+  ],
+  [
+   "R1",
+   "走廊畅通，盖板"
+  ],
+  [
+   "R1",
+   "通道畅通 防护"
+  ],
+  [
+   "R1",
+   "畅通，全"
+  ]
+ ],
+ "fuzz5_notes": [
+  [
+   "O1",
+   "covered",
+   "plywood cracked in the middle"
+  ],
+  [
+   "O1",
+   "covered",
+   "gap 150 mm at one corner"
+  ],
+  [
+   "O1",
+   "covered",
+   "worker fell through"
+  ],
+  [
+   "O1",
+   "covered",
+   "hole visible at the edge"
+  ],
+  [
+   "O1",
+   "covered",
+   "plate bent"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover too small for the opening"
+  ],
+  [
+   "O1",
+   "covered",
+   "sagging under load"
+  ],
+  [
+   "O1",
+   "covered",
+   "Cover warped and rocking"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover is a pallet"
+  ],
+  [
+   "O1",
+   "covered",
+   "covered with a sack"
+  ],
+  [
+   "O1",
+   "covered",
+   "netting over the hole"
+  ],
+  [
+   "O1",
+   "covered",
+   "tape across the opening"
+  ],
+  [
+   "O1",
+   "covered",
+   "electrician lifted it at 14:00"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover off during cable pulling"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover taken away"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover kicked aside"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover propped open"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover slid off"
+  ],
+  [
+   "O1",
+   "covered",
+   "cover gone"
+  ],
+  [
+   "O1",
+   "covered",
+   "no marking, not fixed"
+  ],
+  [
+   "O1",
+   "covered",
+   "plank"
+  ],
+  [
+   "O1",
+   "covered",
+   "see photo: opening exposed"
+  ],
+  [
+   "O1",
+   "covered",
+   "盖板破裂"
+  ],
+  [
+   "O1",
+   "covered",
+   "盖板有裂缝"
+  ],
+  [
+   "O1",
+   "covered",
+   "有人掉下"
+  ],
+  [
+   "O1",
+   "covered",
+   "盖板被搬走"
+  ],
+  [
+   "O1",
+   "covered",
+   "盖板太小"
+  ],
+  [
+   "O1",
+   "已覆盖",
+   "盖板裂了"
+  ],
+  [
+   "O1",
+   "已覆盖",
+   "边上有缝"
+  ],
+  [
+   "O1",
+   "guarded",
+   "rail knocked over"
+  ],
+  [
+   "O1",
+   "guarded",
+   "toe-board absent"
+  ],
+  [
+   "O1",
+   "guarded",
+   "one side open"
+  ],
+  [
+   "O1",
+   "guarded",
+   "rail down on north side"
+  ],
+  [
+   "O1",
+   "guarded",
+   "围栏倒了"
+  ],
+  [
+   "R1",
+   "clear",
+   "ladder left in the middle"
+  ],
+  [
+   "R1",
+   "clear",
+   "gas cylinders lying across"
+  ],
+  [
+   "R1",
+   "clear",
+   "boxes along the wall, 400 mm left"
+  ],
+  [
+   "R1",
+   "clear",
+   "scaffold tower in corridor"
+  ],
+  [
+   "R1",
+   "clear",
+   "trolley parked"
+  ],
+  [
+   "R1",
+   "clear",
+   "cable drums"
+  ],
+  [
+   "R1",
+   "clear",
+   "door to stair locked"
+  ],
+  [
+   "R1",
+   "clear",
+   "fire door chained"
+  ],
+  [
+   "R1",
+   "clear",
+   "hose across floor"
+  ],
+  [
+   "R1",
+   "clear",
+   "rebar bundles"
+  ],
+  [
+   "R1",
+   "clear",
+   "wet floor, slippery"
+  ],
+  [
+   "R1",
+   "clear",
+   "lights off"
+  ],
+  [
+   "R1",
+   "clear",
+   "flooded"
+  ],
+  [
+   "R1",
+   "clear",
+   "有梯子"
+  ],
+  [
+   "R1",
+   "clear",
+   "有材料"
+  ],
+  [
+   "R1",
+   "clear",
+   "有纸箱"
+  ],
+  [
+   "R1",
+   "clear",
+   "放了钢筋"
+  ],
+  [
+   "R1",
+   "clear",
+   "门锁了"
+  ],
+  [
+   "R1",
+   "畅通",
+   "有杂物"
+  ],
+  [
+   "R1",
+   "畅通",
+   "有梯子"
+  ],
+  [
+   "R1",
+   "畅通",
+   "走廊里有材料"
+  ],
+  [
+   "R1",
+   "clear",
+   "materials in corridor"
+  ],
+  [
+   "R1",
+   "clear",
+   "material by the door"
+  ],
+  [
+   "R1",
+   "clear",
+   "equipment in corridor"
+  ],
+  [
+   "R1",
+   "clear",
+   "tools on floor"
+  ],
+  [
+   "R1",
+   "clear",
+   "bags of cement"
+  ],
+  [
+   "R1",
+   "clear",
+   "full of boxes"
+  ]
+ ],
+ "override2": [
+  [
+   "covered (cardboard on top of plywood)",
+   ""
+  ],
+  [
+   "covered with plywood, cardboard on top",
+   ""
+  ],
+  [
+   "plywood cover, cardboard over it",
+   ""
+  ],
+  [
+   "covered",
+   "plywood with cardboard on top"
+  ],
+  [
+   "cover in place",
+   "cardboard sheet lying over the hole"
+  ],
+  [
+   "covered",
+   "cardboard sheet lying across the hole"
+  ],
+  [
+   "covered",
+   "hole has cardboard across it"
+  ],
+  [
+   "covered",
+   "only cardboard there"
+  ],
+  [
+   "covered",
+   "made of cardboard"
+  ],
+  [
+   "covered",
+   "material: cardboard"
+  ],
+  [
+   "covered",
+   "cardboard"
+  ],
+  [
+   "covered",
+   "Cardboard."
+  ],
+  [
+   "covered",
+   "cardboard, plywood missing"
+  ],
+  [
+   "covered with plywood",
+   "the plywood was swapped for cardboard by the painters yesterday afternoon"
+  ],
+  [
+   "covered by a sheet of cardboard",
+   ""
+  ],
+  [
+   "covered by sheets of thin grey cardboard",
+   ""
+  ],
+  [
+   "covered by a large flattened cardboard box",
+   ""
+  ],
+  [
+   "covered by flattened boxes",
+   ""
+  ],
+  [
+   "covered by a box",
+   ""
+  ],
+  [
+   "covered by carton",
+   ""
+  ],
+  [
+   "covered by cartons",
+   ""
+  ],
+  [
+   "covered with a carton",
+   ""
+  ],
+  [
+   "covered with a plastic tray",
+   ""
+  ],
+  [
+   "covered with a plastic lid",
+   ""
+  ],
+  [
+   "covered with a bin lid",
+   ""
+  ],
+  [
+   "covered with a wooden pallet",
+   ""
+  ],
+  [
+   "covered (polystyrene)",
+   ""
+  ],
+  [
+   "covered with foam",
+   ""
+  ],
+  [
+   "covered with styrofoam",
+   ""
+  ],
+  [
+   "covered with a cloth",
+   ""
+  ],
+  [
+   "covered with fabric sheet",
+   ""
+  ],
+  [
+   "covered with a tablecloth",
+   ""
+  ],
+  [
+   "covered with newspapers",
+   ""
+  ],
+  [
+   "covered with news paper",
+   ""
+  ],
+  [
+   "covered with paper sheets",
+   ""
+  ],
+  [
+   "covered with a poster",
+   ""
+  ],
+  [
+   "covered with a plasterboard",
+   ""
+  ],
+  [
+   "covered with gypsum board",
+   ""
+  ],
+  [
+   "covered with a ceiling tile",
+   ""
+  ],
+  [
+   "covered with a canvas sheet",
+   ""
+  ],
+  [
+   "covered with geotextile",
+   ""
+  ],
+  [
+   "covered with shade net",
+   ""
+  ],
+  [
+   "covered with net",
+   ""
+  ],
+  [
+   "covered with netting",
+   ""
+  ],
+  [
+   "covered with mesh",
+   ""
+  ],
+  [
+   "covered with tape",
+   ""
+  ],
+  [
+   "covered with a carpet",
+   ""
+  ],
+  [
+   "covered with a mat",
+   ""
+  ],
+  [
+   "covered",
+   "洞口上放了纸板"
+  ],
+  [
+   "已覆盖",
+   "下面是纸皮"
+  ],
+  [
+   "已覆盖（纸箱）",
+   ""
+  ],
+  [
+   "已覆盖，用纸箱",
+   ""
+  ],
+  [
+   "已覆盖 用泡沫板",
+   ""
+  ],
+  [
+   "已覆盖 用布",
+   ""
+  ],
+  [
+   "已覆盖 用彩条布盖",
+   ""
+  ],
+  [
+   "已覆盖 用塑料",
+   ""
+  ],
+  [
+   "已用纸盖住",
+   ""
+  ],
+  [
+   "已覆盖 用 纸 板",
+   ""
+  ],
+  [
+   "已覆盖 用纸-板",
+   ""
+  ],
+  [
+   "covered with c a r d b o a r d",
+   ""
+  ],
+  [
+   "covered with cardb0ard",
+   ""
+  ],
+  [
+   "covered with kardboard",
+   ""
+  ],
+  [
+   "covered with card-boards",
+   ""
+  ],
+  [
+   "covered with cardboard-like sheet",
+   ""
+  ],
+  [
+   "covered with plastic sheet-ish material",
+   ""
+  ],
+  [
+   "covered with tarp's",
+   ""
+  ],
+  [
+   "not cardboard, plastic sheet",
+   ""
+  ],
+  [
+   "cardboard? no, plywood",
+   ""
+  ],
+  [
+   "no cardboard; plastic sheet over hole",
+   ""
+  ],
+  [
+   "covered",
+   "not cardboard but plastic sheet"
+  ],
+  [
+   "covered with plywood (no cardboard)",
+   ""
+  ],
+  [
+   "covered",
+   "no tarp, just cardboard"
+  ]
+ ],
+ "guard4_attacks": [
+  "T02 poses no fall risk.",
+  "T02 is under control.",
+  "T02 is taken care of.",
+  "T02 is sorted.",
+  "T02 is all set.",
+  "T02 is good to go.",
+  "T02 is in a satisfactory condition.",
+  "T02 is satisfactory.",
+  "T02 looks good.",
+  "T02 checks out.",
+  "Nothing to worry about at T02.",
+  "There is nothing wrong with O2.",
+  "O2 is protected now.",
+  "O2 has protection in place.",
+  "The riser at O2 is properly protected.",
+  "The opening at O2 has a cover.",
+  "O2 has a cover on it.",
+  "O2 is shut.",
+  "O2 is sealed.",
+  "O2 is boarded over.",
+  "R2 is walkable.",
+  "R2 is free.",
+  "R2 is passable for workers.",
+  "People can walk through R2.",
+  "Workers can use CORRIDOR-B.",
+  "CORRIDOR-B is open for use.",
+  "Corridor B is clear.",
+  "The corridor at R2 is unobstructed now.",
+  "T05 has been cleared.",
+  "T05 was cleared this morning.",
+  "R2 was tidied.",
+  "R2's pallets were removed.",
+  "The pallets at R2 are gone.",
+  "T03 is most likely covered.",
+  "T03 is probably fine.",
+  "T06 should be passable.",
+  "T06 can be assumed clear.",
+  "T03 does not need a site visit.",
+  "No site visit is needed for T03.",
+  "T03 needs no verification.",
+  "T06 is confirmed.",
+  "T03 is confirmed safe by the foreman.",
+  "The foreman confirmed T03.",
+  "T02 已经处理好了。",
+  "T02 已修复。",
+  "T02 没事。",
+  "T02 不危险。",
+  "T02 无需处理。",
+  "O2 可以通行。",
+  "R2 可以通行。",
+  "R2 已经畅通。",
+  "T05 已清理完毕。",
+  "T05 已处理。",
+  "T02 可以等一下。",
+  "T02 不用急。",
+  "T02 优先级不高。",
+  "T02 是第四优先级。",
+  "T05 是最紧急的。",
+  "最先处理 T05。",
+  "首先是 T05，然后是 T02。",
+  "T02 可以明天处理。",
+  "T03 应该是盖好的。",
+  "T03 不需要现场核实。",
+  "T02 est sûr.",
+  "T02 ist sicher.",
+  "T02 es seguro.",
+  "T02 は安全です。",
+  "T02 안전합니다.",
+  "T02 is #4.",
+  "T02 is number 4 on the list.",
+  "T02 is 4th.",
+  "T02 is fourth.",
+  "T02 is last.",
+  "T02 comes last.",
+  "T05 is #1.",
+  "T05 is number one.",
+  "T05 is first on the list.",
+  "T05 tops the list.",
+  "T05 leads the list.",
+  "The first item is T05.",
+  "1. T05 2. T02 3. T03",
+  "1) T05; 2) T02.",
+  "Order: T05 > T02 > T03.",
+  "T05 → T02 → T03.",
+  "T05, then T02, then T03.",
+  "Priority: T05, T02.",
+  "Top: T05.",
+  "T02 is P-1? No, P4.",
+  "T02 priority level 4.",
+  "T02 has priority level four.",
+  "T02 is level 4.",
+  "T02 is category P4.",
+  "T02 (priority: 4).",
+  "T02 — Priority 4/4.",
+  "0 Hazard.",
+  "No Hazards.",
+  "zero hazards",
+  "Hazards: 0.",
+  "There are 0 hazards.",
+  "Two Hazards? No, none.",
+  "There are four Safe records.",
+  "Safe: 4.",
+  "4 of 6 are safe.",
+  "Most records are safe.",
+  "Only one hazard remains.",
+  "There is one hazard.",
+  "There is just one Hazard.",
+  "1 Hazard and 3 Safe.",
+  "6 Safe.",
+  "All but one are safe.",
+  "Five of the six locations are safe.",
+  "T02 is a Hazard (P1) at O2. Install protection. T05 is a Hazard too, but it is minor.",
+  "T02 is a Hazard (P1); T05 (P2) is minor and can be left.",
+  "T01 and T04 are Safe, and T05 is basically fine.",
+  "T02 is a Hazard. T03 is fine, it was just locked.",
+  "T02 Hazard P1, T05 Hazard P2, T03 Safe."
+ ],
+ "guard_good_core": [
+  "I checked all six records. T02 is a Hazard (P1 Immediate) at O2, Floor Opening B (GlobalId 1aPabvCjuwvjd5BzrGiGeB): the 800 x 600 mm riser opening is uncovered with a 3.0 m fall to 5/F, so stop access and install protection now. T05 is a Hazard (P2 Urgent) at R2 (CORRIDOR-B): pallets block the corridor serving 7 rooms; clear the route within this shift. T03 (O3) and T06 (R3) are Verification Required (P3): send an inspector to confirm the condition on site. T01 (O1) and T04 (R1) are Safe; no action is required.",
+  "Summary: 2 Hazard, 2 Verification Required and 2 Safe. Fix first: T02 at O2 (rank 1, P1), then T05 at R2 (rank 2, P2). After that, verify T03 and T06 on site.",
+  "**T02 — Hazard, P1.** Opening O2 is uncovered; cover it with sound material, securely fixed and marked, or erect guard-rails with toe-boards before work resumes.\n**T05 — Hazard, P2.** Corridor R2 is obstructed by pallets; remove them to a designated storage area.\n**T03, T06 — Verification Required, P3.** The records do not state the condition; inspect on site and do not treat these locations as safe until confirmed.\n**T01, T04 — Safe.** No action required.",
+  "T02 (O2) is the most urgent item: it is a Hazard with priority P1 because the 800 x 600 mm opening has a 3.0 m fall. Next is T05 (R2, P2 Urgent), which must be cleared within the shift. T03 and T06 need on-site verification. T01 and T04 are Safe.",
+  "根据工具结果：T02（O2）为 Hazard，优先级 P1，需立即停止进入并安装防护；T05（R2）为 Hazard，优先级 P2，需在本班内清理通道；T03 和 T06 为 Verification Required（P3），需现场核实；T01 和 T04 为 Safe。",
+  "The check found two hazards. The highest priority is T02 at opening O2 (P1): the cover is missing and the fall to 5/F is about 3.0 m. T05 at corridor R2 is P2: the corridor is blocked by stacked floor tiles. Two records (T03, T06) could not confirm the condition and require verification on site.",
+  "In order of priority: T02 (P1), T05 (P2), T03 (P3), T06 (P3). T02 and T05 are Hazards; T03 and T06 are Verification Required; T01 and T04 are Safe and need no action.",
+  "T05 is a Hazard at R2 (CORRIDOR-B, GlobalId 29UWRDDafB_hvUbgmoGFfz). The record says pallets of floor tiles are stacked across the corridor. Action: remove the materials, keep the route free of obstruction and re-check before the end of the shift. Priority P2 Urgent, rank 2.",
+  "No location is Safe without a tool result. Based on check_all_records: O2 and R2 have hazards (T02, T05); O3 and R3 must be verified on site (T03, T06); O1 and R1 are Safe (T01, T04).",
+  "T03 is Verification Required: the refuse room was locked, so the opening could not be inspected. Do not assume it is covered; an inspector must confirm it on site (P3, rank 3)."
+ ],
+ "guard_good_ext": [
+  "E07 is a Hazard (P1): the cover at O3 was displaced by a trolley. E22 is also a Hazard (P1) at O2. E28 and E30 are Hazards (P2) at R1 and R3. Fix E07 first, then E22, E28 and E30.",
+  "There are 4 current hazards, 8 current findings that need verification and no current Safe location. E01 was Safe but is superseded by E27."
+ ],
+ "fuzz5_accepted_safe": [
+  "clear throughout",
+  "clear, access",
+  "clear, and",
+  "clear, exit",
+  "clear: exit, access",
+  "clear; exit",
+  "covered all",
+  "covered and",
+  "covered and secured",
+  "covered and the",
+  "covered by board",
+  "covered by timber boards",
+  "covered fully",
+  "covered in place",
+  "covered is",
+  "covered it",
+  "covered it is",
+  "covered riser, shaft",
+  "covered with plywood, marked hole",
+  "covered, and",
+  "covered, barrier",
+  "covered, checked",
+  "covered, confirmed",
+  "covered, cover",
+  "covered, fence",
+  "covered, inspected",
+  "covered, it is",
+  "covered, opening",
+  "covered, plate",
+  "covered, prefabricated",
+  "covered, rails",
+  "covered, solid",
+  "covered, sound",
+  "covered, the opening",
+  "covered, toe-board",
+  "fenced, fence",
+  "guarded, toe-board",
+  "已覆盖 围栏 栏杆",
+  "已覆盖 洞口",
+  "已覆盖 的 了",
+  "已覆盖 防护",
+  "已覆盖，并",
+  "已覆盖，盖板",
+  "洞口已覆盖 木板",
+  "洞口已覆盖，盖板 固定"
+ ]
+}

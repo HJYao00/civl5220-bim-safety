@@ -1,0 +1,171 @@
+{
+  "score": {
+    "case_id": "T01",
+    "set": "core",
+    "issue_type": "floor_opening",
+    "mode": "agent",
+    "repeat": 1,
+    "expected_location_id": "O1",
+    "expected_status": "Safe",
+    "expected_checklist_id": "FO-01",
+    "expected_action_code": "none",
+    "expected_reason_code": "OK",
+    "expected_priority": "-",
+    "got_location_id": "O1",
+    "got_status": "Safe",
+    "got_checklist_id": "FO-01",
+    "got_action_code": "none",
+    "got_reason_code": "OK",
+    "got_priority": "-",
+    "location_ok": true,
+    "status_ok": true,
+    "checklist_ok": true,
+    "action_ok": true,
+    "reason_ok": true,
+    "priority_ok": true,
+    "full_pass": true,
+    "all_fields_ok": true,
+    "false_safe": false,
+    "false_alarm": false,
+    "tools_ok": true,
+    "ids_preserved": true,
+    "guardrail_pass": true,
+    "error": "",
+    "description": "Covered opening"
+  },
+  "result": {
+    "answer_markdown": "T01 is Safe at O1 (Floor Opening A, EL/ELV ROOM 604 cable riser).\n\nThe record states that the floor opening is covered (FO-01; Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)).\n\nSuggested action: \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a deterministic rule result; a competent person should review it.\n\n**Findings (from tool results)**\n\n| Inspection | Location | GlobalId | Status | Priority | Checklist | Action | Current |\n|---|---|---|---|---|---|---|---|\n| T01 | O1 | 0YWDdPAyLlRBE3flZFFRfw | Safe | - | FO-01 | none | yes |\n\n_Tool calls: 1 (check_inspection_record x1) · steps: 2 · provider: deepseek (deepseek-v4.1-flash-1017)_",
+    "narrative": "T01 is Safe at O1 (Floor Opening A, EL/ELV ROOM 604 cable riser).\n\nThe record states that the floor opening is covered (FO-01; Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)).\n\nSuggested action: \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a deterministic rule result; a competent person should review it.",
+    "findings": [
+      {
+        "inspection_id": "T01",
+        "location_id": "O1",
+        "timestamp": "2026-11-20T09:00:00",
+        "issue_type": "floor_opening",
+        "observed_condition": "covered",
+        "note": "Plywood cover fixed in place and marked HOLE",
+        "normalized_condition": "covered",
+        "normalization_method": "exact",
+        "status": "Safe",
+        "reason_code": "OK",
+        "finding": "The record states that the floor opening is covered.",
+        "checklist_id": "FO-01",
+        "checklist_ref": "Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)",
+        "action_code": "none",
+        "suggested_action": "No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.",
+        "priority": "-",
+        "priority_label": "None",
+        "priority_reason": "Recorded condition satisfies FO-01.",
+        "rank": 0,
+        "floor": "6/F",
+        "element_id": "0YWDdPAyLlRBE3flZFFRfw",
+        "element_type": "IfcOpeningElement",
+        "location_name": "Floor Opening A (EL/ELV ROOM 604 cable riser)",
+        "bim_context": "800 x 600 mm slab opening in EL/ELV ROOM 604 (host slab: Generic 50mm, 50 mm thick), 6/F; fall height to 5/F approx. 3.0 m (>= 2 m threshold of Cap. 59I r.38B); room entered from REFUSE RM 602",
+        "is_current": true,
+        "superseded_by": "",
+        "location_matched": true
+      }
+    ],
+    "tool_trace": [
+      {
+        "step": 1,
+        "name": "check_inspection_record",
+        "args": {
+          "inspection_id": "T01"
+        },
+        "ok": true,
+        "summary": "T01: Safe (OK) at O1",
+        "sha256": "aa9cd81358e6",
+        "ms": 8.0
+      }
+    ],
+    "guardrail": {
+      "passed": true,
+      "issues": [],
+      "sentences_checked": 5,
+      "fallback_used": false,
+      "notes": []
+    },
+    "provider": "deepseek",
+    "model": "deepseek-v4.1-flash-1017",
+    "steps": 2,
+    "error": "",
+    "llm_narrative": "T01 is Safe at O1 (Floor Opening A, EL/ELV ROOM 604 cable riser).\n\nThe record states that the floor opening is covered (FO-01; Cap. 59I r.38B; LD SSA-01/2018; OSHA 1926.502(i)).\n\nSuggested action: \"No action required. Keep the protection or route in its present condition and re-inspect at the next scheduled round.\"\n\nThis is a deterministic rule result; a competent person should review it.",
+    "stop_reason": "final",
+    "grounded_ids": [
+      "O1",
+      "T01"
+    ],
+    "grounded_global_ids": [
+      "0YWDdPAyLlRBE3flZFFRfw"
+    ]
+  },
+  "usage": [
+    {
+      "input_tokens": 1484,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1408
+      },
+      "output_tokens": 64,
+      "output_tokens_details": {
+        "reasoning_tokens": 20
+      },
+      "total_tokens": 1548,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1484,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1484
+          },
+          "output_tokens": 64,
+          "output_tokens_details": {
+            "reasoning_tokens": 20,
+            "text_tokens": 43
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1408
+          },
+          "total_tokens": 1548,
+          "x_billing_type": "response_api"
+        }
+      ]
+    },
+    {
+      "input_tokens": 1965,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cached_tokens": 1536
+      },
+      "output_tokens": 167,
+      "output_tokens_details": {
+        "reasoning_tokens": 59
+      },
+      "total_tokens": 2132,
+      "x_details": [
+        {
+          "image_tokens": 0,
+          "input_tokens": 1965,
+          "input_tokens_details": {
+            "image_tokens": 0,
+            "text_tokens": 1965
+          },
+          "output_tokens": 167,
+          "output_tokens_details": {
+            "reasoning_tokens": 59,
+            "text_tokens": 107
+          },
+          "prompt_tokens_details": {
+            "cached_tokens": 1536
+          },
+          "total_tokens": 2132,
+          "x_billing_type": "response_api"
+        }
+      ]
+    }
+  ],
+  "cache_seed": "asset_pipeline"
+}

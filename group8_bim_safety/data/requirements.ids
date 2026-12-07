@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ids:ids xmlns:ids="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
+  <ids:info>
+    <ids:title>CIVL5220 Group 8 - information requirements for BIM-linked safety inspection of HKUST GGT 6/F</ids:title>
+    <ids:copyright>CIVL 5220 Group 8, HKUST</ids:copyright>
+    <ids:version>1.0</ids:version>
+    <ids:description>Minimum information the IFC model must carry so that inspection records can be resolved to IFC elements (registry locations O1-O3 floor openings, R1-R3 corridor access routes) and enriched with BIM context (storey, host slab, opening size, room names, floor areas, stair). Values in this file are SI units (metres, square metres); IfcTester converts the model's millimetre values. Limitation: IDS 1.0 partOf facets cannot name the storey, so storey membership (openings via their host slab, spaces, the stair) is enforced by scripts/build_bim_context.py, which rejects registry elements that are not on 6/F.</ids:description>
+    <ids:date>2026-11-30</ids:date>
+    <ids:purpose>Check the model before data/bim_locations.csv and data/bim_context.json are (re)generated from it.</ids:purpose>
+    <ids:milestone>Construction stage - 6/F safety inspection</ids:milestone>
+  </ids:info>
+  <ids:specifications>
+
+    <ids:specification name="BIM-01 Storey 6/F exists with an elevation" ifcVersion="IFC2X3" identifier="BIM-01" description="All registry locations are on storey 6/F; the storey elevation is used for the fall height through floor openings and for the BCF camera." instructions="Keep the Revit level named exactly '6/F' and export it as IfcBuildingStorey.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCBUILDINGSTOREY</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>6/F</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Elevation</ids:simpleValue></ids:name>
+        </ids:attribute>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-02 Spaces carry room number, room name and floor area" ifcVersion="IFC2X3" identifier="BIM-02" description="Containing rooms of openings and rooms served by corridors are reported to inspectors by room number (Name) and room name (LongName); NetFloorArea is reported for access routes." instructions="Export Revit rooms as IfcSpace with base quantities, aggregated under their storey.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSPACE</ids:simpleValue></ids:name>
+        </ids:entity>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:partOf relation="IFCRELAGGREGATES" cardinality="required">
+          <ids:entity>
+            <ids:name><ids:simpleValue>IFCBUILDINGSTOREY</ids:simpleValue></ids:name>
+          </ids:entity>
+        </ids:partOf>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+        </ids:attribute>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>LongName</ids:simpleValue></ids:name>
+        </ids:attribute>
+        <ids:property dataType="IFCAREAMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>NetFloorArea</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-03 Corridor spaces are numbered and have an area" ifcVersion="IFC2X3" identifier="BIM-03" description="Corridors (LongName CORRIDOR-x) are the access routes checked for obstruction; each needs a room number of the form R-nn and a floor area." instructions="Name corridor rooms R-01, R-02 ... with LongName CORRIDOR-A, CORRIDOR-B ...">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSPACE</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>LongName</ids:simpleValue></ids:name>
+          <ids:value>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="CORRIDOR-[A-Z]"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+          <ids:value>
+            <xs:restriction base="xs:string">
+              <xs:pattern value="R-[0-9]{2}"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:attribute>
+        <ids:property dataType="IFCAREAMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>NetFloorArea</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-04 Registry access route R1 (CORRIDOR-A) exists" ifcVersion="IFC2X3" identifier="BIM-04" description="data/bim_locations.csv row R1 resolves to this IfcSpace GlobalId." instructions="Do not delete or re-create this room in Revit: its IFC GlobalId is referenced by the inspection registry.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSPACE</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>29UWRDDafB_hvUbgmoGFfw</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>R-01</ids:simpleValue></ids:value>
+        </ids:attribute>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>LongName</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>CORRIDOR-A</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-05 Registry access route R2 (CORRIDOR-B) exists" ifcVersion="IFC2X3" identifier="BIM-05" description="data/bim_locations.csv row R2 resolves to this IfcSpace GlobalId." instructions="Do not delete or re-create this room in Revit: its IFC GlobalId is referenced by the inspection registry.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSPACE</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>29UWRDDafB_hvUbgmoGFfz</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>R-02</ids:simpleValue></ids:value>
+        </ids:attribute>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>LongName</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>CORRIDOR-B</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-06 Registry access route R3 (CORRIDOR-C) exists" ifcVersion="IFC2X3" identifier="BIM-06" description="data/bim_locations.csv row R3 resolves to this IfcSpace GlobalId." instructions="Do not delete or re-create this room in Revit: its IFC GlobalId is referenced by the inspection registry.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSPACE</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>29UWRDDafB_hvUbgmoGFfm</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>Name</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>R-03</ids:simpleValue></ids:value>
+        </ids:attribute>
+        <ids:attribute cardinality="required">
+          <ids:name><ids:simpleValue>LongName</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>CORRIDOR-C</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-07 Registry floor opening O1 exists, voids a floor slab and is sized" ifcVersion="IFC2X3" identifier="BIM-07" description="data/bim_locations.csv row O1 resolves to this IfcOpeningElement; the opening must void an IfcSlab (FLOOR) and carry Width / Height base quantities used in the opening size reported to inspectors." instructions="Model floor openings as slab openings (Revit 'Opening by Face' / shaft) and export base quantities.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCOPENINGELEMENT</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>0YWDdPAyLlRBE3flZFFRfw</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:partOf relation="IFCRELVOIDSELEMENT IFCRELFILLSELEMENT" cardinality="required">
+          <ids:entity>
+            <ids:name><ids:simpleValue>IFCSLAB</ids:simpleValue></ids:name>
+            <ids:predefinedType><ids:simpleValue>FLOOR</ids:simpleValue></ids:predefinedType>
+          </ids:entity>
+        </ids:partOf>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Width</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Height</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-08 Registry floor opening O2 exists, voids a floor slab and is sized" ifcVersion="IFC2X3" identifier="BIM-08" description="data/bim_locations.csv row O2 resolves to this IfcOpeningElement; the opening must void an IfcSlab (FLOOR) and carry Width / Height base quantities used in the opening size reported to inspectors." instructions="Model floor openings as slab openings (Revit 'Opening by Face' / shaft) and export base quantities.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCOPENINGELEMENT</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>1aPabvCjuwvjd5BzrGiGeB</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:partOf relation="IFCRELVOIDSELEMENT IFCRELFILLSELEMENT" cardinality="required">
+          <ids:entity>
+            <ids:name><ids:simpleValue>IFCSLAB</ids:simpleValue></ids:name>
+            <ids:predefinedType><ids:simpleValue>FLOOR</ids:simpleValue></ids:predefinedType>
+          </ids:entity>
+        </ids:partOf>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Width</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Height</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-09 Registry floor opening O3 exists, voids a floor slab and is sized" ifcVersion="IFC2X3" identifier="BIM-09" description="data/bim_locations.csv row O3 resolves to this IfcOpeningElement; the opening must void an IfcSlab (FLOOR) and carry Width / Height base quantities used in the opening size reported to inspectors." instructions="Model floor openings as slab openings (Revit 'Opening by Face' / shaft) and export base quantities.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCOPENINGELEMENT</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>3MIGBhJnz7nhekFN7v3VOM</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:partOf relation="IFCRELVOIDSELEMENT IFCRELFILLSELEMENT" cardinality="required">
+          <ids:entity>
+            <ids:name><ids:simpleValue>IFCSLAB</ids:simpleValue></ids:name>
+            <ids:predefinedType><ids:simpleValue>FLOOR</ids:simpleValue></ids:predefinedType>
+          </ids:entity>
+        </ids:partOf>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Width</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+        <ids:property dataType="IFCLENGTHMEASURE" cardinality="required">
+          <ids:propertySet><ids:simpleValue>BaseQuantities</ids:simpleValue></ids:propertySet>
+          <ids:baseName><ids:simpleValue>Height</ids:simpleValue></ids:baseName>
+          <ids:value>
+            <xs:restriction base="xs:double">
+              <xs:minExclusive value="0.3"/>
+              <xs:maxInclusive value="5"/>
+            </xs:restriction>
+          </ids:value>
+        </ids:property>
+      </ids:requirements>
+    </ids:specification>
+
+    <ids:specification name="BIM-10 The 6/F stair exists and is contained in a storey" ifcVersion="IFC2X3" identifier="BIM-10" description="The nearest stair reported for each access route is the IfcStair of 6/F (GlobalId pinned, because the model has stairs on other storeys too); it must exist and be contained in an IfcBuildingStorey. IDS 1.0 cannot name the containing storey, so that the stair is on 6/F is checked by scripts/build_bim_context.py." instructions="Do not delete or re-create the 6/F stair in Revit: its GlobalId is used for the nearest-stair context.">
+      <ids:applicability minOccurs="1" maxOccurs="unbounded">
+        <ids:entity>
+          <ids:name><ids:simpleValue>IFCSTAIR</ids:simpleValue></ids:name>
+        </ids:entity>
+        <ids:attribute>
+          <ids:name><ids:simpleValue>GlobalId</ids:simpleValue></ids:name>
+          <ids:value><ids:simpleValue>2THaoB6wX1sOD09lVWfkTm</ids:simpleValue></ids:value>
+        </ids:attribute>
+      </ids:applicability>
+      <ids:requirements>
+        <ids:partOf relation="IFCRELCONTAINEDINSPATIALSTRUCTURE" cardinality="required">
+          <ids:entity>
+            <ids:name><ids:simpleValue>IFCBUILDINGSTOREY</ids:simpleValue></ids:name>
+          </ids:entity>
+        </ids:partOf>
+      </ids:requirements>
+    </ids:specification>
+
+  </ids:specifications>
+</ids:ids>
